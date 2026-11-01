@@ -9,7 +9,7 @@ page-layout: full
 ## [Arbetsrelaterade]{.sv} [For professional projects]{.en}
 
 ::: sv
-Här delar jag material till kurser, workshoppar, föreläsningar och andra typer av presentationer.
+Material till kurser, workshoppar, föreläsningar och andra typer av presentationer.
 :::
 
 ::: en
@@ -24,16 +24,6 @@ Resurser för minnesåterkallning (retrieval practice) och för hur AI kan stöd
 
 ::: en
 Resources for test-enhanced learning (retrieval practice), and how AI might support development of questions and feedback.
-:::
-
-### [[Kort guide om att förbättra elevers studievanor](resources/study_habits_guide.qmd)]{.sv}[[Short guide about improving students' study habits:](resources/study_habits_guide.qmd)]{.en}
-
-::: sv
-En kort guide om hur du kan hjälpa elever att utveckla goda studievanor.
-:::
-
-::: en
-A short guide about helping students develop good study habits. The downloadable PDF is in Swedish.
 :::
 
 ### [[En studiemanual på två sidor för att förbättra självreglerat lärande](resources/study_manual.qmd)]{.sv}[[A two-page study manual to improve self-regulated learning](resources/study_manual.qmd)]{.en}
