@@ -1,0 +1,316 @@
+/*
+  Utseende för mikrolektionerna.
+  Används av översiktssidan (resources/mikrolektioner.qmd)
+  och av varje lektion i den här mappen.
+*/
+
+:root {
+  --ml-ratt: #1e7d3a;
+  --ml-ratt-bakgrund: #e7f5eb;
+  --ml-fel: #b42318;
+  --ml-fel-bakgrund: #fdecea;
+  --ml-kant: #dee2e6;
+  --ml-dampad: #6c757d;
+  --ml-accent: #eb6864; /* samma som temat Journal */
+}
+
+/* ---------- Översiktssidan: kortmatrisen ---------- */
+
+/* Rutnätet anpassar antalet kolumner efter skärmens bredd */
+.kortgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.kort {
+  position: relative; /* så att hela kortet blir klickbart (stretched-link) */
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--ml-kant);
+  border-radius: 0.6rem;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kort:hover,
+.kort:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.12);
+}
+
+.kort:focus-within {
+  outline: 2px solid var(--ml-accent);
+  outline-offset: 2px;
+}
+
+.kort a:focus-visible {
+  outline: none;
+}
+
+.kort > p:first-child {
+  margin: 0;
+}
+
+.kort img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0;
+}
+
+.kortinnehall {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.kortinnehall p {
+  margin-bottom: 0.4rem;
+}
+
+.kortinnehall p:first-child {
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.kortinnehall a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.kortinnehall p:last-child {
+  margin-bottom: 0;
+  color: var(--ml-dampad);
+}
+
+/* ---------- Lektionerna ---------- */
+
+.video-platshallare {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  margin: 1rem 0 1.5rem;
+  border: 2px dashed var(--ml-kant);
+  border-radius: 0.6rem;
+  background: #f8f9fa;
+  color: var(--ml-dampad);
+}
+
+.video-platshallare p {
+  margin: 0;
+}
+
+/* Flervalsfrågor. Listan döljs tills skriptet har byggt frågan,
+   så att ingen hinner se att rätt svar står först. */
+.mcq > ul {
+  display: none;
+}
+
+.mcq {
+  margin: 1.5rem 0 2rem;
+}
+
+.mcq-nummer {
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ml-dampad);
+}
+
+.mcq-fraga p {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.mcq-alternativ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.mcq-rad {
+  border: 1px solid var(--ml-kant);
+  border-radius: 0.5rem;
+  background: #fff;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.mcq-knapp {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mcq-rad:not(.vald):hover {
+  border-color: #adb5bd;
+  background: #f8f9fa;
+}
+
+.mcq-knapp:focus-visible {
+  outline: 2px solid var(--ml-accent);
+  outline-offset: -2px;
+  border-radius: 0.5rem;
+}
+
+/* Den runda markeringen till vänster om alternativet */
+.mcq-markering {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-top: 0.1rem;
+  border: 2px solid #adb5bd;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+}
+
+.mcq-rad.ratt {
+  border-color: var(--ml-ratt);
+  background: var(--ml-ratt-bakgrund);
+}
+
+.mcq-rad.ratt .mcq-markering {
+  border-color: var(--ml-ratt);
+  background: var(--ml-ratt);
+}
+
+.mcq-rad.ratt .mcq-markering::before {
+  content: "✓";
+}
+
+.mcq-rad.fel {
+  border-color: var(--ml-fel);
+  background: var(--ml-fel-bakgrund);
+}
+
+.mcq-rad.fel .mcq-markering {
+  border-color: var(--ml-fel);
+  background: var(--ml-fel);
+}
+
+.mcq-rad.fel .mcq-markering::before {
+  content: "✕";
+}
+
+/* Feedbacken fälls ut under det valda alternativet */
+.mcq-feedback {
+  padding: 0 0.9rem 0.8rem 3.05rem;
+  animation: ml-fall-ut 0.2s ease-out;
+}
+
+.mcq-feedback p {
+  margin-bottom: 0.4rem;
+}
+
+.mcq-feedback p:last-child {
+  margin-bottom: 0;
+}
+
+.mcq-omdome {
+  font-weight: 700;
+}
+
+.mcq-rad.ratt .mcq-omdome {
+  color: var(--ml-ratt);
+}
+
+.mcq-rad.fel .mcq-omdome {
+  color: var(--ml-fel);
+}
+
+@keyframes ml-fall-ut {
+  from {
+    opacity: 0;
+    transform: translateY(-0.3rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Förklaringsfrågan och planen */
+.forklara,
+.plan {
+  margin: 1rem 0 2rem;
+}
+
+.forklara:not(.klar) .exempelsvar,
+.plan:not(.klar) .exempelplan {
+  display: none;
+}
+
+.svarsfalt {
+  margin-bottom: 0.75rem;
+}
+
+.plan-rad {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.plan-etikett {
+  flex: 0 0 4.5rem;
+  padding-top: 0.45rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.plan-rad textarea {
+  flex: 1 1 auto;
+}
+
+.visa-knapp {
+  margin-top: 0.25rem;
+}
+
+.exempelsvar,
+.exempelplan {
+  margin-top: 0.9rem;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--ml-accent);
+  border-radius: 0.25rem;
+  background: #f8f9fa;
+  animation: ml-fall-ut 0.2s ease-out;
+}
+
+.exempelsvar p:last-child,
+.exempelplan p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 575.98px) {
+  .plan-rad {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .plan-etikett {
+    flex-basis: auto;
+    padding-top: 0;
+  }
+
+  .mcq-feedback {
+    padding-left: 0.9rem;
+  }
+}

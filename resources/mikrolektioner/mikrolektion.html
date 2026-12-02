@@ -1,0 +1,236 @@
+<!--
+  Interaktivitet för mikrolektionerna.
+  Varje lektion läser in den här filen med  include-after-body: mikrolektion.html
+
+  Skriptet letar efter tre sorters block i lektionens .qmd-fil:
+
+  1. Flervalsfråga:  ::: {.mcq}
+     Allt före listan är frågan. Varje punkt i listan är ett alternativ.
+     Första stycket i punkten är alternativet, resten är feedbacken.
+     Rätt alternativ skrivs alltid först. Ordningen blandas när sidan laddas.
+
+  2. Förklaringsfråga:  ::: {.forklara}
+     Frågan följs av ett block  ::: {.exempelsvar}
+     Skriptet lägger in en textruta och knappen "Visa exempelsvar".
+
+  3. Plan:  ::: {.plan}
+     Instruktionen följs av ett block  ::: {.exempelplan}
+     Skriptet lägger in rutorna NÄR och DÅ och knappen "Visa exempelplan".
+
+  Ingenting sparas. Allt händer i besökarens webbläsare.
+-->
+<script>
+(function () {
+  "use strict";
+
+  var raknare = 0;
+
+  function nyttId(prefix) {
+    raknare += 1;
+    return prefix + "-" + raknare;
+  }
+
+  function blanda(lista) {
+    for (var i = lista.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = lista[i];
+      lista[i] = lista[j];
+      lista[j] = tmp;
+    }
+    return lista;
+  }
+
+  // Flyttar alla noder före "stopp" in i ett nytt element
+  function flyttaInnehallFore(block, stopp, klass) {
+    var behallare = document.createElement("div");
+    behallare.className = klass;
+    behallare.id = nyttId(klass);
+    while (block.firstChild && block.firstChild !== stopp) {
+      behallare.appendChild(block.firstChild);
+    }
+    return behallare;
+  }
+
+  // ---------- Flervalsfrågor ----------
+
+  function byggFlerval(block) {
+    var lista = block.querySelector(":scope > ul");
+    if (!lista) return;
+
+    // Frågorna numreras inom sin egen sida
+    var sida = block.closest("main") || document.body;
+    var nummer = Array.prototype.indexOf.call(sida.querySelectorAll(".mcq"), block) + 1;
+
+    var rubrik = document.createElement("p");
+    rubrik.className = "mcq-nummer";
+    rubrik.textContent = "Fråga " + nummer;
+
+    var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
+
+    var alternativ = Array.prototype.map.call(lista.children, function (punkt, index) {
+      var text = document.createElement("span");
+      text.className = "mcq-text";
+      var feedback = document.createElement("div");
+      feedback.className = "mcq-feedback";
+
+      var forstaStycke = punkt.querySelector(":scope > p");
+      if (forstaStycke) {
+        while (forstaStycke.firstChild) text.appendChild(forstaStycke.firstChild);
+        punkt.removeChild(forstaStycke);
+        while (punkt.firstChild) feedback.appendChild(punkt.firstChild);
+      } else {
+        while (punkt.firstChild) text.appendChild(punkt.firstChild);
+      }
+
+      return { ratt: index === 0, text: text, feedback: feedback };
+    });
+
+    var grupp = document.createElement("div");
+    grupp.className = "mcq-alternativ";
+    grupp.setAttribute("role", "group");
+    grupp.setAttribute("aria-labelledby", fraga.id);
+
+    // Läses upp av skärmläsare när ett alternativ väljs
+    var upplasning = document.createElement("div");
+    upplasning.className = "visually-hidden";
+    upplasning.setAttribute("aria-live", "polite");
+
+    blanda(alternativ).forEach(function (alt) {
+      var rad = document.createElement("div");
+      rad.className = "mcq-rad";
+
+      var knapp = document.createElement("button");
+      knapp.type = "button";
+      knapp.className = "mcq-knapp";
+      knapp.setAttribute("aria-pressed", "false");
+
+      var markering = document.createElement("span");
+      markering.className = "mcq-markering";
+      markering.setAttribute("aria-hidden", "true");
+      knapp.appendChild(markering);
+      knapp.appendChild(alt.text);
+
+      var omdome = document.createElement("p");
+      omdome.className = "mcq-omdome";
+      omdome.textContent = alt.ratt ? "Rätt svar." : "Inte riktigt.";
+      alt.feedback.insertBefore(omdome, alt.feedback.firstChild);
+      alt.feedback.hidden = true;
+
+      knapp.addEventListener("click", function () {
+        // Tidigare val nollställs när ett nytt alternativ väljs
+        grupp.querySelectorAll(".mcq-rad").forEach(function (annan) {
+          annan.classList.remove("vald", "ratt", "fel");
+          annan.querySelector(".mcq-knapp").setAttribute("aria-pressed", "false");
+          annan.querySelector(".mcq-feedback").hidden = true;
+        });
+
+        rad.classList.add("vald", alt.ratt ? "ratt" : "fel");
+        knapp.setAttribute("aria-pressed", "true");
+        alt.feedback.hidden = false;
+        upplasning.textContent = alt.feedback.innerText;
+      });
+
+      rad.appendChild(knapp);
+      rad.appendChild(alt.feedback);
+      grupp.appendChild(rad);
+    });
+
+    block.removeChild(lista);
+    block.appendChild(rubrik);
+    block.appendChild(fraga);
+    block.appendChild(grupp);
+    block.appendChild(upplasning);
+  }
+
+  // ---------- Knapp som visar och döljer ett exempel ----------
+
+  function visaKnapp(exempel, visa, dolj) {
+    var knapp = document.createElement("button");
+    knapp.type = "button";
+    knapp.className = "btn btn-outline-primary btn-sm visa-knapp";
+    exempel.id = exempel.id || nyttId("exempel");
+    knapp.setAttribute("aria-controls", exempel.id);
+    exempel.hidden = true;
+
+    function uppdatera() {
+      var oppen = !exempel.hidden;
+      knapp.textContent = oppen ? dolj : visa;
+      knapp.setAttribute("aria-expanded", String(oppen));
+    }
+
+    knapp.addEventListener("click", function () {
+      exempel.hidden = !exempel.hidden;
+      uppdatera();
+    });
+
+    uppdatera();
+    return knapp;
+  }
+
+  // ---------- Förklaringsfrågan ----------
+
+  function byggForklara(block) {
+    var exempel = block.querySelector(":scope > .exempelsvar");
+    if (!exempel) return;
+
+    var fraga = flyttaInnehallFore(block, exempel, "forklara-fraga");
+
+    var falt = document.createElement("textarea");
+    falt.className = "form-control svarsfalt";
+    falt.rows = 5;
+    falt.setAttribute("aria-labelledby", fraga.id);
+
+    var knapp = visaKnapp(exempel, "Visa exempelsvar", "Dölj exempelsvar");
+
+    block.insertBefore(fraga, exempel);
+    block.insertBefore(falt, exempel);
+    block.insertBefore(knapp, exempel);
+    block.classList.add("klar");
+  }
+
+  // ---------- Planen med NÄR och DÅ ----------
+
+  function planRad(etikettText) {
+    var id = nyttId("plan");
+    var rad = document.createElement("div");
+    rad.className = "plan-rad";
+
+    var etikett = document.createElement("label");
+    etikett.className = "plan-etikett";
+    etikett.htmlFor = id;
+    etikett.textContent = etikettText;
+
+    var falt = document.createElement("textarea");
+    falt.className = "form-control";
+    falt.id = id;
+    falt.rows = 2;
+
+    rad.appendChild(etikett);
+    rad.appendChild(falt);
+    return rad;
+  }
+
+  function byggPlan(block) {
+    var exempel = block.querySelector(":scope > .exempelplan");
+    if (!exempel) return;
+
+    var instruktion = flyttaInnehallFore(block, exempel, "plan-instruktion");
+
+    var falt = document.createElement("div");
+    falt.className = "plan-falt";
+    falt.appendChild(planRad("NÄR"));
+    falt.appendChild(planRad("DÅ"));
+
+    var knapp = visaKnapp(exempel, "Visa exempelplan", "Dölj exempelplan");
+
+    block.insertBefore(instruktion, exempel);
+    block.insertBefore(falt, exempel);
+    block.insertBefore(knapp, exempel);
+    block.classList.add("klar");
+  }
+
+  document.querySelectorAll(".mcq").forEach(byggFlerval);
+  document.querySelectorAll(".forklara").forEach(byggForklara);
+  document.querySelectorAll(".plan").forEach(byggPlan);
+})();
+</script>

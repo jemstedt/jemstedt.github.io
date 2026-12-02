@@ -1,0 +1,59 @@
+---
+title: "Mikrolektioner om goda studievanor"
+toc: false
+search: false
+css: mikrolektioner/mikrolektioner.css
+---
+
+```{=html}
+<!--
+  Sidan länkas inte från resurssidan och är undantagen från sajtens sökfunktion
+  (search: false), så den nås bara via direktlänken:
+  jemstedt.se/resources/mikrolektioner.html
+-->
+```
+
+::: {.callout-warning appearance="simple"}
+**Under uppbyggnad.** Den här resursen håller på att byggas upp. Innehållet kan ändras, och du använder det på egen risk.
+:::
+
+Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga lärande och välmående. Lektionerna är skapade för dig som är student på universitetet, men alla är välkomna. I varje lektion ser du en kort video, svarar på några frågor och gör en plan för hur du ska använda strategin i dina egna studier. Klicka på ett kort för att börja.
+
+```{=html}
+<!--
+  Så lägger du till en ny lektion:
+  1. Kopiera en lektion i mappen mikrolektioner/ och ändra innehållet.
+  2. Lägg en bild i mikrolektioner/bilder/ (gärna i formatet 16:9).
+  3. Kopiera ett kort nedan och ändra bild, länk, titel och beskrivning.
+
+  Så lägger du till en ny kategori:
+  Kopiera en rubrik (##) och rutnätet under den (::::: kortgrid ... :::::).
+  Korttitlarna skrivs som svar på kategorins fråga.
+
+  Rutnätet anpassar själv antalet kolumner efter skärmens bredd.
+-->
+```
+
+## Vad kan du göra för att inte glömma det du lär dig?
+
+::::::: kortgrid
+:::: kort
+![](mikrolektioner/bilder/distributed_practice_kort.svg)
+
+::: kortinnehall
+[**Öva flera gånger, med tid emellan**](mikrolektioner/distributed_practice.qmd){.stretched-link}
+
+Även om det känns som att du behärskar något efter en lektion eller övning på egen hand, glömmer du snabbt det du lär dig om det inte repiteras på rätt sätt. Här får du lära dig varför och hur du kan utnyttja fördelad övning som en studiestrategi.
+:::
+::::
+
+:::: kort
+![](mikrolektioner/bilder/retrieval_practice.svg)
+
+::: kortinnehall
+[**Svara och förklara med det du har i minnet**](mikrolektioner/retrieval_practice.qmd){.stretched-link}
+
+Många gånger gynnas vi mer av att att försöka minnas än att läsa om. Här ser du varför och hur kan utnytta minnesåterkallning som en studiestrategi.
+:::
+::::
+:::::::

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="titel">
+  <title id="titel">Samma mängd övning, samlad på en dag eller fördelad över flera dagar</title>
+
+  <!-- Bakgrund i samma ton som de andra korten -->
+  <rect x="0" y="0" width="800" height="450" fill="#faebe5"/>
+
+  <!-- Tre rader -->
+  <g fill="#fff8f5">
+    <rect x="90" y="48" width="620" height="90" rx="12"/>
+    <rect x="90" y="156" width="620" height="90" rx="12"/>
+    <rect x="90" y="264" width="620" height="90" rx="12"/>
+  </g>
+
+  <!-- Samlad övning: allt på dag 6 -->
+  <g fill="#eb6864">
+    <rect x="573" y="56" width="34" height="34" rx="5"/>
+    <rect x="613" y="56" width="34" height="34" rx="5"/>
+    <rect x="653" y="56" width="34" height="34" rx="5"/>
+    <rect x="573" y="96" width="34" height="34" rx="5"/>
+    <rect x="613" y="96" width="34" height="34" rx="5"/>
+    <rect x="653" y="96" width="34" height="34" rx="5"/>
+  </g>
+
+  <!-- Fördelad övning: två pass på dag 2, 4 och 6 -->
+  <g fill="#a8323e">
+    <rect x="245" y="164" width="34" height="34" rx="5"/>
+    <rect x="245" y="204" width="34" height="34" rx="5"/>
+    <rect x="429" y="164" width="34" height="34" rx="5"/>
+    <rect x="429" y="204" width="34" height="34" rx="5"/>
+    <rect x="613" y="164" width="34" height="34" rx="5"/>
+    <rect x="613" y="204" width="34" height="34" rx="5"/>
+  </g>
+
+  <!-- Mer fördelad övning: ett pass varje dag -->
+  <g fill="#6c1827">
+    <rect x="153" y="292" width="34" height="34" rx="5"/>
+    <rect x="245" y="292" width="34" height="34" rx="5"/>
+    <rect x="337" y="292" width="34" height="34" rx="5"/>
+    <rect x="429" y="292" width="34" height="34" rx="5"/>
+    <rect x="521" y="292" width="34" height="34" rx="5"/>
+    <rect x="613" y="292" width="34" height="34" rx="5"/>
+  </g>
+
+  <!-- Tidslinje -->
+  <g stroke="#40474e" stroke-width="2.5" stroke-linecap="round">
+    <line x1="90" y1="392" x2="700" y2="392"/>
+    <line x1="170" y1="383" x2="170" y2="401"/>
+    <line x1="262" y1="383" x2="262" y2="401"/>
+    <line x1="354" y1="383" x2="354" y2="401"/>
+    <line x1="446" y1="383" x2="446" y2="401"/>
+    <line x1="538" y1="383" x2="538" y2="401"/>
+    <line x1="630" y1="383" x2="630" y2="401"/>
+  </g>
+  <polygon points="714,392 698,385 698,399" fill="#40474e"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 480" width="1400" height="480" role="img" aria-labelledby="titel beskrivning">
+  <title id="titel">Samlad, fördelad och mer fördelad övning</title>
+  <desc id="beskrivning">Tre rader med sex lika stora rutor var, längs en tidslinje från dag 1 till dag 6. Samlad övning: alla sex rutor på dag 6. Fördelad övning: två rutor på dag 2, dag 4 och dag 6. Mer fördelad övning: en ruta på varje dag.</desc>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+    <!-- Rad 1: Samlad övning (alla sex pass på dag 6) -->
+    <rect x="0" y="0" width="1400" height="116" rx="12" fill="#f5efeb"/>
+    <text x="33" y="67" font-size="26" font-weight="bold" fill="#bf3f3b">Samlad övning</text>
+    <g fill="#eb6864">
+      <rect x="1169" y="8" width="46" height="46" rx="6"/>
+      <rect x="1222" y="8" width="46" height="46" rx="6"/>
+      <rect x="1275" y="8" width="46" height="46" rx="6"/>
+      <rect x="1169" y="61" width="46" height="46" rx="6"/>
+      <rect x="1222" y="61" width="46" height="46" rx="6"/>
+      <rect x="1275" y="61" width="46" height="46" rx="6"/>
+    </g>
+
+    <!-- Rad 2: Fördelad övning (två pass på dag 2, 4 och 6) -->
+    <rect x="0" y="136" width="1400" height="116" rx="12" fill="#f5efeb"/>
+    <text x="33" y="203" font-size="26" font-weight="bold" fill="#9b2c37">Fördelad övning</text>
+    <g fill="#a8323e">
+      <rect x="642" y="144" width="46" height="46" rx="6"/>
+      <rect x="642" y="197" width="46" height="46" rx="6"/>
+      <rect x="932" y="144" width="46" height="46" rx="6"/>
+      <rect x="932" y="197" width="46" height="46" rx="6"/>
+      <rect x="1222" y="144" width="46" height="46" rx="6"/>
+      <rect x="1222" y="197" width="46" height="46" rx="6"/>
+    </g>
+
+    <!-- Rad 3: Mer fördelad övning (ett pass varje dag) -->
+    <rect x="0" y="272" width="1400" height="116" rx="12" fill="#f5efeb"/>
+    <text x="33" y="339" font-size="26" font-weight="bold" fill="#6c1827">Mer fördelad övning</text>
+    <g fill="#6c1827">
+      <rect x="497" y="307" width="46" height="46" rx="6"/>
+      <rect x="642" y="307" width="46" height="46" rx="6"/>
+      <rect x="787" y="307" width="46" height="46" rx="6"/>
+      <rect x="932" y="307" width="46" height="46" rx="6"/>
+      <rect x="1077" y="307" width="46" height="46" rx="6"/>
+      <rect x="1222" y="307" width="46" height="46" rx="6"/>
+    </g>
+
+    <!-- Tidslinje -->
+    <g stroke="#40474e" stroke-width="2">
+      <line x1="420" y1="428" x2="1382" y2="428"/>
+      <line x1="520" y1="418" x2="520" y2="438"/>
+      <line x1="665" y1="418" x2="665" y2="438"/>
+      <line x1="810" y1="418" x2="810" y2="438"/>
+      <line x1="955" y1="418" x2="955" y2="438"/>
+      <line x1="1100" y1="418" x2="1100" y2="438"/>
+      <line x1="1245" y1="418" x2="1245" y2="438"/>
+    </g>
+    <polygon points="1394,428 1380,422 1380,434" fill="#40474e"/>
+
+    <g font-size="22" fill="#4b5259" text-anchor="middle">
+      <text x="520" y="468">Dag 1</text>
+      <text x="665" y="468">Dag 2</text>
+      <text x="810" y="468">Dag 3</text>
+      <text x="955" y="468">Dag 4</text>
+      <text x="1100" y="468">Dag 5</text>
+      <text x="1245" y="468">Dag 6</text>
+      <text x="1394" y="468" text-anchor="end">Tid</text>
+    </g>
+
+  </g>
+</svg>

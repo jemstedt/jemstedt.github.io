@@ -1,0 +1,132 @@
+---
+title: "Varför ska du öva flera gånger?"
+toc: false
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+Även om det känns som att du behärskar något efter att ha läst en text, sett en video, deltagit i en lektion, eller övat på andra sätt, glömmer du ofta snabbt det du lärt dig om det inte repeteras på rätt sätt. Om du repeterar samma aktivitet igen, strax efter att du genomfört den, kommer den inte bidra till ditt lärande på samma sätt som om du medvetet låter lite glömska ske innan du genomför den igen.
+
+## Vad är fördelad övning?
+
+Fördelad övning betyder att du sprider ut övningen över flera tillfällen med tid emellan. Motsatsen är samlad övning, där du övar på allt vid ett och samma tillfälle. I bilden står varje ruta för lika mycket övning. Alla tre raderna innehåller alltså lika mycket övning, men den är fördelad på olika sätt över tid.
+
+![](bilder/distributed_practice.svg){fig-alt="Tre rader med sex lika stora rutor var, längs en tidslinje från dag 1 till dag 6. Samlad övning: alla sex rutor på dag 6. Fördelad övning: två rutor på dag 2, dag 4 och dag 6. Mer fördelad övning: en ruta på varje dag."}
+
+Hur lång tid ska det gå mellan tillfällena? Vänta så länge att det känns lite svårt att genomföra din övning (t.ex. svara på en fråga), men inte så länge att du inte längre kan få fram det du har lärt dig. Det är när du behöver anstränga dig men fortfarande kan lyckas som kunskapen förankras i minnet.
+
+Fördelad övning behöver inte betyda att du gör samma sak varje gång. Det kan också betyda att du övar på samma innehåll på olika sätt över tid. Det sker ofta redan i en kurs, till exempel när du först läser kurslitteraturen, därefter går på en föreläsning, sedan gör övningsfrågor och till sist diskuterar materialet med dina kurskamrater. Mellan tillfällena går det tid, och då är övningen fördelad. Det kan ändå löna sig att medvetet lägga till fler sådana tillfällen själv. Om du dessutom varierar hur du övar kan det bli både intressantare och effektivare, eftersom du får tänka på innehållet på ett nytt sätt varje gång. Men när du varierar bör det inte gå för lång tid mellan gångerna, annars kan det bli svårt att koppla ihop det nya med det du gjorde förra gången.
+
+## Ett exempel från forskningen
+
+::: video-platshallare
+Videon kommer snart.
+:::
+
+<!-- Byt ut rutan ovan mot videon, till exempel: {{{< video https://www.youtube.com/watch?v=XXXXXXXX >}}} -->
+
+## Frågor
+
+::: {.callout-note appearance="simple"}
+Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
+:::
+
+```{=html}
+<!--
+  Så skriver du en flervalsfråga:
+  Första stycket är frågan. Varje punkt i listan är ett alternativ.
+  I varje punkt är första stycket alternativet och andra stycket feedbacken.
+  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+-->
+```
+
+::: mcq
+Om du väntar några dagar innan du övar på samma sak igen känns det svårare att komma ihåg. Hur påverkar det ditt lärande?
+
+- Du lär dig mer, eftersom tankarna som ansträngningen medför stärker lärandet.
+
+  Det här kallas för en önskvärd svårighet. Det är inte själva ansträngningen som gör att du lär dig, utan det du tänker när du anstränger dig. När något är lätt att komma ihåg behöver du inte tänka så mycket, och då händer inte så mycket med minnet. När det är svårare att få fram svaret går du igenom det du kan om ämnet för att hitta det. När du sedan hittar svaret är det de tankarna som stärker kunskapen i minnet, så att du minns det längre.
+
+- Du lär dig mer ju längre du väntar, så det bästa är att vänta så länge som möjligt.
+
+  Svårigheten är bara önskvärd så länge du fortfarande lyckas. Om det har blivit så svårt att du inte kan få fram svaret alls leder ansträngningen inte till tankar som hjälper dig. Vänta så länge att det känns lite svårt, men inte så länge att du inte lyckas.
+
+- Du lär dig mindre, eftersom det är bättre att öva medan det fortfarande går lätt.
+
+  Att öva medan allt är färskt känns lätt, och därför känns det som att det fungerar. Men när svaret kommer direkt behöver du inte tänka så mycket, och då gör övningen inte så stor skillnad för minnet. Det är när du behöver leta lite efter svaret och sedan hittar det som minnet blir starkare.
+:::
+
+::: mcq
+De två studenterna A och B övar på samma begrepp i tre timmar var. A övar tre timmar kvällen före tentan. B övar en timme i veckan i tre veckor. Vem minns troligen mest en månad efter tentan?
+
+- B, eftersom hon hann glömma lite mellan gångerna och fick tänka mer för att komma ihåg.
+
+  Mellan gångerna hinner B glömma lite. När hon övar igen kommer svaren inte direkt, och då går hon igenom det hon kan om begreppen för att hitta dem. När hon hittar dem är det de tankarna som stärker kunskapen i minnet. A övar allt medan det är färskt, och då kommer svaren så lätt att hon inte behöver tänka så mycket.
+
+- A, eftersom hon övade närmast tentan.
+
+  Att plugga intensivt kvällen före kan räcka för själva tentan, eftersom allt är färskt. Men just därför kommer svaren lätt under övningen, och då behöver A inte tänka så mycket. Det händer inte så mycket med minnet, och mycket av det hon övat glöms snabbt efter tentan.
+
+- Båda minns lika mycket, eftersom de övade lika länge.
+
+  Det spelar roll hur övningen fördelas, inte bara hur länge du övar. När B kommer tillbaka efter en vecka har hon glömt lite och behöver leta efter svaren. Då behöver hon tänka mer för att få fram dem, och det är de tankarna som gör att samma tid ger mer när den sprids ut.
+:::
+
+::: mcq
+När du läser samma text flera gånger i rad känns det ofta som att du kan den allt bättre. Hur ska du tolka den känslan?
+
+- Med försiktighet, eftersom texten känns bekant även om du inte har tänkt så mycket på innehållet.
+
+  Det som känns lätt just nu är inte alltid det som fastnar. När du läser texten igen direkt känns den bekant, och då behöver du inte tänka så mycket. Det känns som att det går bra, men det händer inte så mycket med minnet. Om du väntar en tid innan du går tillbaka till innehållet känns det svårare, och då behöver du tänka mer på det du läser. Det är de tankarna som gör att du minns det längre.
+
+- Som ett tecken på att du har lärt dig texten och kan gå vidare.
+
+  Känslan av att det går lätt kommer ofta av att texten är bekant. Men att känna igen en text är inte samma sak som att kunna få fram innehållet om en vecka. När du läser samma text i rad behöver du inte tänka så mycket, och då händer inte så mycket med minnet.
+
+- Som ett tecken på att du behöver läsa texten ännu fler gånger i rad.
+
+  För varje läsning i rad blir texten mer bekant, och du behöver tänka allt mindre. Därför ger varje ny läsning mindre än den förra. Det är bättre att vänta en tid och sedan gå tillbaka till innehållet. Då behöver du tänka mer på det du läser, och det stärker minnet.
+:::
+
+::: mcq
+I en kurs möter du ofta samma innehåll flera gånger, till exempel i kurslitteraturen, på en föreläsning och på ett seminarium. Vad kan du göra för att lära dig mer?
+
+- Lägga till egna tillfällen och variera hur du övar.
+
+  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. Om du dessutom varierar hur du övar, till exempel med övningsfrågor eller genom att diskutera med en kurskamrat, får du tänka på innehållet på ett nytt sätt varje gång. Det är de tankarna som stärker kunskapen i minnet. Att variera gör det också ofta intressantare än att göra samma sak om och om igen.
+
+- Inget mer, eftersom kursen redan sprider ut övningen åt dig.
+
+  Kursens upplägg är en bra grund, eftersom du möter innehållet flera gånger med tid emellan. Men det är ofta bara några få tillfällen. Om du själv lägger till fler kommer du tillbaka till innehållet oftare, och varje gång behöver du tänka på det igen.
+
+- Hitta det sätt att öva som känns bäst och sedan alltid öva så.
+
+  Det som känns bäst är ofta det som känns lättast. Om du alltid övar på samma sätt blir det dessutom lättare för varje gång, och då behöver du inte tänka så mycket. När du varierar hur du övar får du tänka på innehållet på ett nytt sätt, och det stärker minnet.
+:::
+
+## Förklara med egna ord
+
+:::: forklara
+Varför är det bättre att sprida ut övningen över flera dagar än att öva lika länge vid ett enda tillfälle? Skriv ditt svar och jämför sedan med exempelsvaret.
+
+::: exempelsvar
+När jag övar allt vid ett tillfälle är informationen färsk hela tiden. Svaren kommer lätt, och då behöver jag inte tänka så mycket. Övningen känns bra, men den gör inte så stor skillnad för hur länge jag minns. Om jag i stället väntar några dagar hinner jag glömma lite. Då måste jag gå igenom det jag kan om ämnet för att få fram svaret. När jag lyckas är det de tankarna som gör att minnet blir starkare. Därför ska jag inte vänta så länge att jag inte kan få fram svaret alls. Efter varje ny omgång glömmer jag dessutom långsammare än förra gången.
+:::
+::::
+
+## Gör en plan
+
+:::: plan
+Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som återkommer varje vecka och som är lätt att känna igen, till exempel något du alltid gör en viss dag. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du vad du ska göra. Var så konkret att du vet exakt hur du ska börja.
+
+::: exempelplan
+**NÄR** jag har ätit lunch på fredagar, **DÅ** tar jag 20 minuter och repeterar det vi har haft i kursen den här veckan och veckan innan.
+:::
+::::
+
+------------------------------------------------------------------------
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}

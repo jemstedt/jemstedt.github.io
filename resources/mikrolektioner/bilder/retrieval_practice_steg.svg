@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="titel beskrivning">
+  <title id="titel">Fyra steg för att testa dig själv</title>
+  <desc id="beskrivning">Fyra steg: 1. Förstå, läs, lyssna eller titta på det du ska lära dig. 2. Lägg undan materialet så att du inte ser det. 3. Minns och förklara, skriv ned det du minns eller förklara med egna ord. 4. Kontrollera vad du missade. En pil går från steg 4 tillbaka till steg 3 med texten Gör om efter några dagar.</desc>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <rect x="1" y="1" width="408" height="168" rx="12" fill="#fbe3e1" stroke="#eb6864" stroke-width="2"/><circle cx="36" cy="38" r="20" fill="#6c1827"/><text x="36" y="45" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text><text x="66" y="47" font-size="26" font-weight="bold" fill="#6c1827">Förstå</text><text x="24" y="94" font-size="19" fill="#40474e">Läs, lyssna eller titta</text><text x="24" y="122" font-size="19" fill="#40474e">på det du ska lära dig.</text><g transform="translate(290 92) scale(1.04167)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 13 C19 9.5 12 9.5 5 10.5 V37.5 C12 36.5 19 36.5 24 40 C29 36.5 36 36.5 43 37.5 V10.5 C36 9.5 29 9.5 24 13 Z" fill="#fbe3e1" stroke="#6c1827"/>
+    <path d="M24 13 V40" stroke="#6c1827"/>
+    <path d="M10 18 H19 M10 24 H19 M10 30 H17 M29 18 H38 M29 24 H38 M29 30 H36" stroke="#6c1827" stroke-width="2"/></g><g transform="translate(348 92) scale(1.04167)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="19" y="5" width="26" height="19" rx="1.5" fill="#fbe3e1" stroke="#6c1827"/>
+    <path d="M24 19 L29 14 L33 17 L40 10" stroke="#6c1827" stroke-width="2"/>
+    <circle cx="10" cy="16" r="4.5" fill="#fbe3e1" stroke="#6c1827"/>
+    <path d="M3 44 V32 C3 27.5 6 24.5 10 24.5 C14 24.5 17 27.5 17 32 V44" fill="#fbe3e1" stroke="#6c1827"/>
+    <path d="M15.5 29 L22.5 23" stroke="#6c1827"/></g>
+    <rect x="490" y="0" width="410" height="170" rx="12" fill="#f5efeb"/><circle cx="526" cy="38" r="20" fill="#6c1827"/><text x="526" y="45" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text><text x="556" y="47" font-size="26" font-weight="bold" fill="#6c1827">Lägg undan</text><text x="514" y="94" font-size="19" fill="#40474e">Lägg undan materialet</text><text x="514" y="122" font-size="19" fill="#40474e">så att du inte ser det.</text><g transform="translate(804 82) scale(1.25)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 24 C10 14.5 17 10.5 24 10.5 C31 10.5 38 14.5 44 24 C38 33.5 31 37.5 24 37.5 C17 37.5 10 33.5 4 24 Z" fill="#f5efeb" stroke="#6c1827"/>
+    <circle cx="24" cy="24" r="6" fill="#f5efeb" stroke="#6c1827"/>
+    <path d="M8 42 L40 6" stroke="#f5efeb" stroke-width="7"/>
+    <path d="M8 42 L40 6" stroke="#6c1827"/></g>
+    <rect x="0" y="250" width="410" height="170" rx="12" fill="#6c1827"/><circle cx="36" cy="288" r="20" fill="#ffffff"/><text x="36" y="295" font-size="21" font-weight="bold" fill="#6c1827" text-anchor="middle">3</text><text x="66" y="297" font-size="26" font-weight="bold" fill="#ffffff">Minns och förklara</text><text x="24" y="344" font-size="19" fill="#f5efeb">Tänk efter vad du minns</text><text x="24" y="372" font-size="19" fill="#f5efeb">och skriv ned det eller</text><text x="24" y="400" font-size="19" fill="#f5efeb">förklara med egna ord.</text><g transform="translate(290 342) scale(1.04167)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="15" cy="27" r="7.5" fill="#6c1827" stroke="#ffffff"/>
+    <path d="M3 46 C3 40 8 36.5 15 36.5 C22 36.5 27 40 27 46" fill="#6c1827" stroke="#ffffff"/>
+    <circle cx="26" cy="18" r="1.8" fill="#ffffff" stroke="none"/>
+    <circle cx="30.5" cy="13" r="2.6" fill="#6c1827" stroke="#ffffff" stroke-width="2"/>
+    <ellipse cx="38.5" cy="8.5" rx="7.5" ry="5.5" fill="#6c1827" stroke="#ffffff"/></g><g transform="translate(348 342) scale(1.04167)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="5" width="26" height="35" rx="2.5" fill="#6c1827" stroke="#ffffff"/>
+    <path d="M9 13 H25 M9 19 H25 M9 25 H20 M9 31 H16" stroke="#ffffff" stroke-width="2"/>
+    <polygon points="21,39 28.2,36.3 46.3,18.3 41.7,13.7 23.7,31.8" fill="#6c1827" stroke="#ffffff"/>
+    <path d="M23.7 31.8 L28.2 36.3 M38.2 17.2 L42.8 21.8" stroke="#ffffff" stroke-width="2"/></g>
+    <rect x="490" y="250" width="410" height="170" rx="12" fill="#f5efeb"/><circle cx="526" cy="288" r="20" fill="#6c1827"/><text x="526" y="295" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text><text x="556" y="297" font-size="26" font-weight="bold" fill="#6c1827">Kontrollera</text><text x="514" y="344" font-size="19" fill="#40474e">Jämför med materialet</text><text x="514" y="372" font-size="19" fill="#40474e">och se vad du missade.</text><g transform="translate(804 332) scale(1.25)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="18" fill="#f5efeb" stroke="#6c1827"/>
+    <path d="M15.5 24.5 L21.5 30.5 L33 18.5" stroke="#6c1827" stroke-width="3"/></g>
+    <g stroke="#40474e" stroke-width="2.5" fill="none"><line x1="418" y1="85" x2="474" y2="85"/><path d="M695,178 V212 H205 V234"/><line x1="418" y1="335" x2="474" y2="335"/><path d="M695,428 V456 Q695,476 675,476 H225 Q205,476 205,456 V442"/></g>
+    <g fill="#40474e"><polygon points="486,85 472,78 472,92"/><polygon points="205,246 198,232 212,232"/><polygon points="486,335 472,328 472,342"/><polygon points="205,430 198,444 212,444"/></g>
+    <text x="450" y="508" font-size="20" fill="#4b5259" text-anchor="middle">Gör om efter några dagar</text>
+  </g>
+</svg>
