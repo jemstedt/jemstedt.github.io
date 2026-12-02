@@ -1,0 +1,178 @@
+---
+title: "[Resurser till boken Undervisning på kognitionsvetenskaplig grund]{.sv}[Resources for the book Undervisning på kognitionsvetenskaplig grund]{.en}"
+format:
+  html:
+    css: ../styles.css
+    title-block-style: none
+---
+
+[[← Tillbaka till resurser](../resources.qmd){.button}]{.sv}[[← Back to Resources](../resources.qmd){.button}]{.en}
+
+::::::: book-hero
+::: book-hero-cover
+![](images/undervisning_omslag.jpg){fig-alt="Omslaget till boken Undervisning på kognitionsvetenskaplig grund av Jonas Linderoth och Andreas Jemstedt"}
+:::
+
+::::: book-hero-text
+[Resurser till boken]{.sv}[Resources for the book]{.en}
+
+# Undervisning på kognitions­vetenskaplig grund
+
+[Jonas Linderoth & Andreas Jemstedt · Natur & Kultur, 2026]{.book-hero-byline}
+
+::: sv
+Boken visar hur forskning om minne och lärande kan omsättas i planering och genomförande av undervisning. Här finns material som gör det lättare att arbeta vidare med bokens innehåll, på egen hand eller tillsammans med kollegor.
+
+Allt material är fritt att ladda ner, skriva ut och använda.
+:::
+
+::: en
+The book shows how research on memory and learning can be put into practice when planning and teaching lessons. Here you will find material that makes it easier to keep working with the book's content, on your own or together with colleagues.
+
+All material is free to download, print and use. The book and the material are in Swedish.
+:::
+:::::
+:::::::
+
+# [Frågekort / flash cards för utskrift]{.sv} [Printable flashcards]{.en}
+
+::: sv
+Frågekorten täcker de viktigaste begreppen från boken. Var noga med att skriva ut korten med dubbelsidig utskrift så att begrepp/fråga matchas med rätt definition/svar.
+:::
+
+::: en
+The flashcards cover the most important concepts from the book. Make sure to print the cards double-sided so that each concept or question lines up with the right definition or answer.
+:::
+
+[[Ladda ner frågekorten som PDF](files/Fragekort_pa_de_viktigaste_begreppen.pdf){.btn .btn-primary download="Fragekort_pa_de_viktigaste_begreppen.pdf"}]{.sv}[[Download the flashcards as a PDF](files/Fragekort_pa_de_viktigaste_begreppen.pdf){.btn .btn-primary download="Fragekort_pa_de_viktigaste_begreppen.pdf"}]{.en}
+
+# [Förslag på fortbildningsträffar]{.sv} [Suggested professional development sessions]{.en}
+
+::: sv
+Materialet är ett stöd för dig som leder lärares gemensamma arbete med undervisning på kognitionsvetenskaplig grund. Det innehåller förslag på träffar om fem teman: vikten av förkunskaper, kognitiv belastning, prestation och lärande, minnesåterkallning samt expertblindhet och responsiv undervisning. Varje träff har en kort förklaring, övningar och diskussionsfrågor, tips på filmer och hänvisningar till relevanta sidor i boken. Uppläggen kan användas direkt eller anpassas efter behov. Träffen om minnesåterkallning använder frågekorten ovan. Materialet är skrivet av Jonas Linderoth.
+:::
+
+::: en
+This material supports those who lead teachers' joint work on teaching grounded in cognitive science. It contains suggested sessions on five themes: the importance of prior knowledge, cognitive load, performance and learning, retrieval practice, and expert blindness and responsive teaching. Each session has a short explanation, exercises and discussion questions, film suggestions, and references to relevant pages in the book. The plans can be used as they are or adapted as needed. The session on retrieval practice uses the flashcards above. The material was written by Jonas Linderoth.
+:::
+
+[[Ladda ner förslagen på träffar som PDF](files/Forslag_pa_fortbildningstraffar.pdf){.btn .btn-primary download="Forslag_pa_fortbildningstraffar.pdf"}]{.sv}[[Download the session suggestions as a PDF](files/Forslag_pa_fortbildningstraffar.pdf){.btn .btn-primary download="Forslag_pa_fortbildningstraffar.pdf"}]{.en}
+
+[[← Tillbaka till resurser](../resources.qmd){.button}]{.sv}[[← Back to Resources](../resources.qmd){.button}]{.en}
+
+```{=html}
+<style>
+  /* Bokens hero överst på sidan, färger hämtade från omslaget */
+  .book-hero {
+    display: grid;
+    grid-template-columns: minmax(150px, 230px) 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    margin: 1.5rem 0 3rem;
+    padding: 2.25rem 2.5rem;
+    background: #f5e7d8;
+    border-radius: 14px;
+    color: #2a2223;
+  }
+
+  .book-hero-cover p,
+  .book-hero-cover figure,
+  .book-hero-cover .quarto-figure {
+    margin: 0;
+  }
+
+  .book-hero-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px 6px 6px 3px;
+    box-shadow:
+      0 14px 30px rgba(70, 20, 30, 0.28),
+      0 3px 8px rgba(70, 20, 30, 0.18);
+  }
+
+  .book-hero-text {
+    min-width: 0;
+  }
+
+  .book-hero-text p:has(.book-hero-eyebrow) {
+    margin-bottom: 0.35rem;
+  }
+
+  .book-hero-eyebrow {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #6b1a28;
+  }
+
+  .book-hero h1 {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    border: none;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #6b1a28;
+    overflow-wrap: break-word;
+  }
+
+  .book-hero-text p:has(.book-hero-byline) {
+    margin-bottom: 1.25rem;
+  }
+
+  .book-hero-byline {
+    display: block;
+    font-size: 0.95rem;
+    color: #5c4a4c;
+  }
+
+  .book-hero-text p {
+    margin-bottom: 0.9rem;
+  }
+
+  .book-hero-text p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 700px) {
+    .book-hero {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      padding: 1.75rem 1.25rem;
+    }
+
+    .book-hero-cover {
+      max-width: 190px;
+      margin: 0 auto;
+    }
+
+    .book-hero-eyebrow,
+    .book-hero h1,
+    .book-hero-byline {
+      text-align: center;
+    }
+
+    .book-hero h1 {
+      font-size: 1.6rem;
+    }
+  }
+
+  @media (max-width: 400px) {
+    .book-hero {
+      padding: 1.5rem 1rem;
+      border-radius: 10px;
+    }
+
+    .book-hero-cover {
+      max-width: 160px;
+    }
+
+    .book-hero h1 {
+      font-size: 1.4rem;
+    }
+  }
+</style>
+```
