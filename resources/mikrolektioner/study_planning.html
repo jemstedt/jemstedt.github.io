@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="sv" xml:lang="sv"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Varför ska du planera dina studier? – Andreas Jemstedt</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-2a4f2bfc591cd5498fe57ca28617a45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Inget resultat",
+    "search-matching-documents-text": "matchande dokument",
+    "search-copy-link-title": "Kopiera länk för att söka",
+    "search-hide-matches-text": "Göm ytterligare resultat",
+    "search-more-match-text": "annat resultat i detta dokument",
+    "search-more-matches-text": "fler resultat i detta dokument",
+    "search-clear-button-title": "Rensa",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Avbryt",
+    "search-submit-button-title": "Verkställ",
+    "search-label": "Sök"
+  }
+}</script>
+<!--
+  Language switch for the website.
+
+  Swedish is the default. English is shown when <html> has the class "lang-en".
+  In the .qmd files:
+    - Swedish text goes in  ::: sv  ...  :::   or  [text]{.sv}
+    - English text goes in  ::: en  ...  :::   or  [text]{.en}
+    - Anything outside these blocks (code, prompts, reference lists, images)
+      is shown in both languages and is never translated.
+
+  The visitor's choice is remembered between pages. A link ending in
+  ?lang=en (for example jemstedt.se/research.html?lang=en) opens the
+  English version directly.
+-->
+<style>
+  html:not(.lang-en) .en,
+  html.lang-en .sv {
+    display: none !important;
+  }
+
+  .lang-switch {
+    background: none;
+    border: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  /* Quarto orders the navbar with flexbox: this puts the button at the far right */
+  .lang-switch-item {
+    display: flex;
+    align-items: center;
+    order: 1000;
+    margin-left: 0.5rem;
+  }
+
+  /* On phones the button shows EN / SV so it fits on the same line as the name */
+  .lang-switch-short {
+    display: none;
+  }
+
+  @media (max-width: 991.98px) {
+    .lang-switch-item {
+      margin-left: 0.25rem;
+    }
+
+    .lang-switch.nav-link {
+      padding: 0.1rem 0.45rem;
+      border: 1px solid currentColor;
+      border-radius: 0.3rem;
+      font-size: 0.85rem;
+    }
+
+    .lang-switch .bi,
+    .lang-switch-label {
+      display: none;
+    }
+
+    .lang-switch-short {
+      display: inline;
+    }
+  }
+
+  /* Small phones: make room for the button next to the site name */
+  @media (max-width: 385px) {
+    .navbar-brand-container {
+      max-width: calc(100% - 135px) !important;
+    }
+
+    .navbar-brand .navbar-title {
+      font-size: 1rem;
+    }
+  }
+</style>
+
+<script>
+  (function () {
+    var KEY = "site-lang";
+    var lang = "sv";
+
+    try {
+      var fromUrl = new URLSearchParams(window.location.search).get("lang");
+      if (fromUrl === "en" || fromUrl === "sv") {
+        lang = fromUrl;
+        localStorage.setItem(KEY, lang);
+      } else if (localStorage.getItem(KEY) === "en") {
+        lang = "en";
+      }
+    } catch (e) {}
+
+    // Set before the page is drawn, so the wrong language never flashes.
+    document.documentElement.classList.toggle("lang-en", lang === "en");
+    document.documentElement.lang = lang;
+
+    // Interface texts that Quarto writes in Swedish (lang: sv in _quarto.yml).
+    var UI_EN = {
+      "På denna sida": "On this page",
+      "Visa kod": "Show code",
+      "Dölj kod": "Hide code",
+      "Kod": "Code",
+      "Kopiera till urklipp": "Copy to Clipboard"
+    };
+
+    function swapText(el, attr) {
+      var key = attr ? "svAttr" : "svText";
+      if (!(key in el.dataset)) {
+        el.dataset[key] = attr ? el.getAttribute(attr) : el.textContent.trim();
+      }
+      var sv = el.dataset[key];
+      var value = lang === "en" && UI_EN[sv] ? UI_EN[sv] : sv;
+      if (attr) {
+        el.setAttribute(attr, value);
+      } else {
+        el.textContent = value;
+      }
+    }
+
+    var originalTitle = document.title;
+
+    function apply() {
+      var html = document.documentElement;
+      html.classList.toggle("lang-en", lang === "en");
+      html.lang = lang;
+
+      document.querySelectorAll("#toc-title, details.code-fold > summary").forEach(function (el) {
+        swapText(el);
+      });
+      document.querySelectorAll(".code-copy-button[title]").forEach(function (el) {
+        swapText(el, "title");
+      });
+
+      // Browser tab title
+      var sv = document.querySelector("h1.title .sv");
+      var en = document.querySelector("h1.title .en");
+      document.title = lang === "en" && sv && en
+        ? originalTitle.replace(sv.textContent.trim(), en.textContent.trim())
+        : originalTitle;
+
+      // Button label shows the language you can switch to
+      var btn = document.querySelector(".lang-switch");
+      if (btn) {
+        var label = btn.querySelector(".lang-switch-label");
+        var short = btn.querySelector(".lang-switch-short");
+        label.textContent = lang === "en" ? "Svenska" : "English";
+        short.textContent = lang === "en" ? "SV" : "EN";
+        btn.lang = lang === "en" ? "sv" : "en";
+        btn.setAttribute("aria-label", lang === "en" ? "Byt till svenska" : "Switch to English");
+      }
+    }
+
+    function addButton() {
+      var item = document.createElement("div");
+      item.className = "lang-switch-item";
+      item.innerHTML =
+        '<button type="button" class="nav-link lang-switch">' +
+        '<i class="bi bi-translate" aria-hidden="true"></i>' +
+        '<span class="lang-switch-label"></span>' +
+        '<span class="lang-switch-short"></span></button>';
+
+      // Next to the search icon, so it is visible on phones without opening the menu
+      var search = document.getElementById("quarto-search");
+      var toggler = document.querySelector(".navbar .navbar-toggler");
+      var anchor = search || toggler;
+      if (anchor) {
+        anchor.parentNode.insertBefore(item, anchor);
+      } else {
+        var nav = document.querySelector(".navbar .navbar-container") || document.body;
+        nav.appendChild(item);
+      }
+
+      item.querySelector("button").addEventListener("click", function () {
+        lang = lang === "en" ? "sv" : "en";
+        try {
+          localStorage.setItem(KEY, lang);
+          var url = new URL(window.location.href);
+          if (lang === "en") {
+            url.searchParams.set("lang", "en");
+          } else {
+            url.searchParams.delete("lang");
+          }
+          history.replaceState(null, "", url);
+        } catch (e) {}
+        apply();
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      // Mark each language block so screen readers pronounce it correctly
+      document.querySelectorAll(".sv").forEach(function (el) { el.lang = "sv"; });
+      document.querySelectorAll(".en").forEach(function (el) { el.lang = "en"; });
+      addButton();
+      apply();
+    });
+
+    // Quarto adds copy buttons after page load
+    window.addEventListener("load", apply);
+  })();
+</script>
+
+
+<link rel="stylesheet" href="mikrolektioner.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Andreas Jemstedt</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Sök"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Skifta navigering" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text"><span class="sv">Hem</span><span class="en">Home</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text"><span class="sv">Om mig</span><span class="en">About</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../research.html"> 
+<span class="menu-text"><span class="sv">Forskning</span><span class="en">Research</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../resources.html"> 
+<span class="menu-text"><span class="sv">Resurser</span><span class="en">Resources</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../contact.html"> 
+<span class="menu-text"><span class="sv">Kontakt</span><span class="en">Contact</span></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Varför ska du planera dina studier?</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="../../resources/mikrolektioner.html" class="button">← Tillbaka till mikrolektionerna</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="bilder/planering_symbol.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Symbolen för att sätta ett delmål: två flaggor längs en prickad väg som leder fram till en måltavla." width="140"></p>
+</figure>
+</div>
+<p>Även de bästa studiestrategierna hjälper dig bara om du faktiskt använder dem. Det låter självklart, men det är lätt att skjuta upp det man behöver göra, något som kallas prokrastinering. Alla gör det ibland, och upp emot tre av fyra studenter gör det ofta. Med en plan blir det tydligare vad du ska göra och när, och då blir det lättare att komma igång och att hinna med det du behöver hinna innan till exempel en tenta eller en inlämning.</p>
+<section id="vad-kan-du-planera" class="level2">
+<h2 class="anchored" data-anchor-id="vad-kan-du-planera">Vad kan du planera?</h2>
+<p>När du planerar dina studier kan du bestämma flera saker i förväg:</p>
+<ul>
+<li><strong>När</strong> ska du plugga, och vid vilken tid?</li>
+<li><strong>Var</strong> ska du plugga, och i vilken studiemiljö?</li>
+<li><strong>Vad</strong> ska du göra, till exempel läsa ett kapitel, lära dig begrepp eller skriva på en uppsats?</li>
+<li><strong>Hur</strong> ska du göra det, till exempel med vilken studiestrategi?</li>
+</ul>
+<p>Alla delarna kan brista. Du kan ha bestämt vad du ska göra men inte när, eller veta när du ska plugga men inte vad du ska göra då. Ju fler av delarna du har bestämt, desto mindre behöver du fundera på när det väl är dags att börja.</p>
+<p>Forskningen om planering ger mest grova tumregler, och det som fungerar bäst kan skilja sig mellan olika personer. Prova dig fram och se vad som fungerar för dig.</p>
+<section id="välj-en-miljö-där-det-är-lätt-att-göra-rätt" class="level3">
+<h3 class="anchored" data-anchor-id="välj-en-miljö-där-det-är-lätt-att-göra-rätt">Välj en miljö där det är lätt att göra rätt</h3>
+<p>En del av planen är var du ska plugga. En god studiemiljö är en miljö där det är lätt att göra rätt och svårt att göra fel. Telefonen och annan underhållning är några av de vanligaste distraktionerna. Om telefonen ligger bredvid dig är det lätt att ta upp den, även när du egentligen inte vill. Lägg den i ett annat rum eller i väskan, så blir det lättare att låta bli.</p>
+</section>
+</section>
+<section id="sätt-mål-som-går-att-uppnå" class="level2">
+<h2 class="anchored" data-anchor-id="sätt-mål-som-går-att-uppnå">Sätt mål som går att uppnå</h2>
+<p>Ett mål hjälper dig att veta vad du ska göra och när du är klar. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 66%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Exempel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Ospecifikt mål</strong></td>
+<td>”Studera mer.”</td>
+</tr>
+<tr class="even">
+<td><strong>Specifikt mål</strong></td>
+<td>”Senast onsdag ska jag kunna förklara de tio nyckelbegreppen i kapitel 1 utan att titta i boken.”</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="planera-baklänges-med-delmål" class="level2">
+<h2 class="anchored" data-anchor-id="planera-baklänges-med-delmål">Planera baklänges med delmål</h2>
+<p>Ett stort mål, som att klara en tenta om några veckor, kan vara svårt att veta hur man ska börja med. Då kan du dela upp det i delmål. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 73%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>När</th>
+<th>Mål</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vecka 1</td>
+<td>”Ta reda på vad tentan tar upp och lägga in pluggtider i kalendern.”</td>
+</tr>
+<tr class="even">
+<td>Vecka 2</td>
+<td>”Ha läst hela kapitel 1 och klara kapitlets frågor från minnet.”</td>
+</tr>
+<tr class="odd">
+<td>Vecka 3</td>
+<td>”Ha läst hela kapitel 2 och klara kapitlets frågor från minnet.”</td>
+</tr>
+<tr class="even">
+<td>Vecka 4</td>
+<td>”Klara blandade frågor från båda kapitlen utan att titta i boken.”</td>
+</tr>
+<tr class="odd">
+<td><strong>Slutmål (vecka 5)</strong></td>
+<td><strong>”Klara tentan om kapitel 1 och 2.”</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Delmålen gör det tydligt vad du ska göra just nu, och du får se att du kommer framåt. Glöm ändå inte bort slutmålet. Forskningen antyder att delmål kan vara mer motiverande i början, medan slutmålet kan vara mer motiverande när du närmar dig det. Det kan därför löna sig att ha båda i tankarna.</p>
+</section>
+<section id="ett-exempel-från-forskningen" class="level2">
+<h2 class="anchored" data-anchor-id="ett-exempel-från-forskningen">Ett exempel från forskningen</h2>
+<!--
+  Platshållare: här ska ett exempel från forskningen och en video läggas in.
+  När videon finns, lägg den i mikrolektioner/video/ och ersätt rutan nedan med
+  en video-rad likadan som i distributed_practice.qmd, men med den nya filen.
+-->
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Kommer snart.</strong> Här kommer ett exempel från forskningen om hur planering och målsättning kan påverka studier.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="frågor" class="level2">
+<h2 class="anchored" data-anchor-id="frågor">Frågor</h2>
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.</p>
+</div>
+</div>
+</div>
+<!--
+  Så skriver du en flervalsfråga:
+  Första stycket är frågan. Varje punkt i listan är ett alternativ.
+  I varje punkt är första stycket alternativet och andra stycket feedbacken.
+  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+-->
+<div class="mcq">
+<p>Vilket av de här målen gör det lättast för dig att veta vad du ska göra?</p>
+<ul>
+<li><p>”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta i boken.”</p>
+<p>Målet säger både vad du ska kunna och när du ska kunna det. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att försöka förklara begreppen utan att titta.</p></li>
+<li><p>”Jag ska plugga mer på kapitel 3 den här veckan.”</p>
+<p>Målet säger vilket kapitel det handlar om, men inte vad du ska kunna. Hur mycket är ”mer”, och när är du klar? Ju mer specifikt målet är, desto lättare är det att veta vad du ska göra och om du har nått det.</p></li>
+<li><p>”Jag ska bli riktigt bra på hela kursen.”</p>
+<p>Det är bra att vara ambitiös, men målet säger varken vad du ska göra eller när. Det är också svårt att avgöra när du har nått det. Dela gärna upp ett sådant mål i mindre och mer specifika delmål.</p></li>
+</ul>
+</div>
+<div class="mcq">
+<p>Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?</p>
+<ul>
+<li><p>Börja med tentan och gå bakåt: vad behöver du kunna veckan innan, och veckan innan dess?</p>
+<p>När du planerar baklänges utgår du från slutmålet och delar upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt.</p></li>
+<li><p>Börja läsa från början av boken och se hur långt du hinner.</p>
+<p>Det kan kännas som att du kommer igång direkt, men utan en plan är det svårt att veta om du hinner med allt. Det är lätt att lägga för mycket tid på början och för lite på slutet. Om du först planerar baklänges vet du hur mycket du behöver hinna varje vecka.</p></li>
+<li><p>Vänta med planeringen tills det är en vecka kvar, då vet du bättre vad som är viktigt.</p>
+<p>En vecka kan vara för kort tid för att hinna med allt, och då blir det svårt att sprida ut övningen. Om du planerar tidigt kan du dela upp arbetet i delmål och komma tillbaka till innehållet flera gånger innan tentan.</p></li>
+</ul>
+</div>
+<div class="mcq">
+<p>Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?</p>
+<ul>
+<li><p>Lägger telefonen i ett annat rum eller i väskan när du pluggar.</p>
+<p>En god studiemiljö gör det lätt att göra rätt och svårt att göra fel. När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den, och då blir det lättare att hålla fokus.</p></li>
+<li><p>Bestämmer dig för att inte titta på telefonen, men låter den ligga kvar på bordet.</p>
+<p>Det är bra att du har bestämt dig, men det är svårt att stå emot när telefonen ligger precis bredvid. Varje notis kan dra iväg uppmärksamheten. Det är lättare att låta bli om telefonen inte finns inom räckhåll.</p></li>
+<li><p>Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen.</p>
+<p>Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du pluggar.</p></li>
+</ul>
+</div>
+</section>
+<section id="förklara-med-egna-ord" class="level2">
+<h2 class="anchored" data-anchor-id="förklara-med-egna-ord">Förklara med egna ord</h2>
+<div class="forklara">
+<p>Varför kan det vara lättare att nå ett stort mål, som att klara en tenta, om du delar upp det i delmål? Skriv ditt svar och jämför sedan med exempelsvaret.</p>
+<div class="exempelsvar">
+<p>Ett stort mål kan kännas långt bort, och det är svårt att veta var jag ska börja. När jag delar upp det i delmål vet jag vad jag ska göra just den här veckan, och jag kan se om jag ligger i fas. Varje delmål jag klarar visar att jag kommer framåt, vilket kan göra det lättare att fortsätta. Men jag ska inte glömma slutmålet, eftersom det kan ge mer motivation när jag närmar mig det.</p>
+</div>
+</div>
+</section>
+<section id="gör-en-plan" class="level2">
+<h2 class="anchored" data-anchor-id="gör-en-plan">Gör en plan</h2>
+<div class="plan">
+<p>Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel när en ny kurs startar eller när du har fått ett nytt schema. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du hur du ska planera. Var så konkret att du vet exakt hur du ska börja.</p>
+<div class="exempelplan">
+<p><strong>NÄR</strong> en ny kurs startar, <strong>DÅ</strong> skriver jag upp när tentan är, delar upp kursen i ett delmål per vecka och lägger in pluggtider i kalendern.</p>
+</div>
+</div>
+</section>
+<section id="användbara-resurser" class="level2">
+<h2 class="anchored" data-anchor-id="användbara-resurser">Användbara resurser</h2>
+<section id="guide-till-studiestrategier-på-universitetet" class="level4">
+<h4 class="anchored" data-anchor-id="guide-till-studiestrategier-på-universitetet"><a href="https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet">Guide till studiestrategier på universitetet</a></h4>
+<p>Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.</p>
+</section>
+<section id="sluta-skjuta-upp" class="level4">
+<h4 class="anchored" data-anchor-id="sluta-skjuta-upp"><a href="https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp">Sluta skjuta upp</a></h4>
+<p>Är du student vid Stockholms universitet och behöver stöd för att hantera att du skjuter upp saker? Då kan du vända dig till Studenthälsan, som har information och stöd för dig som vill sluta prokrastinera.</p>
+<hr>
+<p><a href="../../resources/mikrolektioner.html" class="button">← Tillbaka till mikrolektionerna</a></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<!--
+  Interaktivitet för mikrolektionerna.
+  Varje lektion läser in den här filen med  include-after-body: mikrolektion.html
+
+  Skriptet letar efter tre sorters block i lektionens .qmd-fil:
+
+  1. Flervalsfråga:  ::: {.mcq}
+     Allt före listan är frågan. Varje punkt i listan är ett alternativ.
+     Första stycket i punkten är alternativet, resten är feedbacken.
+     Rätt alternativ skrivs alltid först. Ordningen blandas när sidan laddas.
+
+  2. Förklaringsfråga:  ::: {.forklara}
+     Frågan följs av ett block  ::: {.exempelsvar}
+     Skriptet lägger in en textruta och knappen "Visa exempelsvar".
+
+  3. Plan:  ::: {.plan}
+     Instruktionen följs av ett block  ::: {.exempelplan}
+     Skriptet lägger in rutorna NÄR och DÅ och knappen "Visa exempelplan".
+
+  Ingenting sparas. Allt händer i besökarens webbläsare.
+-->
+<script>
+(function () {
+  "use strict";
+
+  var raknare = 0;
+
+  function nyttId(prefix) {
+    raknare += 1;
+    return prefix + "-" + raknare;
+  }
+
+  function blanda(lista) {
+    for (var i = lista.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = lista[i];
+      lista[i] = lista[j];
+      lista[j] = tmp;
+    }
+    return lista;
+  }
+
+  // Flyttar alla noder före "stopp" in i ett nytt element
+  function flyttaInnehallFore(block, stopp, klass) {
+    var behallare = document.createElement("div");
+    behallare.className = klass;
+    behallare.id = nyttId(klass);
+    while (block.firstChild && block.firstChild !== stopp) {
+      behallare.appendChild(block.firstChild);
+    }
+    return behallare;
+  }
+
+  // ---------- Flervalsfrågor ----------
+
+  function byggFlerval(block) {
+    var lista = block.querySelector(":scope > ul");
+    if (!lista) return;
+
+    // Frågorna numreras inom sin egen sida
+    var sida = block.closest("main") || document.body;
+    var nummer = Array.prototype.indexOf.call(sida.querySelectorAll(".mcq"), block) + 1;
+
+    var rubrik = document.createElement("p");
+    rubrik.className = "mcq-nummer";
+    rubrik.textContent = "Fråga " + nummer;
+
+    var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
+
+    var alternativ = Array.prototype.map.call(lista.children, function (punkt, index) {
+      var text = document.createElement("span");
+      text.className = "mcq-text";
+      var feedback = document.createElement("div");
+      feedback.className = "mcq-feedback";
+
+      var forstaStycke = punkt.querySelector(":scope > p");
+      if (forstaStycke) {
+        while (forstaStycke.firstChild) text.appendChild(forstaStycke.firstChild);
+        punkt.removeChild(forstaStycke);
+        while (punkt.firstChild) feedback.appendChild(punkt.firstChild);
+      } else {
+        while (punkt.firstChild) text.appendChild(punkt.firstChild);
+      }
+
+      return { ratt: index === 0, text: text, feedback: feedback };
+    });
+
+    var grupp = document.createElement("div");
+    grupp.className = "mcq-alternativ";
+    grupp.setAttribute("role", "group");
+    grupp.setAttribute("aria-labelledby", fraga.id);
+
+    // Läses upp av skärmläsare när ett alternativ väljs
+    var upplasning = document.createElement("div");
+    upplasning.className = "visually-hidden";
+    upplasning.setAttribute("aria-live", "polite");
+
+    blanda(alternativ).forEach(function (alt) {
+      var rad = document.createElement("div");
+      rad.className = "mcq-rad";
+
+      var knapp = document.createElement("button");
+      knapp.type = "button";
+      knapp.className = "mcq-knapp";
+      knapp.setAttribute("aria-pressed", "false");
+
+      var markering = document.createElement("span");
+      markering.className = "mcq-markering";
+      markering.setAttribute("aria-hidden", "true");
+      knapp.appendChild(markering);
+      knapp.appendChild(alt.text);
+
+      var omdome = document.createElement("p");
+      omdome.className = "mcq-omdome";
+      omdome.textContent = alt.ratt ? "Rätt svar." : "Inte riktigt.";
+      alt.feedback.insertBefore(omdome, alt.feedback.firstChild);
+      alt.feedback.hidden = true;
+
+      knapp.addEventListener("click", function () {
+        // Tidigare val nollställs när ett nytt alternativ väljs
+        grupp.querySelectorAll(".mcq-rad").forEach(function (annan) {
+          annan.classList.remove("vald", "ratt", "fel");
+          annan.querySelector(".mcq-knapp").setAttribute("aria-pressed", "false");
+          annan.querySelector(".mcq-feedback").hidden = true;
+        });
+
+        rad.classList.add("vald", alt.ratt ? "ratt" : "fel");
+        knapp.setAttribute("aria-pressed", "true");
+        alt.feedback.hidden = false;
+        upplasning.textContent = alt.feedback.innerText;
+      });
+
+      rad.appendChild(knapp);
+      rad.appendChild(alt.feedback);
+      grupp.appendChild(rad);
+    });
+
+    block.removeChild(lista);
+    block.appendChild(rubrik);
+    block.appendChild(fraga);
+    block.appendChild(grupp);
+    block.appendChild(upplasning);
+  }
+
+  // ---------- Knapp som visar och döljer ett exempel ----------
+
+  function visaKnapp(exempel, visa, dolj) {
+    var knapp = document.createElement("button");
+    knapp.type = "button";
+    knapp.className = "btn btn-outline-primary btn-sm visa-knapp";
+    exempel.id = exempel.id || nyttId("exempel");
+    knapp.setAttribute("aria-controls", exempel.id);
+    exempel.hidden = true;
+
+    function uppdatera() {
+      var oppen = !exempel.hidden;
+      knapp.textContent = oppen ? dolj : visa;
+      knapp.setAttribute("aria-expanded", String(oppen));
+    }
+
+    knapp.addEventListener("click", function () {
+      exempel.hidden = !exempel.hidden;
+      uppdatera();
+    });
+
+    uppdatera();
+    return knapp;
+  }
+
+  // ---------- Förklaringsfrågan ----------
+
+  function byggForklara(block) {
+    var exempel = block.querySelector(":scope > .exempelsvar");
+    if (!exempel) return;
+
+    var fraga = flyttaInnehallFore(block, exempel, "forklara-fraga");
+
+    var falt = document.createElement("textarea");
+    falt.className = "form-control svarsfalt";
+    falt.rows = 5;
+    falt.setAttribute("aria-labelledby", fraga.id);
+
+    var knapp = visaKnapp(exempel, "Visa exempelsvar", "Dölj exempelsvar");
+
+    block.insertBefore(fraga, exempel);
+    block.insertBefore(falt, exempel);
+    block.insertBefore(knapp, exempel);
+    block.classList.add("klar");
+  }
+
+  // ---------- Planen med NÄR och DÅ ----------
+
+  function planRad(etikettText) {
+    var id = nyttId("plan");
+    var rad = document.createElement("div");
+    rad.className = "plan-rad";
+
+    var etikett = document.createElement("label");
+    etikett.className = "plan-etikett";
+    etikett.htmlFor = id;
+    etikett.textContent = etikettText;
+
+    var falt = document.createElement("textarea");
+    falt.className = "form-control";
+    falt.id = id;
+    falt.rows = 2;
+
+    rad.appendChild(etikett);
+    rad.appendChild(falt);
+    return rad;
+  }
+
+  function byggPlan(block) {
+    var exempel = block.querySelector(":scope > .exempelplan");
+    if (!exempel) return;
+
+    var instruktion = flyttaInnehallFore(block, exempel, "plan-instruktion");
+
+    var falt = document.createElement("div");
+    falt.className = "plan-falt";
+    falt.appendChild(planRad("NÄR"));
+    falt.appendChild(planRad("DÅ"));
+
+    var knapp = visaKnapp(exempel, "Visa exempelplan", "Dölj exempelplan");
+
+    block.insertBefore(instruktion, exempel);
+    block.insertBefore(falt, exempel);
+    block.insertBefore(knapp, exempel);
+    block.classList.add("klar");
+  }
+
+  document.querySelectorAll(".mcq").forEach(byggFlerval);
+  document.querySelectorAll(".forklara").forEach(byggForklara);
+  document.querySelectorAll(".plan").forEach(byggPlan);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopierat!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopierat!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
