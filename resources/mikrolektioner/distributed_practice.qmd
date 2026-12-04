@@ -13,8 +13,6 @@ image: bilder/fordelad_ovning_kort.svg
 
 ## Vad är fördelad övning?
 
-![Symbolen för samlad övning: all studietid på en enda dag.](bilder/samlad_ovning_staplar.svg){width="64"} Samlad övning &emsp; ![Symbolen för fördelad övning: lika mycket studietid utspridd på flera dagar.](bilder/fordelad_ovning_staplar.svg){width="64"} Fördelad övning
-
 Fördelad övning betyder att du sprider ut övningen över flera tillfällen med tid emellan. Motsatsen är samlad övning, där du övar på allt vid ett och samma tillfälle. I bilden står varje ruta för lika mycket övning. Alla tre raderna innehåller alltså lika mycket övning, men den är fördelad på olika sätt över tid.
 
 ![](bilder/distributed_practice.svg){fig-alt="Tre rader med sex lika stora rutor var, längs en tidslinje från dag 1 till dag 6. Samlad övning: alla sex rutor på dag 6. Fördelad övning: två rutor på dag 2, dag 4 och dag 6. Mer fördelad övning: en ruta på varje dag."}
@@ -125,6 +123,12 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 **NÄR** jag har ätit lunch på fredagar, **DÅ** tar jag 20 minuter och repeterar det vi har haft i kursen den här veckan och veckan innan.
 :::
 ::::
+
+## Användbara resurser
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
+- [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet) (Studie- och språkverkstaden, Stockholms universitet)
 
 ------------------------------------------------------------------------
 
