@@ -1,0 +1,165 @@
+---
+title: "Varför ska du planera dina studier?"
+toc: false
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+image: bilder/planering_kort.svg
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+![](bilder/planering_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att sätta ett delmål: två flaggor längs en prickad väg som leder fram till en måltavla."}
+
+Även de bästa studiestrategierna hjälper dig bara om du faktiskt använder dem. Det låter självklart, men det är lätt att skjuta upp det man behöver göra, något som kallas prokrastinering. Alla gör det ibland, och upp emot tre av fyra studenter gör det ofta. Med en plan blir det tydligare vad du ska göra och när, och då blir det lättare att komma igång och att hinna med det du behöver hinna innan till exempel en tenta eller en inlämning.
+
+## Vad kan du planera?
+
+När du planerar dina studier kan du bestämma flera saker i förväg:
+
+- **När** ska du plugga, och vid vilken tid?
+- **Var** ska du plugga, och i vilken studiemiljö?
+- **Vad** ska du göra, till exempel läsa ett kapitel, lära dig begrepp eller skriva på en uppsats?
+- **Hur** ska du göra det, till exempel med vilken studiestrategi?
+
+Alla delarna kan brista. Du kan ha bestämt vad du ska göra men inte när, eller veta när du ska plugga men inte vad du ska göra då. Ju fler av delarna du har bestämt, desto mindre behöver du fundera på när det väl är dags att börja.
+
+Forskningen om planering ger mest grova tumregler, och det som fungerar bäst kan skilja sig mellan olika personer. Prova dig fram och se vad som fungerar för dig.
+
+### Välj en miljö där det är lätt att göra rätt
+
+En del av planen är var du ska plugga. En god studiemiljö är en miljö där det är lätt att göra rätt och svårt att göra fel. Telefonen och annan underhållning är några av de vanligaste distraktionerna. Om telefonen ligger bredvid dig är det lätt att ta upp den, även när du egentligen inte vill. Lägg den i ett annat rum eller i väskan, så blir det lättare att låta bli.
+
+## Sätt mål som går att uppnå
+
+Ett mål hjälper dig att veta vad du ska göra och när du är klar. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
+
+|                  | Exempel |
+|------------------|---------|
+| **Ospecifikt mål** | ”Studera mer.” |
+| **Specifikt mål**  | ”Senast onsdag ska jag kunna förklara de tio nyckelbegreppen i kapitel 1 utan att titta i boken.” |
+
+## Planera baklänges med delmål
+
+Ett stort mål, som att klara en tenta om några veckor, kan vara svårt att veta hur man ska börja med. Då kan du dela upp det i delmål. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.
+
+| När          | Mål |
+|--------------|-----|
+| Vecka 1      | ”Ta reda på vad tentan tar upp och lägga in pluggtider i kalendern.” |
+| Vecka 2      | ”Ha läst hela kapitel 1 och klara kapitlets frågor från minnet.” |
+| Vecka 3      | ”Ha läst hela kapitel 2 och klara kapitlets frågor från minnet.” |
+| Vecka 4      | ”Klara blandade frågor från båda kapitlen utan att titta i boken.” |
+| **Slutmål (vecka 5)** | **”Klara tentan om kapitel 1 och 2.”** |
+
+Delmålen gör det tydligt vad du ska göra just nu, och du får se att du kommer framåt. Glöm ändå inte bort slutmålet. Forskningen antyder att delmål kan vara mer motiverande i början, medan slutmålet kan vara mer motiverande när du närmar dig det. Det kan därför löna sig att ha båda i tankarna.
+
+## Ett exempel från forskningen
+
+```{=html}
+<!--
+  Platshållare: här ska ett exempel från forskningen och en video läggas in.
+  När videon finns, lägg den i mikrolektioner/video/ och ersätt rutan nedan med
+  en video-rad likadan som i distributed_practice.qmd, men med den nya filen.
+-->
+```
+
+::: {.callout-note appearance="simple"}
+**Kommer snart.** Här kommer ett exempel från forskningen om hur planering och målsättning kan påverka studier.
+:::
+
+## Frågor
+
+::: {.callout-note appearance="simple"}
+Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
+:::
+
+```{=html}
+<!--
+  Så skriver du en flervalsfråga:
+  Första stycket är frågan. Varje punkt i listan är ett alternativ.
+  I varje punkt är första stycket alternativet och andra stycket feedbacken.
+  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+-->
+```
+
+::: mcq
+Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
+
+- ”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta i boken.”
+
+  Målet säger både vad du ska kunna och när du ska kunna det. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att försöka förklara begreppen utan att titta.
+
+- ”Jag ska plugga mer på kapitel 3 den här veckan.”
+
+  Målet säger vilket kapitel det handlar om, men inte vad du ska kunna. Hur mycket är ”mer”, och när är du klar? Ju mer specifikt målet är, desto lättare är det att veta vad du ska göra och om du har nått det.
+
+- ”Jag ska bli riktigt bra på hela kursen.”
+
+  Det är bra att vara ambitiös, men målet säger varken vad du ska göra eller när. Det är också svårt att avgöra när du har nått det. Dela gärna upp ett sådant mål i mindre och mer specifika delmål.
+:::
+
+::: mcq
+Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
+
+- Börja med tentan och gå bakåt: vad behöver du kunna veckan innan, och veckan innan dess?
+
+  När du planerar baklänges utgår du från slutmålet och delar upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt.
+
+- Börja läsa från början av boken och se hur långt du hinner.
+
+  Det kan kännas som att du kommer igång direkt, men utan en plan är det svårt att veta om du hinner med allt. Det är lätt att lägga för mycket tid på början och för lite på slutet. Om du först planerar baklänges vet du hur mycket du behöver hinna varje vecka.
+
+- Vänta med planeringen tills det är en vecka kvar, då vet du bättre vad som är viktigt.
+
+  En vecka kan vara för kort tid för att hinna med allt, och då blir det svårt att sprida ut övningen. Om du planerar tidigt kan du dela upp arbetet i delmål och komma tillbaka till innehållet flera gånger innan tentan.
+:::
+
+::: mcq
+Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
+
+- Lägger telefonen i ett annat rum eller i väskan när du pluggar.
+
+  En god studiemiljö gör det lätt att göra rätt och svårt att göra fel. När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den, och då blir det lättare att hålla fokus.
+
+- Bestämmer dig för att inte titta på telefonen, men låter den ligga kvar på bordet.
+
+  Det är bra att du har bestämt dig, men det är svårt att stå emot när telefonen ligger precis bredvid. Varje notis kan dra iväg uppmärksamheten. Det är lättare att låta bli om telefonen inte finns inom räckhåll.
+
+- Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen.
+
+  Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du pluggar.
+:::
+
+## Förklara med egna ord
+
+:::: forklara
+Varför kan det vara lättare att nå ett stort mål, som att klara en tenta, om du delar upp det i delmål? Skriv ditt svar och jämför sedan med exempelsvaret.
+
+::: exempelsvar
+Ett stort mål kan kännas långt bort, och det är svårt att veta var jag ska börja. När jag delar upp det i delmål vet jag vad jag ska göra just den här veckan, och jag kan se om jag ligger i fas. Varje delmål jag klarar visar att jag kommer framåt, vilket kan göra det lättare att fortsätta. Men jag ska inte glömma slutmålet, eftersom det kan ge mer motivation när jag närmar mig det.
+:::
+::::
+
+## Gör en plan
+
+:::: plan
+Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel när en ny kurs startar eller när du har fått ett nytt schema. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du hur du ska planera. Var så konkret att du vet exakt hur du ska börja.
+
+::: exempelplan
+**NÄR** en ny kurs startar, **DÅ** skriver jag upp när tentan är, delar upp kursen i ett delmål per vecka och lägger in pluggtider i kalendern.
+:::
+::::
+
+## Användbara resurser
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
+#### [Sluta skjuta upp](https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp)
+
+Är du student vid Stockholms universitet och behöver stöd för att hantera att du skjuter upp saker? Då kan du vända dig till Studenthälsan, som har information och stöd för dig som vill sluta prokrastinera.
+
+------------------------------------------------------------------------
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
