@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="titel">
+  <title id="titel">Minnesåterkallning</title>
+
+  <!-- Bakgrund i samma ton som de andra korten -->
+  <rect x="0" y="0" width="800" height="450" fill="#faebe5"/>
+
+  <!-- Symbolen för minnesåterkallning (från minnesaterkallning_symbol.svg), centrerad och förstorad -->
+  <g transform="translate(400 225) scale(11) translate(-12 -12)">
+    <path d="M17.9 7.87A7.2 7.2 0 0 0 4.87 11" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="butt"/>
+    <path d="M1.93 10.38L4.37 14.56L7.87 11.22Z" fill="#000" stroke="#000" stroke-width="0.6" stroke-linejoin="round"/>
+    <path d="M6.1 16.13A7.2 7.2 0 0 0 19.13 13" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="butt"/>
+    <path d="M22.07 13.62L19.63 9.44L16.13 12.78Z" fill="#000" stroke="#000" stroke-width="0.6" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -48,7 +48,7 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 ::::
 
 :::: kort
-![](mikrolektioner/bilder/retrieval_practice.svg)
+![](mikrolektioner/bilder/minnesaterkallning_kort.svg){fig-alt="Symbolen för minnesåterkallning"}
 
 ::: kortinnehall
 [**Svara och förklara med det du har i minnet**](mikrolektioner/retrieval_practice.qmd){.stretched-link}

@@ -4,6 +4,7 @@ toc: false
 search: false
 css: mikrolektioner.css
 include-after-body: mikrolektion.html
+image: bilder/minnesaterkallning_kort.svg
 ---
 
 [← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
@@ -13,6 +14,8 @@ När du har läst en text, tittat på en video eller lyssnat på en föreläsnin
 Minnesåterkallning hjälper dig också att förstå vad du faktiskt har lärt dig. När du läser om känns allt bekant, och då är det svårt att avgöra vad du kan. När du försöker minnas märker du i stället tydligt vad du kan och vad du behöver öva mer på.
 
 ## Vad är minnesåterkallning?
+
+![](bilder/minnesaterkallning_symbol.svg){width="64" fig-alt="Symbolen för minnesåterkallning: två böjda pilar som bildar en cirkel."}
 
 Minnesåterkallning är en strategi som går ut på att du övar genom att plocka fram kunskapen från minnet. Strategin gynnar långsiktigt lärande mer, jämfört med att exempelvis läsa, lyssna eller titta om på något en gång till. Du kan använda minnesåterkallning som en undervisningsstrategi genom att till exempel skriva ned det du minns från ett tidigare övningstillfälle, svara på övningsfrågor eller förklara innehållet för en kurskamrat, men baserat på den kunskap du har i minnet, inte genom att kolla upp svaren.
 
@@ -24,11 +27,7 @@ Så här kan du göra när du har läst, lyssnat på eller tittat på något som
 
 ## Ett exempel från forskningen
 
-::: video-platshallare
-Videon kommer snart.
-:::
-
-<!-- Byt ut rutan ovan mot videon, till exempel: {{{< video https://www.youtube.com/watch?v=XXXXXXXX >}}} -->
+{{< video video/minnesaterkallning.mp4 title="Minnesåterkallning: ett exempel från forskningen" >}}
 
 ## Frågor
 
