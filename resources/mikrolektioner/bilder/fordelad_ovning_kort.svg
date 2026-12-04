@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="titel">
+  <title id="titel">Fördelad övning</title>
+
+  <!-- Bakgrund i samma ton som de andra korten -->
+  <rect x="0" y="0" width="800" height="450" fill="#faebe5"/>
+
+  <!-- Symbolen för fördelad övning (från fordelad_ovning_staplar.svg), centrerad och förstorad -->
+  <g transform="translate(400 225) scale(16) translate(-12 -16.3)">
+    <path d="M2.4 20.6H21.6" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="2.9" y="11.2" width="2" height="8" rx="0.5" fill="#000"/>
+    <circle cx="6.65" cy="18.4" r="0.6" fill="#000"/>
+    <rect x="8.4" y="11.2" width="2" height="8" rx="0.5" fill="#000"/>
+    <circle cx="12.15" cy="18.4" r="0.6" fill="#000"/>
+    <rect x="13.9" y="11.2" width="2" height="8" rx="0.5" fill="#000"/>
+    <circle cx="17.65" cy="18.4" r="0.6" fill="#000"/>
+    <rect x="19.4" y="11.2" width="2" height="8" rx="0.5" fill="#000"/>
+  </g>
+</svg>

@@ -38,7 +38,7 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 
 ::::::: kortgrid
 :::: kort
-![](mikrolektioner/bilder/distributed_practice_kort.svg)
+![](mikrolektioner/bilder/fordelad_ovning_kort.svg){fig-alt="Symbolen för fördelad övning"}
 
 ::: kortinnehall
 [**Öva flera gånger, med tid emellan**](mikrolektioner/distributed_practice.qmd){.stretched-link}
