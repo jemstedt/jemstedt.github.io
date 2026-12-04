@@ -11,7 +11,7 @@ image: bilder/fordelad_ovning_kort.svg
 
 ![](bilder/samlad_vs_fordelad_ovning.svg){width="360" fig-align="center" fig-alt="Samlad övning jämfört med fördelad övning: till vänster all studietid på en enda dag, till höger lika mycket studietid utspridd på flera dagar."}
 
-Även om det känns som att du behärskar något efter att ha läst en text, sett en video, deltagit i en lektion, eller övat på andra sätt, glömmer du ofta snabbt det du lärt dig om det inte repeteras på rätt sätt. Om du repeterar samma aktivitet igen, strax efter att du genomfört den, kommer den inte bidra till ditt lärande på samma sätt som om du medvetet låter lite glömska ske innan du genomför den igen.
+Även om det känns som att du behärskar något efter att ha läst en text, sett en video, deltagit i en lektion, eller övat på andra sätt, glömmer du ofta snabbt det du lärt dig om det inte repeteras på rätt sätt. Om du repeterar samma aktivitet igen strax efter att du genomfört den, kommer den inte bidra till ditt lärande på samma sätt som om du medvetet låter lite glömska ske innan du genomför aktiviteten igen.
 
 ## Vad är fördelad övning?
 
@@ -19,7 +19,7 @@ Fördelad övning betyder att du sprider ut övningen över flera tillfällen me
 
 ![](bilder/distributed_practice.svg){fig-alt="Tre rader med sex lika stora rutor var, längs en tidslinje från dag 1 till dag 6. Samlad övning: alla sex rutor på dag 6. Fördelad övning: två rutor på dag 2, dag 4 och dag 6. Mer fördelad övning: en ruta på varje dag."}
 
-Hur lång tid ska det gå mellan tillfällena? Vänta så länge att det känns lite svårt att genomföra din övning (t.ex. svara på en fråga), men inte så länge att du inte längre kan få fram det du har lärt dig. Det är när du behöver anstränga dig men fortfarande kan lyckas som kunskapen förankras i minnet.
+Hur lång tid ska det gå mellan tillfällena? Vänta så länge att det känns ansträngande att genomföra din övning igen (t.ex. svara på en fråga), men inte så länge att du inte längre lyckas med övningen. Det är när du behöver anstränga dig men fortfarande kan lyckas som kunskapen förankras i minnet.
 
 Fördelad övning behöver inte betyda att du gör samma sak varje gång. Det kan också betyda att du övar på samma innehåll på olika sätt över tid. Det sker ofta redan i en kurs, till exempel när du först läser kurslitteraturen, därefter går på en föreläsning, sedan gör övningsfrågor och till sist diskuterar materialet med dina kurskamrater. Mellan tillfällena går det tid, och då är övningen fördelad. Det kan ändå löna sig att medvetet lägga till fler sådana tillfällen själv. Om du dessutom varierar hur du övar kan det bli både intressantare och effektivare, eftersom du får tänka på innehållet på ett nytt sätt varje gång. Men när du varierar bör det inte gå för lång tid mellan gångerna, annars kan det bli svårt att koppla ihop det nya med det du gjorde förra gången.
 
