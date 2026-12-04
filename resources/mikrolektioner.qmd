@@ -57,3 +57,17 @@ Många gånger gynnas vi mer av att att försöka minnas än att läsa om. Här 
 :::
 ::::
 :::::::
+
+## Hur gör du det du behöver göra?
+
+::::::: kortgrid
+:::: kort
+![](mikrolektioner/bilder/planering_kort.svg){fig-alt="Symbolen för att sätta ett delmål"}
+
+::: kortinnehall
+[**Planera dina studier**](mikrolektioner/study_planning.qmd){.stretched-link}
+
+Även de bästa studiestrategierna hjälper bara om du faktiskt använder dem. Här får du lära dig hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål som tar dig dit du vill.
+:::
+::::
+:::::::
