@@ -1,6 +1,5 @@
 ---
 title: "Mikrolektioner om goda studievanor"
-toc: false
 search: false
 css: mikrolektioner/mikrolektioner.css
 ---
