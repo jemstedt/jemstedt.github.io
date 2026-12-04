@@ -1,9 +1,9 @@
 ---
 title: "Varför ska du öva genom att minnas?"
-toc: false
 search: false
 css: mikrolektioner.css
 include-after-body: mikrolektion.html
+body-classes: mikrolektion
 image: bilder/minnesaterkallning_kort.svg
 ---
 

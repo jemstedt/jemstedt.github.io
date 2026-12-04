@@ -87,6 +87,51 @@
 
 /* ---------- Lektionerna ---------- */
 
+/* Varje avsnitt (##) i en lektion får en egen ruta, så att det syns
+   var ett avsnitt slutar och nästa börjar. */
+.mikrolektion main.content section.level2 {
+  margin: 2rem 0;
+  padding: 1.25rem 1.5rem 1.5rem;
+  border: 1px solid var(--ml-kant);
+  border-top: 4px solid var(--ml-accent);
+  border-radius: 0.6rem;
+  background: #fff;
+  box-shadow: 0 0.15rem 0.6rem rgba(0, 0, 0, 0.05);
+}
+
+.mikrolektion main.content section.level2 > h2 {
+  margin-top: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--ml-kant);
+}
+
+.mikrolektion main.content section.level2 > :last-child {
+  margin-bottom: 0;
+}
+
+/* Videon får en tydlig ram, så att den inte smälter in i sidan
+   när videons egen bakgrund är vit. */
+.quarto-video {
+  margin: 1rem 0 1.5rem;
+  border: 2px solid #343a40;
+  border-radius: 0.6rem;
+  overflow: hidden;
+  background: #343a40;
+  box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.18);
+}
+
+.quarto-video video,
+.quarto-video iframe {
+  display: block;
+  background: #fff;
+}
+
+@media (max-width: 575.98px) {
+  .mikrolektion main.content section.level2 {
+    padding: 1rem 1rem 1.25rem;
+  }
+}
+
 .video-platshallare {
   display: flex;
   align-items: center;

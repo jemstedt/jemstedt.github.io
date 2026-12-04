@@ -1,9 +1,9 @@
 ---
 title: "Varför ska du planera dina studier?"
-toc: false
 search: false
 css: mikrolektioner.css
 include-after-body: mikrolektion.html
+body-classes: mikrolektion
 image: bilder/planering_kort.svg
 ---
 
