@@ -9,6 +9,8 @@ image: bilder/fordelad_ovning_kort.svg
 
 [← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
 
+![](bilder/samlad_vs_fordelad_ovning.svg){width="360" fig-align="center" fig-alt="Samlad övning jämfört med fördelad övning: till vänster all studietid på en enda dag, till höger lika mycket studietid utspridd på flera dagar."}
+
 Även om det känns som att du behärskar något efter att ha läst en text, sett en video, deltagit i en lektion, eller övat på andra sätt, glömmer du ofta snabbt det du lärt dig om det inte repeteras på rätt sätt. Om du repeterar samma aktivitet igen, strax efter att du genomfört den, kommer den inte bidra till ditt lärande på samma sätt som om du medvetet låter lite glömska ske innan du genomför den igen.
 
 ## Vad är fördelad övning?
