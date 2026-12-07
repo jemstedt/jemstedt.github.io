@@ -199,7 +199,7 @@
   cursor: pointer;
 }
 
-.mcq-rad:not(.vald):not(.rattad):hover {
+.mcq-rad:not(.vald):hover {
   border-color: #adb5bd;
   background: #f8f9fa;
 }
@@ -253,53 +253,6 @@
 
 .mcq-rad.fel .mcq-markering::before {
   content: "✕";
-}
-
-/* Flervalsfrågor med flera rätta svar: fyrkantiga kryssrutor.
-   Ett ifyllt kryss visar vad besökaren har valt. Efter rättningen
-   visar färgen om besökaren bedömde alternativet rätt eller fel. */
-.mcq-instruktion {
-  margin: -0.4rem 0 0.75rem;
-  font-size: 0.9rem;
-  color: var(--ml-dampad);
-}
-
-.mcq.flera .mcq-markering {
-  border-radius: 0.25rem;
-}
-
-.mcq.flera .mcq-rad.vald:not(.rattad) {
-  border-color: var(--ml-accent);
-}
-
-.mcq.flera .mcq-rad.vald:not(.rattad) .mcq-markering {
-  border-color: var(--ml-accent);
-  background: var(--ml-accent);
-}
-
-.mcq.flera .mcq-rad.vald .mcq-markering::before {
-  content: "✓";
-}
-
-.mcq.flera .mcq-rad:not(.vald) .mcq-markering::before {
-  content: "";
-}
-
-.mcq.flera .mcq-rad.rattad:not(.vald) .mcq-markering {
-  background: #fff;
-}
-
-.mcq.flera .mcq-rad.rattad .mcq-knapp {
-  cursor: default;
-}
-
-.mcq-resultat {
-  margin: 0.9rem 0 0;
-  font-weight: 600;
-}
-
-.mcq.flera .visa-knapp {
-  margin-top: 0.9rem;
 }
 
 /* Feedbacken fälls ut under det valda alternativet */

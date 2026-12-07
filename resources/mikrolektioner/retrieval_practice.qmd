@@ -43,28 +43,24 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 -->
 
 <!--
-  Flervalsfråga med flera rätta svar: ::: {.mcq .flera ratt="4"}
-  ratt="4" betyder att de fyra första alternativen är rätta. Resten är fel.
+  Flera rätta svar: ::: {.mcq ratt="3"}
+  ratt="3" betyder att de tre första alternativen är rätta. Resten är fel.
 -->
 
-::: {.mcq .flera ratt="4"}
+::: {.mcq ratt="3"}
 Vilka av de här aktiviteterna är exempel på minnesåterkallning? Flera alternativ kan vara rätt.
 
 -   Förklara innehållet i en föreläsning för en kurskamrat utan att titta i anteckningarna.
 
     När du förklarar utan att titta måste du själv ta fram innehållet ur minnet. Det spelar ingen roll om du förklarar för någon annan eller för dig själv, det viktiga är att du inte har svaren framför dig.
 
--   Skriva en sammanfattning av en text några dagar efter att du läste den, utan att titta i texten.
+-   Besvara övningsfrågor baserat på vad du redan har lärt dig.
 
-    En sammanfattning som du skriver i efterhand, med texten undanlagd, kräver att du letar efter innehållet i minnet. Eftersom det har gått några dagar behöver du dessutom anstränga dig lite för att få fram det, och det stärker minnet ännu mer.
+    När du svarar utifrån det du redan kan, utan att slå upp svaren, behöver du leta efter svaret i minnet, och då går du igenom det du kan om ämnet. Det gäller både frågor där du skriver svaret själv och flervalsfrågor som de här. Kontrollera sedan vad du missade.
 
--   Lösa övningsuppgifter utan att titta på lösta exempel.
+-   Skriva en sammanfattning av en text baserat på vad du minns om den.
 
-    När du löser en uppgift på egen hand måste du ta fram det du har lärt dig, till exempel begrepp, regler eller metoder, och använda det. Det är också minnesåterkallning, även om du inte återger något ord för ord.
-
--   Svara på övningsfrågor utan att slå upp svaren.
-
-    När du svarar utan att titta behöver du leta efter svaret i minnet, och då går du igenom det du kan om ämnet. Det gäller både frågor där du skriver svaret själv och flervalsfrågor som de här. Kontrollera sedan vad du missade.
+    När du skriver sammanfattningen utifrån det du minns, med texten undanlagd, måste du själv plocka fram innehållet ur minnet. Det fungerar ännu bättre om det har gått några dagar sedan du läste texten, eftersom du då behöver anstränga dig lite mer för att få fram det. Kontrollera sedan i texten vad du missade.
 
 -   Läsa kapitlet i kursboken en gång till.
 
@@ -73,10 +69,6 @@ Vilka av de här aktiviteterna är exempel på minnesåterkallning? Flera altern
 -   Anteckna det föreläsaren säger under föreläsningen.
 
     När du antecknar skriver du ned det du precis hör. Du behöver inte leta efter något i minnet, eftersom informationen kommer från föreläsaren. Anteckningarna kan vara bra att kontrollera mot senare, men att skriva dem är inte minnesåterkallning.
-
--   Skriva en sammanfattning av en text medan du har texten framför dig.
-
-    När texten ligger framme kan du hitta allt i den i stället för att leta i minnet. Om du i stället lägger bort texten och skriver det du minns blir samma aktivitet minnesåterkallning.
 
 -   Svara på övningsfrågor medan du slår upp svaren i boken.
 
