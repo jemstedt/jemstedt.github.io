@@ -43,22 +43,6 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 ```
 
 ::: mcq
-Om du väntar några dagar innan du övar på samma sak igen känns det svårare att komma ihåg. Hur påverkar det ditt lärande?
-
-- Du lär dig mer, eftersom tankarna som ansträngningen medför stärker lärandet.
-
-  Det här kallas för en önskvärd svårighet. Det är inte själva ansträngningen som gör att du lär dig, utan det du tänker när du anstränger dig. När något är lätt att komma ihåg behöver du inte tänka så mycket, och då händer inte så mycket med minnet. När det är svårare att få fram svaret går du igenom det du kan om ämnet för att hitta det. När du sedan hittar svaret är det de tankarna som stärker kunskapen i minnet, så att du minns det längre.
-
-- Du lär dig mer ju längre du väntar, så det bästa är att vänta så länge som möjligt.
-
-  Svårigheten är bara önskvärd så länge du fortfarande lyckas. Om det har blivit så svårt att du inte kan få fram svaret alls leder ansträngningen inte till tankar som hjälper dig. Vänta så länge att det känns lite svårt, men inte så länge att du inte lyckas.
-
-- Du lär dig mindre, eftersom det är bättre att öva medan det fortfarande går lätt.
-
-  Att öva medan allt är färskt känns lätt, och därför känns det som att det fungerar. Men när svaret kommer direkt behöver du inte tänka så mycket, och då gör övningen inte så stor skillnad för minnet. Det är när du behöver leta lite efter svaret och sedan hittar det som minnet blir starkare.
-:::
-
-::: mcq
 De två studenterna A och B övar på samma begrepp i tre timmar var. A övar tre timmar kvällen före tentan. B övar en timme i veckan i tre veckor. Vem minns troligen mest en månad efter tentan?
 
 - B, eftersom hon hann glömma lite mellan gångerna och fick tänka mer för att komma ihåg.
@@ -93,9 +77,9 @@ När du läser samma text flera gånger i rad känns det ofta som att du kan den
 ::: mcq
 I en kurs möter du ofta samma innehåll flera gånger, till exempel i kurslitteraturen, på en föreläsning och på ett seminarium. Vad kan du göra för att lära dig mer?
 
-- Lägga till egna tillfällen och variera hur du övar.
+- Lägga till egna tillfällen, gärna tillfällen som gör att du behöver använda den kunskap du redan har.
 
-  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. Om du dessutom varierar hur du övar, till exempel med övningsfrågor eller genom att diskutera med en kurskamrat, får du tänka på innehållet på ett nytt sätt varje gång. Det är de tankarna som stärker kunskapen i minnet. Att variera gör det också ofta intressantare än att göra samma sak om och om igen.
+  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. Välj gärna sätt att öva där du behöver ta fram innehållet ur minnet, till exempel genom att svara på övningsfrågor, skriva ned det du minns eller förklara för en kurskamrat. När du letar efter kunskapen i minnet går du igenom det du kan om ämnet, och de tankarna bidrar till att stärka vad du kan.
 
 - Inget mer, eftersom kursen redan sprider ut övningen åt dig.
 
