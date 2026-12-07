@@ -60,31 +60,31 @@ De två studenterna A och B övar på samma kursinnehåll i tre timmar var. A ö
 :::
 
 ::: {.mcq ratt="3"}
-Vilka av de här sätten att lägga upp dina studier är exempel på fördelad övning? Flera alternativ kan vara rätt.
+Vilka av de här påståendena om fördelad övning stämmer? Flera alternativ kan vara rätt.
 
-- Börja plugga redan första veckan i kursen.
+- Det lönar sig att börja plugga tidigt i kursen, så att du hinner komma tillbaka till innehållet flera gånger.
 
   Om du börjar tidigt hinner du öva på samma innehåll flera gånger med tid emellan. Mellan gångerna glömmer du lite, och när du kommer tillbaka behöver du tänka efter för att få fram det du lärt dig. Det är de tankarna som stärker kunskapen i minnet. Börjar du sent finns det helt enkelt inte tid att sprida ut övningen.
 
-- Gå på föreläsningen, fast du redan har läst kapitlet och känner att du förstår det.
+- En föreläsning om något du redan har läst om kan stärka minnet, eftersom du möter samma kunskap igen på ett nytt sätt.
 
   Föreläsningen blir ytterligare ett tillfälle då du tänker på innehållet, och eftersom det har gått lite tid sedan du läste blir övningen fördelad. Dessutom presenteras innehållet på ett annat sätt än i boken, till exempel med andra exempel, förklaringar och frågor. Då får du tänka på samma kunskap på ett nytt sätt, och det stärker minnet.
 
-- Lägga till egna tillfällen där du svarar på frågor om det ni gick igenom några veckor tidigare.
+- Du kan själv lägga till fler övningstillfällen, och de ger mest om du behöver ta fram kunskapen ur minnet.
 
-  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. När du svarar på frågor om något du har hunnit glömma lite behöver du leta efter kunskapen i minnet, och då går du igenom det du kan om ämnet. De tankarna bidrar till att stärka det du kan.
+  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. Välj gärna sätt att öva där du behöver ta fram innehållet ur minnet, till exempel genom att svara på övningsfrågor, skriva ned det du minns eller förklara för en kurskamrat. När du letar efter kunskapen i minnet går du igenom det du kan om ämnet, och de tankarna bidrar till att stärka det du kan.
 
-- Vänta med att plugga till veckan före tentan, så att allt är färskt.
+- Om du pluggar lika många timmar spelar det ingen roll hur timmarna är fördelade.
+
+  Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut, eftersom du då hinner glömma lite och behöver ta fram kunskapen igen. Om du övar allt vid ett tillfälle är övningen samlad, inte fördelad.
+
+- Det är bäst att plugga veckan före tentan, eftersom allt då är färskt.
 
   Det kan kännas effektivt att plugga nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan.
 
-- Läsa samma kapitel tre gånger i rad samma kväll.
+- Kursen sprider redan ut övningen åt dig, så du behöver inte lägga till egna tillfällen.
 
-  När det inte går någon tid mellan gångerna är övningen samlad, inte fördelad. Texten känns mer bekant för varje läsning, och du behöver tänka allt mindre. Om du i stället sprider ut läsningarna över flera dagar hinner du glömma lite, och då behöver du tänka mer på innehållet varje gång.
-
-- Plugga lika många timmar som du har planerat, men lägga alla på en enda dag.
-
-  Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut, eftersom du då hinner glömma lite och behöver ta fram kunskapen igen. Om du övar allt vid ett tillfälle är övningen samlad, inte fördelad.
+  Kursens upplägg är en bra grund, eftersom du möter innehållet flera gånger med tid emellan. Men det är ofta bara några få tillfällen. Om du själv lägger till fler kommer du tillbaka till innehållet oftare, och varje gång behöver du tänka på det igen.
 :::
 
 ::: mcq
