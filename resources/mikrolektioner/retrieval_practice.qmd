@@ -23,7 +23,7 @@ När du försöker minnas går du igenom det du kan för att hitta svaret. Dessa
 
 Så här kan du göra när du har läst, lyssnat på eller tittat på något som du ska lära dig:
 
-![](bilder/retrieval_practice_steg.svg){fig-alt="Fyra steg: 1. Förstå, läs, lyssna eller titta på det du ska lära dig. 2. Lägg undan materialet så att du inte ser det. 3. Minns och förklara, skriv ned det du minns eller förklara med egna ord. 4. Kontrollera vad du missade. En pil går från steg 4 tillbaka till steg 3 med texten Gör om efter några dagar."}
+![](bilder/retrieval_practice_steg.svg){fig-alt="Fyra steg: 1. Förstå, läs, lyssna eller titta på det du ska lära dig. 2. Lägg undan materialet så att du inte ser det. 3. Minns och förklara, testa dig själv genom att svara på frågor, skriva ned det du minns eller förklara materialet med egna ord. 4. Kontrollera vad du missade. En pil går från steg 4 tillbaka till steg 3 med texten Gör om efter några dagar."}
 
 ## Ett exempel från forskningen
 
