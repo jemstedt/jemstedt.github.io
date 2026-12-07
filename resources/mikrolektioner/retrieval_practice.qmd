@@ -19,7 +19,7 @@ Minnesåterkallning hjälper dig också att förstå vad du faktiskt har lärt d
 
 Minnesåterkallning är en strategi som går ut på att du övar genom att plocka fram kunskapen från minnet. Strategin gynnar långsiktigt lärande mer, jämfört med att exempelvis läsa, lyssna eller titta om på något en gång till. Du kan använda minnesåterkallning som en undervisningsstrategi genom att till exempel skriva ned det du minns från ett tidigare övningstillfälle, svara på övningsfrågor eller förklara innehållet för en kurskamrat, men baserat på den kunskap du har i minnet, inte genom att kolla upp svaren.
 
-När du försöker minnas går du igenom det du kan för att hitta svaret. Dessa tankar bidrar till att förankra kunskapen i minnet. Men det är därför viktigt att först ha något att minnas. Om du inte förstod innehållet av exempelvis en text, är det därför inte fel att läsa den igen innan du övar genom minnesåterkallning. Om du inte får fram något alls ger försöket inte mycket. Gå då tillbaka till materialet innan du försöker igen. Kontrollera alltid efteråt vad du missade. 
+När du försöker minnas går du igenom det du kan för att hitta svaret. Dessa tankar bidrar till att förankra kunskapen i minnet. Men det är därför viktigt att först ha något att minnas. Om du inte förstod innehållet av exempelvis en text, är det därför inte fel att läsa den igen innan du övar genom minnesåterkallning. Om du inte får fram något alls ger försöket inte mycket. Gå då tillbaka till materialet innan du försöker igen. Kontrollera alltid efteråt vad du missade.
 
 Så här kan du göra när du har läst, lyssnat på eller tittat på något som du ska lära dig:
 
@@ -35,108 +35,96 @@ Så här kan du göra när du har läst, lyssnat på eller tittat på något som
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
 :::
 
+```{=html}
 <!--
   Så skriver du en flervalsfråga:
   Första stycket är frågan. Varje punkt i listan är ett alternativ.
   I varje punkt är första stycket alternativet och andra stycket feedbacken.
   Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
 -->
+```
 
+```{=html}
 <!--
   Flera rätta svar: ::: {.mcq ratt="3"}
   ratt="3" betyder att de tre första alternativen är rätta. Resten är fel.
 -->
+```
 
 ::: {.mcq ratt="3"}
 Vilka av de här aktiviteterna är exempel på minnesåterkallning? Flera alternativ kan vara rätt.
 
--   Förklara innehållet i en föreläsning för en kurskamrat utan att titta i anteckningarna.
+- Förklara innehållet i en föreläsning för en kurskamrat utan att titta i anteckningarna.
 
-    När du förklarar utan att titta måste du själv ta fram innehållet ur minnet. Det spelar ingen roll om du förklarar för någon annan eller för dig själv, det viktiga är att du inte har svaren framför dig.
+  När du förklarar utan att titta måste du själv ta fram innehållet ur minnet. Det spelar ingen roll om du förklarar för någon annan eller för dig själv, det viktiga är att du inte har svaren framför dig.
 
--   Besvara övningsfrågor baserat på vad du redan har lärt dig.
+- Besvara övningsfrågor baserat på vad du redan har lärt dig.
 
-    När du svarar utifrån det du redan kan, utan att slå upp svaren, behöver du leta efter svaret i minnet, och då går du igenom det du kan om ämnet. Det gäller både frågor där du skriver svaret själv och flervalsfrågor som de här. Kontrollera sedan vad du missade.
+  När du svarar utifrån det du redan kan, utan att slå upp svaren, behöver du leta efter svaret i minnet, och då går du igenom det du kan om ämnet. Det gäller både frågor där du skriver svaret själv och flervalsfrågor som de här. Kontrollera sedan vad du missade.
 
--   Skriva en sammanfattning av en text baserat på vad du minns om den.
+- Skriva en sammanfattning av en text baserat på vad du minns om den.
 
-    När du skriver sammanfattningen utifrån det du minns, med texten undanlagd, måste du själv plocka fram innehållet ur minnet. Det fungerar ännu bättre om det har gått några dagar sedan du läste texten, eftersom du då behöver anstränga dig lite mer för att få fram det. Kontrollera sedan i texten vad du missade.
+  När du skriver sammanfattningen utifrån det du minns, med texten undanlagd, måste du själv plocka fram innehållet ur minnet. Det fungerar ännu bättre om det har gått några dagar sedan du läste texten, eftersom du då behöver anstränga dig lite mer för att få fram det. Kontrollera sedan i texten vad du missade.
 
--   Läsa kapitlet i kursboken en gång till.
+- Läsa kapitlet i kursboken en gång till.
 
-    När du läser om ligger allt framför dig, och du behöver inte ta fram något ur minnet. Texten blir bekant, men du övar inte på att plocka fram kunskapen själv.
+  När du läser om ligger allt framför dig, och du behöver inte ta fram något ur minnet. Texten blir bekant, men du övar inte på att plocka fram kunskapen själv.
 
--   Anteckna det föreläsaren säger under föreläsningen.
+- Anteckna det föreläsaren säger under föreläsningen.
 
-    När du antecknar skriver du ned det du precis hör. Du behöver inte leta efter något i minnet, eftersom informationen kommer från föreläsaren. Anteckningarna kan vara bra att kontrollera mot senare, men att skriva dem är inte minnesåterkallning.
+  När du antecknar skriver du ned det du precis hör. Du behöver inte leta efter något i minnet, eftersom informationen kommer från föreläsaren. Anteckningarna kan vara bra att kontrollera mot senare, men att skriva dem är inte minnesåterkallning.
 
--   Svara på övningsfrågor medan du slår upp svaren i boken.
+- Svara på övningsfrågor medan du slår upp svaren i boken.
 
-    Om du letar upp svaren i boken behöver du inte ta fram dem ur minnet. Försök först svara utan att titta, och använd sedan boken för att kontrollera dina svar.
-:::
-
-::: mcq
-Du har en timme på dig att plugga på en text inför ett förhör nästa vecka. Hur använder du timmen bäst?
-
--   Läs texten, lägg bort den och skriv ned det du minns. Kontrollera sedan.
-
-    När du skriver ned det du minns måste du tänka igenom det du lärt dig, och dessa tankar bidrar till att förankra kunskapen i minnet. När du sedan kontrollerar ser du vad du missade och kan öva mer på det.
-
--   Läs texten två gånger och stryk under det viktigaste i den.
-
-    Att läsa om och stryka under är vanligt, och det känns ofta som att det fungerar. Men när du läser om behöver du inte tänka så mycket på innehållet, och då händer inte så mycket med minnet. Texten blir bekant, men du övar inte på att ta fram kunskapen själv. Om du inte förstod texten första gången kan det dock löna sig att läsa den flera gånger.
-
--   Skriv en sammanfattning medan du har texten framför dig.
-
-    Att sammanfatta kan hjälpa, men när texten ligger framme behöver du inte leta efter innehållet i minnet. Du kan hitta allt i texten i stället. Prova att lägga bort texten och skriva det du minns, och kontrollera sedan.
+  Om du letar upp svaren i boken behöver du inte ta fram dem ur minnet. Försök först svara utan att titta, och använd sedan boken för att kontrollera dina svar.
 :::
 
 ::: mcq
 Du har läst ett kapitel två gånger och känner att du kan det bra. Hur tar du reda på om du verkligen kan innehållet?
 
--   Lägg undan kapitlet och försök förklara innehållet med egna ord.
+- Lägg undan kapitlet och försök förklara innehållet med egna ord.
 
-    När du försöker förklara utan att titta märker du vad du faktiskt kan och vad du inte får fram. Det du inte får fram vet du nu att du behöver öva mer på. Kontrollera sedan i kapitlet vad du missade.
+  När du försöker förklara utan att titta märker du vad du faktiskt kan och vad du inte får fram. Det du inte får fram vet du nu att du behöver öva mer på. Kontrollera sedan i kapitlet vad du missade.
 
--   Läs kapitlet en gång till och se om allt känns bekant.
+- Läs kapitlet en gång till och se om allt känns bekant.
 
-    Texten känns bekant eftersom du nyss har läst den, men det betyder inte att du kan ta fram innehållet själv. När texten ligger framför dig är det svårt att märka vad du inte kan. Försök i stället minnas innehållet utan att titta.
+  Texten känns bekant eftersom du nyss har läst den, men det betyder inte att du kan ta fram innehållet själv. När texten ligger framför dig är det svårt att märka vad du inte kan. Försök i stället minnas innehållet utan att titta.
 
--   Lita på känslan, eftersom du har läst kapitlet två gånger.
+- Lita på känslan, eftersom du har läst kapitlet två gånger.
 
-    Känslan av att kunna något kommer ofta av att innehållet känns bekant just nu. Den säger inte så mycket om vad du kommer att minnas om en vecka. Testa dig själv, så får du veta vad du faktiskt kan.
+  Känslan av att kunna något kommer ofta av att innehållet känns bekant just nu. Den säger inte så mycket om vad du kommer att minnas om en vecka. Testa dig själv, så får du veta vad du faktiskt kan.
 :::
 
 ::: mcq
 Varför ska du kontrollera svaren efter att du har testat dig själv?
 
--   För att rätta det du minns fel och se vad du missade.
+- För att rätta det du minns fel och se vad du missade.
 
-    Med feedback undviker du att lära in felaktiga svar, och du får en ny chans med det du missade. Det fungerar bäst om du först försöker själv och sedan tittar på svaret.
+  Med feedback undviker du att lära in felaktiga svar, och du får en ny chans med det du missade. Det fungerar bäst om du först försöker själv och sedan tittar på svaret.
 
--   För att kunna sluta testa dig på det du redan har fått rätt på.
+- För att kunna sluta testa dig på det du redan har fått rätt på.
 
-    Att du minns något en gång betyder inte att du kommer att minnas det senare. Det lönar sig att fortsätta testa dig även på det du redan har klarat, särskilt efter några dagar. Då har du hunnit glömma lite och behöver leta efter svaret igen, och det stärker minnet ännu mer.
+  Att du minns något en gång betyder inte att du kommer att minnas det senare. Det lönar sig att fortsätta testa dig även på det du redan har klarat, särskilt efter några dagar. Då har du hunnit glömma lite och behöver leta efter svaret igen, och det stärker minnet ännu mer.
 
--   Det behövs inte, eftersom det viktiga är att du försöker minnas.
+- Det behövs inte, eftersom det viktiga är att du försöker minnas.
 
-    Försöket att minnas är viktigt, men utan att kontrollera vet du inte om det du minns stämmer. Då kan du råka stärka ett felaktigt svar i minnet i stället. Och det du inte fick fram alls lär du dig inte mycket av om du inte tittar på svaret.
+  Försöket att minnas är viktigt, men utan att kontrollera vet du inte om det du minns stämmer. Då kan du råka stärka ett felaktigt svar i minnet i stället. Och det du inte fick fram alls lär du dig inte mycket av om du inte tittar på svaret.
 :::
 
 ::: mcq
 Du har precis varit på en föreläsning. Hur följer du bäst upp den?
 
--   Skriv ned vad du kan komma ihåg från föreläsningen med egna ord.
+- Skriv ned vad du kan komma ihåg från föreläsningen med egna ord.
 
-    När du skriver utan att titta behöver du leta i minnet efter det du precis lärt dig, och då går du igenom det du kan om ämnet. Tankarna som uppstår under sökandet och skrivandet bidrar till att förankra kunskapen i minnet. När du sedan tittar i dina anteckningar eller i kurslitteraturen ser du vad du missade eller förklarade fel.
+  När du skriver utan att titta behöver du leta i minnet efter det du precis lärt dig, och då går du igenom det du kan om ämnet. Tankarna som uppstår under sökandet och skrivandet bidrar till att förankra kunskapen i minnet. När du sedan tittar i dina anteckningar eller i kurslitteraturen ser du vad du missade eller förklarade fel.
 
--   Läs igenom anteckningarna direkt, medan allt fortfarande är färskt.
+- Läs igenom anteckningarna direkt, medan allt fortfarande är färskt.
 
-    Anteckningarna känns bekanta eftersom du nyss hörde allt. Men när du läser dem behöver du inte ta fram något själv, och då händer inte så mycket med minnet. Försök först minnas och förklara, och använd sedan anteckningarna för att kontrollera.
+  Anteckningarna känns bekanta eftersom du nyss hörde allt. Men när du läser dem behöver du inte ta fram något själv, och då händer inte så mycket med minnet. Försök först minnas och förklara, och använd sedan anteckningarna för att kontrollera.
 
--   Vänta med att gå igenom innehållet tills du pluggar inför tentan.
+- Vänta med att gå igenom innehållet tills du pluggar inför tentan.
 
-    Om du väntar så länge har du hunnit glömma mycket, och då kan det bli svårt att få fram något alls. Försök minnas och förklara redan samma dag eller dagen efter. Gå sedan tillbaka till innehållet igen några dagar senare.
+  Om du väntar så länge har du hunnit glömma mycket, och då kan det bli svårt att få fram något alls. Försök minnas och förklara redan samma dag eller dagen efter. Gå sedan tillbaka till innehållet igen några dagar senare.
 :::
 
 ## Förklara med egna ord
