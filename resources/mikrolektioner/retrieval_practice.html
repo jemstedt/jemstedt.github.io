@@ -398,6 +398,31 @@ ul.task-list li input[type="checkbox"] {
   I varje punkt är första stycket alternativet och andra stycket feedbacken.
   Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
 -->
+<!--
+  Flervalsfråga med flera rätta svar: ::: {.mcq .flera ratt="4"}
+  ratt="4" betyder att de fyra första alternativen är rätta. Resten är fel.
+-->
+<div class="mcq flera" data-ratt="4">
+<p>Vilka av de här aktiviteterna är exempel på minnesåterkallning? Flera alternativ kan vara rätt.</p>
+<ul>
+<li><p>Förklara innehållet i en föreläsning för en kurskamrat utan att titta i anteckningarna.</p>
+<p>När du förklarar utan att titta måste du själv ta fram innehållet ur minnet. Det spelar ingen roll om du förklarar för någon annan eller för dig själv, det viktiga är att du inte har svaren framför dig.</p></li>
+<li><p>Skriva en sammanfattning av en text några dagar efter att du läste den, utan att titta i texten.</p>
+<p>En sammanfattning som du skriver i efterhand, med texten undanlagd, kräver att du letar efter innehållet i minnet. Eftersom det har gått några dagar behöver du dessutom anstränga dig lite för att få fram det, och det stärker minnet ännu mer.</p></li>
+<li><p>Lösa övningsuppgifter utan att titta på lösta exempel.</p>
+<p>När du löser en uppgift på egen hand måste du ta fram det du har lärt dig, till exempel begrepp, regler eller metoder, och använda det. Det är också minnesåterkallning, även om du inte återger något ord för ord.</p></li>
+<li><p>Svara på övningsfrågor utan att slå upp svaren.</p>
+<p>När du svarar utan att titta behöver du leta efter svaret i minnet, och då går du igenom det du kan om ämnet. Det gäller både frågor där du skriver svaret själv och flervalsfrågor som de här. Kontrollera sedan vad du missade.</p></li>
+<li><p>Läsa kapitlet i kursboken en gång till.</p>
+<p>När du läser om ligger allt framför dig, och du behöver inte ta fram något ur minnet. Texten blir bekant, men du övar inte på att plocka fram kunskapen själv.</p></li>
+<li><p>Anteckna det föreläsaren säger under föreläsningen.</p>
+<p>När du antecknar skriver du ned det du precis hör. Du behöver inte leta efter något i minnet, eftersom informationen kommer från föreläsaren. Anteckningarna kan vara bra att kontrollera mot senare, men att skriva dem är inte minnesåterkallning.</p></li>
+<li><p>Skriva en sammanfattning av en text medan du har texten framför dig.</p>
+<p>När texten ligger framme kan du hitta allt i den i stället för att leta i minnet. Om du i stället lägger bort texten och skriver det du minns blir samma aktivitet minnesåterkallning.</p></li>
+<li><p>Svara på övningsfrågor medan du slår upp svaren i boken.</p>
+<p>Om du letar upp svaren i boken behöver du inte ta fram dem ur minnet. Försök först svara utan att titta, och använd sedan boken för att kontrollera dina svar.</p></li>
+</ul>
+</div>
 <div class="mcq">
 <p>Du har en timme på dig att plugga på en text inför ett förhör nästa vecka. Hur använder du timmen bäst?</p>
 <ul>
@@ -485,6 +510,11 @@ ul.task-list li input[type="checkbox"] {
      Första stycket i punkten är alternativet, resten är feedbacken.
      Rätt alternativ skrivs alltid först. Ordningen blandas när sidan laddas.
 
+     Flervalsfråga med flera rätta svar:  ::: {.mcq .flera ratt="4"}
+     Skrivs som en vanlig flervalsfråga, men ratt="4" betyder att de fyra
+     första alternativen är rätta. Besökaren kryssar i alla alternativ som
+     stämmer och trycker på "Rätta". Då visas feedbacken för alla alternativ.
+
   2. Förklaringsfråga:  ::: {.forklara}
      Frågan följs av ett block  ::: {.exempelsvar}
      Skriptet lägger in en textruta och knappen "Visa exempelsvar".
@@ -529,21 +559,20 @@ ul.task-list li input[type="checkbox"] {
 
   // ---------- Flervalsfrågor ----------
 
-  function byggFlerval(block) {
-    var lista = block.querySelector(":scope > ul");
-    if (!lista) return;
-
-    // Frågorna numreras inom sin egen sida
+  // Frågorna numreras inom sin egen sida
+  function frageRubrik(block) {
     var sida = block.closest("main") || document.body;
     var nummer = Array.prototype.indexOf.call(sida.querySelectorAll(".mcq"), block) + 1;
-
     var rubrik = document.createElement("p");
     rubrik.className = "mcq-nummer";
     rubrik.textContent = "Fråga " + nummer;
+    return rubrik;
+  }
 
-    var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
-
-    var alternativ = Array.prototype.map.call(lista.children, function (punkt, index) {
+  // Delar upp varje punkt i listan i alternativ och feedback.
+  // De "antalRatt" första punkterna är rätta svar.
+  function lasAlternativ(lista, antalRatt) {
+    return Array.prototype.map.call(lista.children, function (punkt, index) {
       var text = document.createElement("span");
       text.className = "mcq-text";
       var feedback = document.createElement("div");
@@ -558,8 +587,22 @@ ul.task-list li input[type="checkbox"] {
         while (punkt.firstChild) text.appendChild(punkt.firstChild);
       }
 
-      return { ratt: index === 0, text: text, feedback: feedback };
+      return { ratt: index < antalRatt, text: text, feedback: feedback };
     });
+  }
+
+  function byggFlerval(block) {
+    var lista = block.querySelector(":scope > ul");
+    if (!lista) return;
+
+    if (block.classList.contains("flera")) {
+      byggFleraRatt(block, lista);
+      return;
+    }
+
+    var rubrik = frageRubrik(block);
+    var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
+    var alternativ = lasAlternativ(lista, 1);
 
     var grupp = document.createElement("div");
     grupp.className = "mcq-alternativ";
@@ -615,6 +658,129 @@ ul.task-list li input[type="checkbox"] {
     block.appendChild(rubrik);
     block.appendChild(fraga);
     block.appendChild(grupp);
+    block.appendChild(upplasning);
+  }
+
+  // ---------- Flervalsfrågor med flera rätta svar ----------
+
+  function byggFleraRatt(block, lista) {
+    var antalRatt = parseInt(block.getAttribute("data-ratt") || block.getAttribute("ratt"), 10) || 1;
+
+    var rubrik = frageRubrik(block);
+    var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
+    var alternativ = lasAlternativ(lista, antalRatt);
+
+    var instruktion = document.createElement("p");
+    instruktion.className = "mcq-instruktion";
+    instruktion.textContent = "Välj alla alternativ som stämmer. Tryck sedan på Rätta.";
+
+    var grupp = document.createElement("div");
+    grupp.className = "mcq-alternativ";
+    grupp.setAttribute("role", "group");
+    grupp.setAttribute("aria-labelledby", fraga.id);
+
+    var upplasning = document.createElement("div");
+    upplasning.className = "visually-hidden";
+    upplasning.setAttribute("aria-live", "polite");
+
+    var rattad = false;
+
+    blanda(alternativ).forEach(function (alt) {
+      var rad = document.createElement("div");
+      rad.className = "mcq-rad";
+      alt.rad = rad;
+
+      var knapp = document.createElement("button");
+      knapp.type = "button";
+      knapp.className = "mcq-knapp";
+      knapp.setAttribute("role", "checkbox");
+      knapp.setAttribute("aria-checked", "false");
+      alt.knapp = knapp;
+
+      var markering = document.createElement("span");
+      markering.className = "mcq-markering";
+      markering.setAttribute("aria-hidden", "true");
+      knapp.appendChild(markering);
+      knapp.appendChild(alt.text);
+
+      alt.omdome = document.createElement("p");
+      alt.omdome.className = "mcq-omdome";
+      alt.feedback.insertBefore(alt.omdome, alt.feedback.firstChild);
+      alt.feedback.hidden = true;
+
+      knapp.addEventListener("click", function () {
+        if (rattad) return;
+        var vald = !rad.classList.contains("vald");
+        rad.classList.toggle("vald", vald);
+        knapp.setAttribute("aria-checked", String(vald));
+      });
+
+      rad.appendChild(knapp);
+      rad.appendChild(alt.feedback);
+      grupp.appendChild(rad);
+    });
+
+    var resultat = document.createElement("p");
+    resultat.className = "mcq-resultat";
+    resultat.hidden = true;
+
+    var rattaKnapp = document.createElement("button");
+    rattaKnapp.type = "button";
+    rattaKnapp.className = "btn btn-outline-primary btn-sm visa-knapp";
+    rattaKnapp.textContent = "Rätta";
+
+    function ratta() {
+      var antalRattBedomda = 0;
+      alternativ.forEach(function (alt) {
+        var vald = alt.rad.classList.contains("vald");
+        var bedomtRatt = vald === alt.ratt;
+        if (bedomtRatt) antalRattBedomda += 1;
+        alt.rad.classList.add("rattad", bedomtRatt ? "ratt" : "fel");
+        alt.knapp.setAttribute("aria-disabled", "true");
+        if (alt.ratt) {
+          alt.omdome.textContent = vald ? "Rätt, det här stämmer." : "Det här stämmer också, men du valde det inte.";
+        } else {
+          alt.omdome.textContent = vald ? "Inte riktigt, det här stämmer inte." : "Rätt, det här stämmer inte.";
+        }
+        alt.feedback.hidden = false;
+      });
+      resultat.textContent = "Du bedömde " + antalRattBedomda + " av " + alternativ.length +
+        " alternativ rätt. Läs feedbacken under varje alternativ.";
+      resultat.hidden = false;
+      upplasning.textContent = resultat.textContent;
+      rattaKnapp.textContent = "Försök igen";
+      rattad = true;
+    }
+
+    function borjaOm() {
+      alternativ.forEach(function (alt) {
+        alt.rad.classList.remove("vald", "rattad", "ratt", "fel");
+        alt.knapp.setAttribute("aria-checked", "false");
+        alt.knapp.removeAttribute("aria-disabled");
+        alt.feedback.hidden = true;
+      });
+      resultat.hidden = true;
+      upplasning.textContent = "";
+      rattaKnapp.textContent = "Rätta";
+      rattad = false;
+    }
+
+    rattaKnapp.addEventListener("click", function () {
+      if (rattad) {
+        borjaOm();
+      } else {
+        ratta();
+      }
+    });
+
+    block.removeChild(lista);
+    block.classList.add("klar");
+    block.appendChild(rubrik);
+    block.appendChild(fraga);
+    block.appendChild(instruktion);
+    block.appendChild(grupp);
+    block.appendChild(resultat);
+    block.appendChild(rattaKnapp);
     block.appendChild(upplasning);
   }
 
