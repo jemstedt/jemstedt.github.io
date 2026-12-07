@@ -106,6 +106,22 @@ I en kurs möter du ofta samma innehåll flera gånger, till exempel i kurslitte
   Det som känns bäst är ofta det som känns lättast. Om du alltid övar på samma sätt blir det dessutom lättare för varje gång, och då behöver du inte tänka så mycket. När du varierar hur du övar får du tänka på innehållet på ett nytt sätt, och det stärker minnet.
 :::
 
+::: mcq
+Du har läst kurslitteraturen och känner att du förstår innehållet. Är det då onödigt att gå på föreläsningen om samma sak?
+
+- Nej, föreläsningen ger dig ett nytt tillfälle att öva och ett nytt sätt att möta samma kunskap.
+
+  Föreläsningen blir ytterligare ett tillfälle då du tänker på innehållet, och eftersom det har gått lite tid sedan du läste blir övningen fördelad. Dessutom presenteras innehållet på ett annat sätt än i boken, till exempel med andra exempel, förklaringar och frågor. Då får du tänka på samma kunskap på ett nytt sätt, och det stärker minnet mer än om du bara hade mött den på ett sätt.
+
+- Ja, eftersom du redan förstår innehållet tillför föreläsningen inget nytt.
+
+  Att du förstår innehållet nu betyder inte att du kommer att minnas det om några veckor. Känslan av att förstå kommer ofta av att innehållet känns bekant just nu. Föreläsningen ger dig ett tillfälle att komma tillbaka till innehållet efter en tid, och då behöver du tänka på det igen.
+
+- Ja, det är bättre att läsa samma kapitel en gång till i stället.
+
+  Att läsa samma kapitel igen ger dig också ett nytt tillfälle, men du möter innehållet på exakt samma sätt och texten känns snabbt bekant. På föreläsningen presenteras samma kunskap på ett nytt sätt, och då får du tänka på den från ett annat håll. Det gör övningen både intressantare och effektivare.
+:::
+
 ## Förklara med egna ord
 
 :::: forklara
