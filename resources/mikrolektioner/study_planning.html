@@ -568,10 +568,9 @@ ul.task-list li input[type="checkbox"] {
      Första stycket i punkten är alternativet, resten är feedbacken.
      Rätt alternativ skrivs alltid först. Ordningen blandas när sidan laddas.
 
-     Flervalsfråga med flera rätta svar:  ::: {.mcq .flera ratt="4"}
-     Skrivs som en vanlig flervalsfråga, men ratt="4" betyder att de fyra
-     första alternativen är rätta. Besökaren kryssar i alla alternativ som
-     stämmer och trycker på "Rätta". Då visas feedbacken för alla alternativ.
+     Flera rätta svar:  ::: {.mcq ratt="2"}
+     ratt="2" betyder att de två första alternativen är rätta.
+     Frågan fungerar i övrigt precis som andra flervalsfrågor.
 
   2. Förklaringsfråga:  ::: {.forklara}
      Frågan följs av ett block  ::: {.exempelsvar}
@@ -653,14 +652,10 @@ ul.task-list li input[type="checkbox"] {
     var lista = block.querySelector(":scope > ul");
     if (!lista) return;
 
-    if (block.classList.contains("flera")) {
-      byggFleraRatt(block, lista);
-      return;
-    }
-
     var rubrik = frageRubrik(block);
     var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
-    var alternativ = lasAlternativ(lista, 1);
+    var antalRatt = parseInt(block.getAttribute("data-ratt") || block.getAttribute("ratt"), 10) || 1;
+    var alternativ = lasAlternativ(lista, antalRatt);
 
     var grupp = document.createElement("div");
     grupp.className = "mcq-alternativ";
@@ -716,129 +711,6 @@ ul.task-list li input[type="checkbox"] {
     block.appendChild(rubrik);
     block.appendChild(fraga);
     block.appendChild(grupp);
-    block.appendChild(upplasning);
-  }
-
-  // ---------- Flervalsfrågor med flera rätta svar ----------
-
-  function byggFleraRatt(block, lista) {
-    var antalRatt = parseInt(block.getAttribute("data-ratt") || block.getAttribute("ratt"), 10) || 1;
-
-    var rubrik = frageRubrik(block);
-    var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
-    var alternativ = lasAlternativ(lista, antalRatt);
-
-    var instruktion = document.createElement("p");
-    instruktion.className = "mcq-instruktion";
-    instruktion.textContent = "Välj alla alternativ som stämmer. Tryck sedan på Rätta.";
-
-    var grupp = document.createElement("div");
-    grupp.className = "mcq-alternativ";
-    grupp.setAttribute("role", "group");
-    grupp.setAttribute("aria-labelledby", fraga.id);
-
-    var upplasning = document.createElement("div");
-    upplasning.className = "visually-hidden";
-    upplasning.setAttribute("aria-live", "polite");
-
-    var rattad = false;
-
-    blanda(alternativ).forEach(function (alt) {
-      var rad = document.createElement("div");
-      rad.className = "mcq-rad";
-      alt.rad = rad;
-
-      var knapp = document.createElement("button");
-      knapp.type = "button";
-      knapp.className = "mcq-knapp";
-      knapp.setAttribute("role", "checkbox");
-      knapp.setAttribute("aria-checked", "false");
-      alt.knapp = knapp;
-
-      var markering = document.createElement("span");
-      markering.className = "mcq-markering";
-      markering.setAttribute("aria-hidden", "true");
-      knapp.appendChild(markering);
-      knapp.appendChild(alt.text);
-
-      alt.omdome = document.createElement("p");
-      alt.omdome.className = "mcq-omdome";
-      alt.feedback.insertBefore(alt.omdome, alt.feedback.firstChild);
-      alt.feedback.hidden = true;
-
-      knapp.addEventListener("click", function () {
-        if (rattad) return;
-        var vald = !rad.classList.contains("vald");
-        rad.classList.toggle("vald", vald);
-        knapp.setAttribute("aria-checked", String(vald));
-      });
-
-      rad.appendChild(knapp);
-      rad.appendChild(alt.feedback);
-      grupp.appendChild(rad);
-    });
-
-    var resultat = document.createElement("p");
-    resultat.className = "mcq-resultat";
-    resultat.hidden = true;
-
-    var rattaKnapp = document.createElement("button");
-    rattaKnapp.type = "button";
-    rattaKnapp.className = "btn btn-outline-primary btn-sm visa-knapp";
-    rattaKnapp.textContent = "Rätta";
-
-    function ratta() {
-      var antalRattBedomda = 0;
-      alternativ.forEach(function (alt) {
-        var vald = alt.rad.classList.contains("vald");
-        var bedomtRatt = vald === alt.ratt;
-        if (bedomtRatt) antalRattBedomda += 1;
-        alt.rad.classList.add("rattad", bedomtRatt ? "ratt" : "fel");
-        alt.knapp.setAttribute("aria-disabled", "true");
-        if (alt.ratt) {
-          alt.omdome.textContent = vald ? "Rätt, det här stämmer." : "Det här stämmer också, men du valde det inte.";
-        } else {
-          alt.omdome.textContent = vald ? "Inte riktigt, det här stämmer inte." : "Rätt, det här stämmer inte.";
-        }
-        alt.feedback.hidden = false;
-      });
-      resultat.textContent = "Du bedömde " + antalRattBedomda + " av " + alternativ.length +
-        " alternativ rätt. Läs feedbacken under varje alternativ.";
-      resultat.hidden = false;
-      upplasning.textContent = resultat.textContent;
-      rattaKnapp.textContent = "Försök igen";
-      rattad = true;
-    }
-
-    function borjaOm() {
-      alternativ.forEach(function (alt) {
-        alt.rad.classList.remove("vald", "rattad", "ratt", "fel");
-        alt.knapp.setAttribute("aria-checked", "false");
-        alt.knapp.removeAttribute("aria-disabled");
-        alt.feedback.hidden = true;
-      });
-      resultat.hidden = true;
-      upplasning.textContent = "";
-      rattaKnapp.textContent = "Rätta";
-      rattad = false;
-    }
-
-    rattaKnapp.addEventListener("click", function () {
-      if (rattad) {
-        borjaOm();
-      } else {
-        ratta();
-      }
-    });
-
-    block.removeChild(lista);
-    block.classList.add("klar");
-    block.appendChild(rubrik);
-    block.appendChild(fraga);
-    block.appendChild(instruktion);
-    block.appendChild(grupp);
-    block.appendChild(resultat);
-    block.appendChild(rattaKnapp);
     block.appendChild(upplasning);
   }
 
