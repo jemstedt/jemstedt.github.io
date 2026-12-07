@@ -62,29 +62,29 @@ De två studenterna A och B övar på samma kursinnehåll i tre timmar var. A ö
 ::: {.mcq ratt="3"}
 Vilka av de här påståendena om fördelad övning stämmer? Flera alternativ kan vara rätt.
 
-- Det lönar sig att börja plugga tidigt i kursen, så att du hinner komma tillbaka till innehållet flera gånger.
+- Fördelad övning gör att du minns längre, även om det kan kännas som att du lär dig mindre medan du övar.
 
-  Om du börjar tidigt hinner du öva på samma innehåll flera gånger med tid emellan. Mellan gångerna glömmer du lite, och när du kommer tillbaka behöver du tänka efter för att få fram det du lärt dig. Det är de tankarna som stärker kunskapen i minnet. Börjar du sent finns det helt enkelt inte tid att sprida ut övningen.
+  När du kommer tillbaka till innehållet efter en tid går det inte lika lätt som när allt är färskt, och därför känns det ofta som att du lär dig mindre. Men det är just ansträngningen att få fram kunskapen som gör skillnad för minnet. Samlad övning känns ofta bättre medan du övar, men glöms snabbare.
 
-- En föreläsning om något du redan har läst om kan stärka minnet, eftersom du möter samma kunskap igen på ett nytt sätt.
+- Det är en fördel att du hinner glömma lite mellan gångerna.
 
-  Föreläsningen blir ytterligare ett tillfälle då du tänker på innehållet, och eftersom det har gått lite tid sedan du läste blir övningen fördelad. Dessutom presenteras innehållet på ett annat sätt än i boken, till exempel med andra exempel, förklaringar och frågor. Då får du tänka på samma kunskap på ett nytt sätt, och det stärker minnet.
+  När du har glömt lite kommer svaret inte direkt, och då går du igenom det du kan om ämnet för att hitta det. Det är de tankarna som förankrar kunskapen i minnet. Om allt är färskt behöver du inte tänka så mycket, och då händer inte så mycket med minnet.
 
-- Du kan själv lägga till fler övningstillfällen, och de ger mest om du behöver ta fram kunskapen ur minnet.
+- Fördelad övning passar särskilt bra när du vill kunna använda kunskapen länge, till exempel i senare kurser eller i ett framtida arbete.
 
-  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. Välj gärna sätt att öva där du behöver ta fram innehållet ur minnet, till exempel genom att svara på övningsfrågor, skriva ned det du minns eller förklara för en kurskamrat. När du letar efter kunskapen i minnet går du igenom det du kan om ämnet, och de tankarna bidrar till att stärka det du kan.
+  Det är på lång sikt som fördelad övning ger mest. Om du bara behöver minnas något till i morgon kan det räcka att plugga allt på en gång, men då glömmer du det också snabbt. Det mesta du lär dig på en utbildning ska du kunna använda långt efter tentan, och då lönar det sig att sprida ut övningen.
 
-- Om du pluggar lika många timmar spelar det ingen roll hur timmarna är fördelade.
+- Fördelad övning kräver att du pluggar fler timmar totalt.
 
-  Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut, eftersom du då hinner glömma lite och behöver ta fram kunskapen igen. Om du övar allt vid ett tillfälle är övningen samlad, inte fördelad.
+  Det behöver inte bli fler timmar. Det handlar om hur du fördelar den tid du redan lägger. Samma antal timmar ger mer när de sprids ut över flera tillfällen, eftersom du får anstränga dig lite mer för att få fram kunskapen varje gång.
 
-- Det är bäst att plugga veckan före tentan, eftersom allt då är färskt.
+- Ju längre du väntar mellan gångerna, desto bättre.
 
-  Det kan kännas effektivt att plugga nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan.
+  Svårigheten är bara nyttig så länge du fortfarande lyckas få fram det du lärt dig. Om du har glömt så mycket att du inte kommer ihåg något alls leder ansträngningen inte till tankar som hjälper dig, och då får du börja om. Vänta så länge att det känns lite svårt, men inte så länge att du inte lyckas.
 
-- Kursen sprider redan ut övningen åt dig, så du behöver inte lägga till egna tillfällen.
+- Fördelad övning fungerar bara för fakta som ska läras in utantill, inte för att förstå begrepp eller lösa problem.
 
-  Kursens upplägg är en bra grund, eftersom du möter innehållet flera gånger med tid emellan. Men det är ofta bara några få tillfällen. Om du själv lägger till fler kommer du tillbaka till innehållet oftare, och varje gång behöver du tänka på det igen.
+  Fördelad övning fungerar för många sorters kunskap, både fakta, begrepp och färdigheter som att lösa problem. När du kommer tillbaka till ett begrepp eller en typ av uppgift efter en tid behöver du tänka igenom det igen, och det stärker både minnet och förståelsen.
 :::
 
 ::: mcq
