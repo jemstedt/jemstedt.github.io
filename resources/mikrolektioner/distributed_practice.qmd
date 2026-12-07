@@ -39,6 +39,7 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
   Första stycket är frågan. Varje punkt i listan är ett alternativ.
   I varje punkt är första stycket alternativet och andra stycket feedbacken.
   Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+  Flera rätta svar: ::: {.mcq ratt="3"} betyder att de tre första alternativen är rätta.
 -->
 ```
 
@@ -58,20 +59,32 @@ De två studenterna A och B övar på samma kursinnehåll i tre timmar var. A ö
   Det spelar roll hur övningen fördelas, inte bara hur länge du övar. När B kommer tillbaka efter en vecka har en del glömts bort, och svaren måste letas fram. Det kräver mer tänkande, och det är de tankarna som gör att samma tid ger mer när den sprids ut.
 :::
 
-::: mcq
-Kursen pågår i fem veckor och tentan är i slutet. När är det bäst att börja plugga på allvar?
+::: {.mcq ratt="3"}
+Vilka av de här sätten att lägga upp dina studier är exempel på fördelad övning? Flera alternativ kan vara rätt.
 
-- Redan från första veckan, så att du hinner komma tillbaka till innehållet flera gånger.
+- Börja plugga redan första veckan i kursen.
 
   Om du börjar tidigt hinner du öva på samma innehåll flera gånger med tid emellan. Mellan gångerna glömmer du lite, och när du kommer tillbaka behöver du tänka efter för att få fram det du lärt dig. Det är de tankarna som stärker kunskapen i minnet. Börjar du sent finns det helt enkelt inte tid att sprida ut övningen.
 
-- Veckan före tentan, så att allt är färskt när du skriver.
+- Gå på föreläsningen, fast du redan har läst kapitlet och känner att du förstår det.
 
-  Det kan kännas effektivt att plugga nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan, och du har inget att bygga på i nästa kurs.
+  Föreläsningen blir ytterligare ett tillfälle då du tänker på innehållet, och eftersom det har gått lite tid sedan du läste blir övningen fördelad. Dessutom presenteras innehållet på ett annat sätt än i boken, till exempel med andra exempel, förklaringar och frågor. Då får du tänka på samma kunskap på ett nytt sätt, och det stärker minnet.
 
-- Det spelar ingen roll när du börjar, bara du pluggar lika många timmar.
+- Lägga till egna tillfällen där du svarar på frågor om det ni gick igenom några veckor tidigare.
 
-  Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut över kursen, eftersom du då får glömma lite och behöver ta fram kunskapen igen. För att kunna sprida ut övningen behöver du börja tidigt.
+  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. När du svarar på frågor om något du har hunnit glömma lite behöver du leta efter kunskapen i minnet, och då går du igenom det du kan om ämnet. De tankarna bidrar till att stärka det du kan.
+
+- Vänta med att plugga till veckan före tentan, så att allt är färskt.
+
+  Det kan kännas effektivt att plugga nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan.
+
+- Läsa samma kapitel tre gånger i rad samma kväll.
+
+  När det inte går någon tid mellan gångerna är övningen samlad, inte fördelad. Texten känns mer bekant för varje läsning, och du behöver tänka allt mindre. Om du i stället sprider ut läsningarna över flera dagar hinner du glömma lite, och då behöver du tänka mer på innehållet varje gång.
+
+- Plugga lika många timmar som du har planerat, men lägga alla på en enda dag.
+
+  Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut, eftersom du då hinner glömma lite och behöver ta fram kunskapen igen. Om du övar allt vid ett tillfälle är övningen samlad, inte fördelad.
 :::
 
 ::: mcq
@@ -88,38 +101,6 @@ När du läser samma text flera gånger i rad känns det ofta som att du kan den
 - Som ett tecken på att du behöver läsa texten ännu fler gånger i rad.
 
   För varje läsning i rad blir texten mer bekant, och du behöver tänka allt mindre. Därför ger varje ny läsning mindre än den förra. Det är bättre att vänta en tid och sedan gå tillbaka till innehållet. Då behöver du tänka mer på det du läser, och det stärker minnet.
-:::
-
-::: mcq
-I en kurs möter du ofta samma innehåll flera gånger, till exempel i kurslitteraturen, på en föreläsning och på ett seminarium. Vad kan du göra för att lära dig mer?
-
-- Lägga till egna tillfällen, gärna tillfällen som gör att du behöver använda den kunskap du redan har.
-
-  Kursen ger dig redan några tillfällen att möta innehållet, men du kan själv lägga till fler. Välj gärna sätt att öva där du behöver ta fram innehållet ur minnet, till exempel genom att svara på övningsfrågor, skriva ned det du minns eller förklara för en kurskamrat. När du letar efter kunskapen i minnet går du igenom det du kan om ämnet, och de tankarna bidrar till att stärka vad du kan.
-
-- Inget mer, eftersom kursen redan sprider ut övningen åt dig.
-
-  Kursens upplägg är en bra grund, eftersom du möter innehållet flera gånger med tid emellan. Men det är ofta bara några få tillfällen. Om du själv lägger till fler kommer du tillbaka till innehållet oftare, och varje gång behöver du tänka på det igen.
-
-- Hitta det sätt att öva som känns bäst och sedan alltid öva så.
-
-  Det som känns bäst är ofta det som känns lättast. Om du alltid övar på samma sätt blir det dessutom lättare för varje gång, och då behöver du inte tänka så mycket. När du varierar hur du övar får du tänka på innehållet på ett nytt sätt, och det stärker minnet.
-:::
-
-::: mcq
-Du har läst kurslitteraturen och känner att du förstår innehållet. Är det då onödigt att gå på föreläsningen om samma sak?
-
-- Nej, föreläsningen ger dig ett nytt tillfälle att öva och ett nytt sätt att möta samma kunskap.
-
-  Föreläsningen blir ytterligare ett tillfälle då du tänker på innehållet, och eftersom det har gått lite tid sedan du läste blir övningen fördelad. Dessutom presenteras innehållet på ett annat sätt än i boken, till exempel med andra exempel, förklaringar och frågor. Då får du tänka på samma kunskap på ett nytt sätt, och det stärker minnet mer än om du bara hade mött den på ett sätt.
-
-- Ja, eftersom du redan förstår innehållet tillför föreläsningen inget nytt.
-
-  Att du förstår innehållet nu betyder inte att du kommer att minnas det om några veckor. Känslan av att förstå kommer ofta av att innehållet känns bekant just nu. Föreläsningen ger dig ett tillfälle att komma tillbaka till innehållet efter en tid, och då behöver du tänka på det igen.
-
-- Ja, det är bättre att läsa samma kapitel en gång till i stället.
-
-  Att läsa samma kapitel igen ger dig också ett nytt tillfälle, men du möter innehållet på exakt samma sätt och texten känns snabbt bekant. På föreläsningen presenteras samma kunskap på ett nytt sätt, och då får du tänka på den från ett annat håll. Det gör övningen både intressantare och effektivare.
 :::
 
 ## Förklara med egna ord
