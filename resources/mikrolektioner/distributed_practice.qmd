@@ -39,7 +39,7 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
   Första stycket är frågan. Varje punkt i listan är ett alternativ.
   I varje punkt är första stycket alternativet och andra stycket feedbacken.
   Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
-  Flera rätta svar: ::: {.mcq ratt="3"} betyder att de tre första alternativen är rätta.
+  Flera rätta svar: ::: {.mcq ratt="4"} betyder att de fyra första alternativen är rätta.
 -->
 ```
 
@@ -59,7 +59,7 @@ De två studenterna A och B övar på samma kursinnehåll i tre timmar var. A ö
   Det spelar roll hur övningen fördelas, inte bara hur länge du övar. När B kommer tillbaka efter en vecka har en del glömts bort, och svaren måste letas fram. Det kräver mer tänkande, och det är de tankarna som gör att samma tid ger mer när den sprids ut.
 :::
 
-::: {.mcq ratt="3"}
+::: {.mcq ratt="4"}
 Vilka av de här påståendena om fördelad övning stämmer? Flera alternativ kan vara rätt.
 
 - Fördelad övning gör att du minns längre, även om det kan kännas som att du lär dig mindre medan du övar.
@@ -73,6 +73,10 @@ Vilka av de här påståendena om fördelad övning stämmer? Flera alternativ k
 - Fördelad övning passar särskilt bra när du vill kunna använda kunskapen länge, till exempel i senare kurser eller i ett framtida arbete.
 
   Det är på lång sikt som fördelad övning ger mest. Om du bara behöver minnas något till i morgon kan det räcka att plugga allt på en gång, men då glömmer du det också snabbt. Det mesta du lär dig på en utbildning ska du kunna använda långt efter tentan, och då lönar det sig att sprida ut övningen.
+
+- Fördelad övning gör att det lönar sig att börja plugga tidigt i en kurs.
+
+  För att kunna sprida ut övningen behöver du ha tid att komma tillbaka till innehållet flera gånger. Om du börjar tidigt hinner du öva på samma innehåll vid flera tillfällen med tid emellan, och varje gång behöver du tänka efter för att få fram det du lärt dig. Börjar du först veckan före tentan finns det helt enkelt inte tid att sprida ut övningen.
 
 - Fördelad övning kräver att du pluggar fler timmar totalt.
 
