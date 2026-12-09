@@ -6,9 +6,8 @@ css: mikrolektioner/mikrolektioner.css
 
 ```{=html}
 <!--
-  Sidan länkas inte från resurssidan och är undantagen från sajtens sökfunktion
-  (search: false), så den nås bara via direktlänken:
-  jemstedt.se/resources/mikrolektioner.html
+  Sidan länkas från rutan högst upp på resurssidan (resources.qmd) men är
+  fortfarande undantagen från sajtens sökfunktion (search: false).
 -->
 ```
 
