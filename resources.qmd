@@ -4,19 +4,8 @@ format:
   html:
     css: styles.css
 page-layout: full
+body-classes: resurser
 ---
-
-::: mikrolektioner-lank
-### [[Mikrolektioner om goda studievanor](resources/mikrolektioner.qmd)]{.sv}[[Micro-lessons on good study habits (in Swedish)](resources/mikrolektioner.qmd)]{.en}
-
-::: sv
-Korta lektioner för dig som studerar på universitetet. Varje lektion har en kort video, några övningsfrågor och en plan för hur du kan använda strategin i dina egna studier.
-:::
-
-::: en
-Short lessons for university students. Each lesson has a short video, a few practice questions and a plan for using the strategy in your own studies. The lessons are only available in Swedish.
-:::
-:::
 
 ------------------------------------------------------------------------
 
@@ -28,6 +17,16 @@ Material till kurser, workshoppar, föreläsningar och andra typer av presentati
 
 ::: en
 This is where I share resources related to courses, workshops, talks and other types of presentations.
+:::
+
+### [[Mikrolektioner om goda studievanor](resources/mikrolektioner.qmd)]{.sv}[[Micro-lessons on good study habits (in Swedish)](resources/mikrolektioner.qmd)]{.en}
+
+::: sv
+Korta lektioner om goda studievanor för universitetsstudenter. Varje lektion innehåller en kort video, några övningsfrågor och en plan för att använda strategin i de egna studierna.
+:::
+
+::: en
+Short lessons on good study habits for university students. Each lesson includes a short video, a few practice questions and a plan for applying the strategy in one's own studies. The lessons are only available in Swedish.
 :::
 
 ### [[Promptar för att skapa övningsfrågor och feedback](resources/question_and_feedback_prompts.qmd)]{.sv}[[Prompts to help with creating practice questions and feedback:](resources/question_and_feedback_prompts.qmd)]{.en}
