@@ -34,21 +34,21 @@ En del av planen är var du ska plugga. En god studiemiljö är en miljö där d
 
 Ett mål hjälper dig att veta vad du ska göra och när du är klar. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
 
-|                  | Exempel |
-|------------------|---------|
+|   | Exempel |
+|-----------------------------------------------|------------------------|
 | **Ospecifikt mål** | ”Studera mer.” |
-| **Specifikt mål**  | ”Senast onsdag ska jag kunna förklara de tio nyckelbegreppen i kapitel 1 utan att titta i boken.” |
+| **Specifikt mål** | ”Senast onsdag ska jag kunna förklara de tio nyckelbegreppen i kapitel 1 utan att titta i boken.” |
 
 ## Planera baklänges med delmål
 
 Ett stort mål, som att klara en tenta om några veckor, kan vara svårt att veta hur man ska börja med. Då kan du dela upp det i delmål. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.
 
-| När          | Mål |
-|--------------|-----|
-| Vecka 1      | ”Ta reda på vad tentan tar upp och lägga in pluggtider i kalendern.” |
-| Vecka 2      | ”Ha läst hela kapitel 1 och klara kapitlets frågor från minnet.” |
-| Vecka 3      | ”Ha läst hela kapitel 2 och klara kapitlets frågor från minnet.” |
-| Vecka 4      | ”Klara blandade frågor från båda kapitlen utan att titta i boken.” |
+| När | Mål |
+|----------------------------------------------------|--------------------|
+| Vecka 1 | ”Ta reda på vad tentan tar upp och lägga in pluggtider i kalendern.” |
+| Vecka 2 | ”Ha läst hela kapitel 1 och klara kapitlets frågor från minnet.” |
+| Vecka 3 | ”Ha läst hela kapitel 2 och klara kapitlets frågor från minnet.” |
+| Vecka 4 | ”Klara blandade frågor från båda kapitlen utan att titta i boken.” |
 | **Slutmål (vecka 5)** | **”Klara tentan om kapitel 1 och 2.”** |
 
 Delmålen gör det tydligt vad du ska göra just nu, och du får se att du kommer framåt. Glöm ändå inte bort slutmålet. Forskningen antyder att delmål kan vara mer motiverande i början, medan slutmålet kan vara mer motiverande när du närmar dig det. Det kan därför löna sig att ha båda i tankarna.
