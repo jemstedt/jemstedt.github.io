@@ -15,7 +15,7 @@ css: mikrolektioner/mikrolektioner.css
 **Under uppbyggnad.** Den här resursen håller på att byggas upp. Innehållet kan ändras, och du använder det på egen risk.
 :::
 
-Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga lärande och välmående. Lektionerna är skapade för dig som är student på universitetet, men alla är välkomna. I varje lektion ser du en kort video, svarar på några frågor och gör en plan för hur du ska använda strategin i dina egna studier. Klicka på ett kort för att börja.
+Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga lärande och välmående. Lektionerna är skapade för dig som är student på universitetet, men alla är välkomna. I varje lektion får du läsa lite text, se en kort video, svara på några frågor och göra en plan för hur du ska använda strategin i dina egna studier. Klicka på ett kort för att börja.
 
 ```{=html}
 <!--
@@ -51,14 +51,14 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 ::: kortinnehall
 [**Svara och förklara med det du har i minnet**](mikrolektioner/retrieval_practice.qmd){.stretched-link}
 
-Många gånger gynnas vi mer av att att försöka minnas än att läsa om. Här ser du varför och hur kan utnytta minnesåterkallning som en studiestrategi.
+För att inte glömma det vi lärt oss gynnas vi mer av att att försöka minnas än att läsa, titta, eller lyssna igen. Här ser du varför och hur kan utnytta minnesåterkallning som en studiestrategi.
 :::
 ::::
 :::::::
 
 ## Hur gör du det du behöver göra?
 
-::::::: kortgrid
+::::: kortgrid
 :::: kort
 ![](mikrolektioner/bilder/planering_kort.svg){fig-alt="Symbolen för att sätta ett delmål"}
 
@@ -68,4 +68,4 @@ Många gånger gynnas vi mer av att att försöka minnas än att läsa om. Här 
 Även de bästa studiestrategierna hjälper bara om du faktiskt använder dem. Här får du lära dig hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål som tar dig dit du vill.
 :::
 ::::
-:::::::
+:::::
