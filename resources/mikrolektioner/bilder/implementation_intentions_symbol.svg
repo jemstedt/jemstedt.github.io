@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>Bestäm när, var och hur</title>
+  <path d="M17.08 9.06A8 8 0 1 1 14.54 6.52" fill="none" stroke="#000" stroke-width="1.8"/>
+  <path d="M14.49 11.66A4.5 4.5 0 1 1 11.94 9.11" fill="none" stroke="#000" stroke-width="1.8"/>
+  <circle cx="10.3" cy="13.3" r="1.9" fill="#000"/>
+  <path d="M10.3 13.3L19.35 4.25" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M17.23 4.17V6.37H19.43" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.35 2.05V4.25H21.55" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

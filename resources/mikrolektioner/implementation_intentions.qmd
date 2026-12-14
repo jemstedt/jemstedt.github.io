@@ -1,0 +1,141 @@
+---
+title: "Varför ska du bestämma i förväg när, var och hur?"
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+body-classes: mikrolektion
+image: bilder/implementation_intentions_kort.svg
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+![](bilder/implementation_intentions_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att sätta ett mål: en pil som träffar mitten av en måltavla."}
+
+Att ha bestämt sig för att plugga är inte samma sak som att faktiskt göra det. Många har goda föresatser, men när det väl är dags kommer något annat emellan, eller så blir det aldrig av att börja. Ett enkelt sätt att minska glappet mellan det man vill göra och det man faktiskt gör är att i förväg bestämma när, var och hur man ska göra det.
+
+::: {.callout-note appearance="simple"}
+Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
+:::
+
+## Vad är en NÄR–DÅ-plan?
+
+En NÄR–DÅ-plan kopplar ihop en situation med en handling: **NÄR** situation X inträffar, **DÅ** gör jag Y. På engelska kallas det *implementation intentions*. Situationen ska vara lätt att känna igen, till exempel en viss tid, en viss plats eller något du ändå brukar göra. Handlingen ska vara så konkret att du vet exakt hur du ska börja.
+
+| | Exempel |
+|-----------------------------------------------|------------------------|
+| **Bara ett mål** | ”Jag ska plugga mer statistik den här veckan.” |
+| **NÄR–DÅ-plan** | ”NÄR jag har ätit lunch på tisdag, DÅ går jag till biblioteket och gör övningsuppgifterna till kapitel 4.” |
+
+När situationen sedan inträffar påminner den dig om vad du har bestämt. Du behöver inte fatta beslutet igen, och det blir lättare att komma igång även när du inte känner dig särskilt motiverad.
+
+En sammanställning av 94 studier med över 8 000 deltagare visar att människor som gör NÄR–DÅ-planer i genomsnitt oftare når sina mål än de som bara har bestämt sig för ett mål. Effekten är förhållandevis stor för att komma från en så enkel övning.
+
+::: mcq
+Vilken av de här planerna gör det lättast att komma igång?
+
+- ”NÄR jag har ätit lunch på tisdag, DÅ går jag till biblioteket och gör övningsuppgifterna till kapitel 4.”
+
+  Planen säger både när och var du ska börja och exakt vad du ska göra. När du har ätit lunch på tisdag påminner situationen dig om planen, och du behöver inte fundera på vad du ska göra.
+
+- ”Jag ska plugga statistik någon gång i veckan när jag har tid.”
+
+  Planen säger vad du ska göra, men inte när eller var. ”När jag har tid” är svårt att känna igen, eftersom det sällan känns som att man har tid. Det är lättare att komma igång om situationen är tydlig, till exempel en viss dag och tid.
+
+- ”NÄR jag känner mig motiverad, DÅ pluggar jag statistik.”
+
+  Planen har en NÄR-del, men situationen är en känsla som kanske aldrig kommer. Motivationen kommer ofta först när man har kommit igång. Välj hellre en situation som säkert inträffar, till exempel en viss tid eller något du ändå brukar göra.
+:::
+
+## Planera för hinder
+
+NÄR–DÅ-planer kan också hjälpa dig att hantera sådant som brukar komma emellan. Tänk efter vad som brukar hindra dig, till exempel telefonen, en kompis som hör av sig eller en känsla av att uppgiften är för svår. Bestäm sedan vad du ska göra när det händer: **NÄR** jag får lust att ta upp telefonen, **DÅ** lägger jag den i väskan och läser vidare.
+
+Hur planen är formulerad spelar roll. I ett experiment med universitetsstudenter skulle studenterna lösa matematikuppgifter medan det visades reklamfilmer i rummet. Hälften gjorde planen ”NÄR jag ser eller hör reklamen, DÅ struntar jag i den”, och hälften planen ”NÄR jag ser eller hör reklamen, DÅ anstränger jag mig mer”. Bland studenter med mycket provångest löste de som hade planerat att strunta i reklamen betydligt fler uppgifter. Att planera att anstränga sig mer hjälpte inte, kanske för att det gjorde att studenterna tänkte ännu mer på det som störde.
+
+NÄR–DÅ-planer är ändå ingen mirakelmetod. I en studie gjorde amerikanska studenter planer mot sådant som brukade locka dem bort från studierna, men tre veckor senare hade de inte skjutit upp sina studier mindre än andra. Planerna verkar fungera bäst när målet är viktigt för dig, när situationen är tydlig och när handlingen är konkret.
+
+::: mcq
+Du märker att du ofta tittar på telefonen när den plingar under ett pluggpass. Vilken plan är bäst?
+
+- ”NÄR telefonen plingar, DÅ låter jag den vara och läser vidare.”
+
+  Planen säger vad du ska göra med det som stör, nämligen låta bli det. I ett experiment med universitetsstudenter hjälpte en plan om att strunta i det som störde mer än en plan om att anstränga sig mer, särskilt för studenter med mycket provångest.
+
+- ”NÄR telefonen plingar, DÅ anstränger jag mig ännu mer med uppgiften.”
+
+  Det låter bra, men planen säger inte vad du ska göra med telefonen. I ett experiment med universitetsstudenter hjälpte det inte att planera att anstränga sig mer. Det kan till och med göra att man tänker mer på det som stör. En plan om att strunta i det som stör fungerade bättre.
+
+- ”Jag ska försöka låta bli telefonen.”
+
+  Det är bra att du har bestämt dig, men det här är ett mål snarare än en plan. Det säger inte i vilken situation du ska göra något eller vad du ska göra då. En NÄR–DÅ-plan kopplar ihop situationen, att telefonen plingar, med en konkret handling.
+:::
+
+## Ett exempel från forskningen
+
+```{=html}
+<!--
+  Platshållare: här ska en video läggas in.
+  När videon finns, lägg den i mikrolektioner/video/ och lägg in en video-rad
+  likadan som i distributed_practice.qmd, men med den nya filen.
+-->
+```
+
+I en amerikansk studie fick studenter anmäla sig till ett andra experiment, som de fick extrapoäng för att delta i. Alla anmälde sig till en tid. Hälften av studenterna fick dessutom göra en plan för exakt när och hur de skulle ta sig dit. Bland dem som gjorde en sådan plan kom 62 procent till experimentet. Bland dem som inte gjorde det kom bara 18 procent. Planen hjälpte både studenter som brukade skjuta upp saker och studenter som inte brukade göra det.
+
+::: mcq
+I studien kom 62 procent av studenterna som gjort en NÄR–DÅ-plan, men bara 18 procent av de andra. Vad skilde grupperna åt?
+
+- Studenterna i den första gruppen hade bestämt exakt när och var de skulle gå dit.
+
+  Båda grupperna visste när experimentet skulle vara, och båda kunde få samma extrapoäng. Skillnaden var att den första gruppen hade kopplat ihop en tydlig situation med en handling. När situationen inträffade påminde den dem om vad de skulle göra.
+
+- Studenterna i den första gruppen fick mer extrapoäng för att komma.
+
+  Båda grupperna fick lika mycket extrapoäng. Det enda som skilde dem åt var att den första gruppen också hade bestämt exakt när och var de skulle gå dit.
+
+- Studenterna i den första gruppen brukade inte skjuta upp saker.
+
+  Planen hjälpte både studenter som brukade skjuta upp saker och studenter som inte brukade göra det. Det som skilde grupperna åt var att den första gruppen hade bestämt exakt när och var de skulle gå dit.
+:::
+
+## Förklara med egna ord
+
+:::: forklara
+Varför kan det vara lättare att komma igång med studierna om du har en NÄR–DÅ-plan än om du bara har bestämt dig för att plugga mer? Skriv ditt svar och jämför sedan med exempelsvaret.
+
+::: exempelsvar
+Om jag bara har bestämt mig för att plugga mer måste jag hela tiden avgöra när det är dags att börja, och då är det lätt att skjuta upp det. Med en NÄR–DÅ-plan har jag redan bestämt när, var och vad jag ska göra. När situationen inträffar påminner den mig om planen, och jag behöver inte fatta beslutet igen. Det gör det lättare att börja även när jag inte känner mig motiverad.
+:::
+::::
+
+## Gör en plan
+
+:::: plan
+Välj något du behöver göra den här veckan, till exempel att börja på en inlämning eller att repetera inför ett seminarium. Skriv en situation som är lätt att känna igen i rutan NÄR, till exempel en viss dag och tid eller något du ändå brukar göra. I rutan DÅ skriver du vad du ska göra. Var så konkret att du vet exakt hur du ska börja.
+
+::: exempelplan
+**NÄR** jag kommer hem från föreläsningen på onsdag, **DÅ** sätter jag mig vid skrivbordet och skriver en disposition till inlämningen.
+:::
+::::
+
+:::: plan
+Tänk nu på vad som brukar hindra dig när du pluggar. Skriv hindret i rutan NÄR och vad du ska göra när det dyker upp i rutan DÅ.
+
+::: exempelplan
+**NÄR** jag får lust att ta upp telefonen, **DÅ** lägger jag den i väskan och läser vidare.
+:::
+::::
+
+## Användbara resurser
+
+#### [Planera dina studier](study_planning.qmd)
+
+En mikrolektion om hur du kan planera din tid med slutmål och delmål, och hur du kan planera baklänges.
+
+#### [Sluta skjuta upp](https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp)
+
+Studenthälsan vid Stockholms universitet har information och stöd om att sluta skjuta upp saker.
+
+------------------------------------------------------------------------
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}

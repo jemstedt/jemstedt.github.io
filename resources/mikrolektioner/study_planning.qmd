@@ -19,11 +19,11 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 
 ## Varför är det lätt att hamna efter?
 
-De flesta underskattar hur lång tid saker tar, även när de har gjort liknande uppgifter förut. Det kallas planeringsmisstaget. I en klassisk studie fick studenter uppskatta hur lång tid det skulle ta att skriva klart sitt examensarbete. I genomsnitt räknade de med drygt en månad, men det tog nästan två, och bara ungefär tre av tio blev klara inom den tid de själva hade räknat med.
+De flesta underskattar hur lång tid saker tar, även när de har gjort liknande uppgifter förut. Det kallas planeringsmisstaget. I en klassisk studie fick studenter i psykologi uppskatta hur lång tid det skulle ta att skriva klart sitt examensarbete. I genomsnitt räknade de med 34 dagar, men det tog 56, och bara ungefär tre av tio blev klara inom den tid de själva hade räknat med. Även när studenterna ombads tänka sig det sämsta tänkbara scenariot räknade de med kortare tid (49 dagar) än det faktiskt tog.
 
 Det är också lätt att skjuta upp det man behöver göra, något som kallas prokrastinering. Alla gör det ibland, och upp emot tre av fyra studenter gör det ofta.
 
-Att hamna efter påverkar både hur du mår och hur mycket du lär dig. Studenter som ofta skjuter upp sina studier upplever i regel mer stress och oro och mår sämre. När arbetet skjuts upp till slutet blir det dessutom svårt att sprida ut övningen över tid, och då lär man sig ofta mindre och glömmer snabbare (läs mer i lektionen om [fördelad övning](distributed_practice.qmd)).
+Att hamna efter påverkar både hur du mår och hur mycket du lär dig. I en svensk studie följdes drygt 3 500 studenter vid universitet i Stockholm och Örebro. De som sköt upp saker mer i början av studien hade nio månader senare i genomsnitt något mer nedstämdhet, stress och oro, sov sämre och kände sig oftare ensamma. Sambanden var svaga, men de fanns kvar även när forskarna tog hänsyn till hur studenterna mådde från början. Studenter som skjuter upp mycket får också i genomsnitt något sämre resultat. När arbetet skjuts upp till slutet blir det dessutom svårt att sprida ut övningen över tid, och då lär man sig ofta mindre och glömmer snabbare (läs mer i lektionen om [fördelad övning](distributed_practice.qmd)).
 
 ```{=html}
 <!--
@@ -43,7 +43,7 @@ En kurs har en inlämning om tre veckor. Uppgiften verkar enkel, och du tror att
 
 - Vänta till sista veckan, eftersom två kvällar räcker.
 
-  Två kvällar kan räcka, men det är vanligt att underskatta hur lång tid saker tar. Om uppgiften visar sig vara svårare än väntat, eller om något annat kommer emellan, finns det ingen marginal kvar.
+  Två kvällar kan räcka, men det är vanligt att underskatta hur lång tid saker tar. I studien om examensarbetena tog det längre tid än studenterna hade räknat med, till och med längre än i deras sämsta tänkbara scenario. Om uppgiften visar sig vara svårare än väntat, eller om något annat kommer emellan, finns det ingen marginal kvar.
 
 - Vänta tills du känner dig motiverad, så blir arbetet bättre.
 
@@ -53,6 +53,8 @@ En kurs har en inlämning om tre veckor. Uppgiften verkar enkel, och du tror att
 ## Planera din tid
 
 Ett sätt att motverka både underskattning och prokrastinering är att planera sin tid och sätta mål och delmål. Med en plan blir det tydligare vad du ska göra och när, och då blir det lättare att komma igång och att hinna med det du behöver hinna innan till exempel en tenta eller en inlämning.
+
+En sammanställning av över 150 studier visar att studenter som planerar sin tid i genomsnitt skjuter upp saker mindre och får något bättre resultat. Det tydligaste sambandet gäller ändå välmåendet. Den som planerar sin tid upplever i regel mindre stress och är mer nöjd med livet. De flesta av studierna visar samband och inte orsak, men några experiment där deltagare har fått träna på att planera sin tid pekar åt samma håll.
 
 När du planerar dina studier kan du bestämma flera saker i förväg:
 
@@ -87,7 +89,7 @@ Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
 
 ## Sätt ett slutmål
 
-Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Ett mål hjälper dig att veta vad du ska göra och när du är klar. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
+Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Ett mål hjälper dig att veta vad du ska göra och när du är klar. Flera studier vid universitet visar att studenter som får skriva ner sina mål och hur de ska nå dem klarar sina studier bättre (se exemplet längre ner). Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
 
 |   | Exempel |
 |-----------------------------------------------|------------------------|
@@ -114,6 +116,8 @@ Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
 
 Ett stort slutmål, som att klara en tenta om några veckor, kan kännas långt bort, och det kan vara svårt att veta hur man ska börja. Då kan du dela upp det i mindre delmål. Delmålen gör det tydligt vad du ska göra just nu, och du får se att du kommer framåt.
 
+Delmål kan också göra det lättare att uppskatta hur lång tid något tar. Studier visar att om man först delar upp en uppgift i mindre delar och uppskattar tiden för varje del, blir den sammanlagda uppskattningen längre, och därmed ofta mer realistisk, än om man uppskattar hela uppgiften på en gång.
+
 Glöm ändå inte bort slutmålet. Forskningen antyder att delmål kan vara mer motiverande i början, medan slutmålet kan vara mer motiverande när du närmar dig det. Det kan därför löna sig att ha båda i tankarna.
 
 :::: forklara
@@ -127,6 +131,8 @@ Ett stort mål kan kännas långt bort, och det är svårt att veta var jag ska 
 ## Planera baklänges
 
 Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.
+
+I en serie studier fick studenter planera inför bland annat en stor tenta, antingen framlänges från i dag eller baklänges från tentan. De som planerade baklänges såg tydligare vilka steg som behövdes, följde oftare sin plan, trodde mer på att de skulle nå målet och kände sig mindre stressade av tiden. Skillnaden fanns bara för stora mål med många steg. För enkla mål spelade det ingen roll hur man planerade.
 
 | När | Mål |
 |----------------------------------------------------|--------------------|
@@ -143,7 +149,7 @@ Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
 
 - Börja med tentan och gå bakåt: vad behöver du kunna veckan innan, och veckan innan dess?
 
-  När du planerar baklänges utgår du från slutmålet och delar upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt.
+  När du planerar baklänges utgår du från slutmålet och delar upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt. I studier har studenter som planerat baklänges inför en stor tenta oftare följt sin plan och känt sig mindre stressade av tiden.
 
 - Börja läsa från början av boken och se hur långt du hinner.
 
@@ -152,6 +158,22 @@ Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
 - Vänta med planeringen tills det är en vecka kvar, då vet du bättre vad som är viktigt.
 
   En vecka kan vara för kort tid för att hinna med allt, och då blir det svårt att sprida ut övningen. Om du planerar tidigt kan du dela upp arbetet i delmål och komma tillbaka till innehållet flera gånger innan tentan.
+:::
+
+::: mcq
+När gör det störst skillnad att planera baklänges i stället för framlänges?
+
+- När målet är stort och består av många steg, till exempel en tenta om flera veckor.
+
+  I studierna om baklängesplanering fanns skillnaden bara för stora mål med många steg. Då hjälper det att utgå från slutmålet, eftersom det blir tydligare vilka steg som behövs och i vilken ordning.
+
+- När målet är litet och enkelt, till exempel att läsa en artikel till i morgon.
+
+  För enkla mål med få steg spelade det ingen roll i studierna om studenterna planerade baklänges eller framlänges. Det är först när vägen till målet är lång och har många steg som baklängesplanering gör skillnad.
+
+- Det gör lika stor skillnad oavsett hur stort målet är.
+
+  I studierna fanns skillnaden bara för stora mål med många steg. För enkla mål spelade det ingen roll hur studenterna planerade.
 :::
 
 ## Ett exempel från forskningen
@@ -164,9 +186,7 @@ Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
 -->
 ```
 
-::: {.callout-note appearance="simple"}
-**Kommer snart.** Här kommer ett exempel från forskningen om hur planering och målsättning kan påverka studier.
-:::
+Vid Erasmusuniversitetet i Rotterdam fick nya studenter på ekonomiprogrammet under sina första veckor göra en skrivövning om mål, som en del av en obligatorisk kurs. Under några timmar skrev de om vad de ville uppnå, satte upp sex till åtta mål och skrev planer för hur de skulle nå dem, vilka hinder som kunde dyka upp och hur de skulle följa upp att de kom framåt. Studenterna som gjorde övningen tog i genomsnitt drygt 20 procent fler högskolepoäng under första året än studenter som hade börjat på programmet åren innan. Det spelade ingen roll om målen handlade om studierna eller om något annat i livet, men de som skrev mer utförliga planer tog fler poäng. Studien var inte ett experiment med slumpad fördelning, så resultaten ska tolkas med viss försiktighet. Liknande resultat har ändå setts i en slumpad studie vid ett kanadensiskt universitet.
 
 ## Gör en egen plan
 
@@ -185,7 +205,7 @@ Välj något du ska göra de närmaste veckorna, till exempel en tenta, en inlä
 ::::
 
 :::: plan
-Det är lättare att komma igång med planen om du i förväg har bestämt när du ska börja med det första delmålet och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel en viss dag och tid eller något du ändå brukar göra. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du vad du ska göra. Var så konkret att du vet exakt hur du ska börja.
+Det är lättare att komma igång med planen om du i förväg har bestämt när du ska börja med det första delmålet och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel en viss dag och tid eller något du ändå brukar göra. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du vad du ska göra. Var så konkret att du vet exakt hur du ska börja. Mer om varför sådana planer fungerar finns i lektionen [Bestäm i förväg när, var och hur](implementation_intentions.qmd).
 
 ::: exempelplan
 **NÄR** jag har ätit lunch på måndag, **DÅ** sätter jag mig i biblioteket, lägger telefonen i väskan och tar reda på vad tentan tar upp.
