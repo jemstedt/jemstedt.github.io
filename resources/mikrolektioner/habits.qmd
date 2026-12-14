@@ -1,5 +1,5 @@
 ---
-title: "Varför ska du förbättra dina studievanor?"
+title: "Att skapa och förändra vanor"
 search: false
 css: mikrolektioner.css
 include-after-body: mikrolektion.html
@@ -50,7 +50,7 @@ A tar ofta upp telefonen och börjar scrolla så fort hen sätter sig för att p
   A kan vilja plugga och ändå ta upp telefonen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
 :::
 
-## Bygg en ny god vana
+## Skapa en ny god vana
 
 Det tar tid och många upprepningar innan något blir en vana. Du kan göra det lättare för dig själv på flera sätt:
 
@@ -93,7 +93,7 @@ Du har repeterat efter lunch varje vardag i två veckor, men det känns fortfara
   Att det inte känns automatiskt än betyder inte att vanan inte passar dig. Det tar ofta flera veckor, och tiden varierar mycket mellan olika personer och olika vanor. Ge det mer tid innan du drar några slutsatser.
 :::
 
-## Bryt en dålig vana
+## Förändra en dålig vana
 
 Det kan kännas som att det enda sättet att bryta en dålig vana är att stå emot varje gång. Men att stå emot i stunden är krävande, och det fungerar sämre när du är trött eller stressad. Så länge situationen finns kvar fortsätter den dessutom att sätta igång vanan. Det fungerar ofta bättre att ändra situationen, så att vanan inte sätts igång alls eller så att den blir svårare att genomföra:
 
