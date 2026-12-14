@@ -13,8 +13,6 @@ image: bilder/planering_kort.svg
 
 När en tenta eller en inlämning ligger flera veckor bort känns det ofta som att det finns gott om tid. Uppgiften verkar inte så stor, och det känns rimligt att vänta lite med att börja. Men det tar ofta längre tid än du tror, och när det sedan är dags hopar sig arbetet. Då blir studierna mer stressiga, och det blir svårare att lära sig det som kursen tar upp. Med en plan, och med mål och delmål, blir det tydligare vad du ska göra och när, och lättare att komma igång.
 
-![](bilder/planering_baklanges.svg){fig-alt="En tidslinje från i dag till ett slutmål längst till höger, med fyra delmål före slutmålet. Böjda pilar hoppar bakåt från slutmålet till varje delmål, med rubriken Planera baklänges och texten: börja vid slutmålet och fråga dig vad du behöver ha gjort innan dess."}
-
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
 :::
@@ -113,6 +111,8 @@ Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
 :::
 
 ## Dela upp slutmålet i delmål
+
+![](bilder/planering_baklanges.svg){fig-alt="En tidslinje från i dag till ett slutmål längst till höger, med fyra delmål före slutmålet. Böjda pilar hoppar bakåt från slutmålet till varje delmål, med rubriken Planera baklänges och texten: börja vid slutmålet och fråga dig vad du behöver ha gjort innan dess."}
 
 Ett stort slutmål, som att klara en tenta om några veckor, kan kännas långt bort, och det kan vara svårt att veta var du ska börja. Dela då upp det i mindre delmål. Ett delmål är ett mindre steg på vägen mot slutmålet. Delmålen gör det tydligt vad du ska göra just nu, och du ser att du kommer framåt.
 
