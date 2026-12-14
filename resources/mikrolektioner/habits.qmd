@@ -23,6 +23,8 @@ En vana är något du gör nästan automatiskt i en viss situation, utan att fö
 
 Vanor byggs upp genom upprepning. Varje gång du gör samma sak i samma situation stärks kopplingen mellan situationen och handlingen. Till en början behöver du bestämma dig och komma ihåg att göra det. Efter hand räcker det att situationen inträffar för att du ska sätta igång, och då behöver du inte längre lika mycket motivation eller viljestyrka. Det tar ofta flera veckor, och tiden kan variera mycket mellan olika personer och olika vanor.
 
+![](bilder/vana_upprepning.svg){fig-alt="Tre rader med samma situation, sätter dig vid skrivbordet, och samma handling, öppnar boken, med en pil emellan. Första gången är pilen tunn och du behöver bestämma dig. Efter en tid är den tjockare och det går lättare. Efter flera veckor är den tjock och det går nästan av sig självt."}
+
 Det gäller både goda och dåliga vanor. En vana fortsätter ofta även när den inte längre stämmer med det du vill. När du är trött eller stressad, till exempel inför en tenta, är det dessutom lättare att falla tillbaka på det du brukar göra. Det som ser ut som stor viljestyrka hos en kurskamrat handlar därför troligen mer om goda vanor, och om situationer som gör det lätt att göra det hen har bestämt sig för.
 
 ```{=html}

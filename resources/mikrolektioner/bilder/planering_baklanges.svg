@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="titel beskrivning">
+  <title id="titel">Planera baklänges</title>
+  <desc id="beskrivning">En tidslinje från i dag till ett slutmål längst till höger. Före slutmålet finns fyra delmål. Böjda pilar ovanför hoppar bakåt från slutmålet till varje delmål, med rubriken Planera baklänges och texten: börja vid slutmålet och fråga dig vad du behöver ha gjort innan dess.</desc>
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#eb6864"/>
+    </marker>
+  </defs>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="900" height="300" rx="12" fill="#f5efeb"/>
+    <text x="450" y="42" font-size="26" font-weight="bold" fill="#6c1827" text-anchor="middle">Planera baklänges</text>
+    <text x="450" y="72" font-size="18" fill="#40474e" text-anchor="middle">Börja vid slutmålet och fråga dig: vad behöver jag ha gjort innan dess?</text>
+    <!-- bågar bakåt -->
+    <g fill="none" stroke="#eb6864" stroke-width="3" marker-end="url(#pil)">
+      <path d="M770 190 C740 120 670 120 646 176"/>
+      <path d="M626 176 C600 120 530 120 506 176"/>
+      <path d="M486 176 C460 120 390 120 366 176"/>
+      <path d="M346 176 C320 120 250 120 226 176"/>
+    </g>
+    <!-- tidslinje -->
+    <line x1="60" y1="210" x2="760" y2="210" stroke="#40474e" stroke-width="3"/>
+    <circle cx="80" cy="210" r="8" fill="#40474e"/>
+    <text x="80" y="250" font-size="17" font-weight="bold" fill="#40474e" text-anchor="middle">I dag</text>
+    <g font-size="18" fill="#40474e" text-anchor="middle">
+      <circle cx="216" cy="210" r="14" fill="#fbe3e1" stroke="#a8323e" stroke-width="3"/>
+      <text x="216" y="216" font-size="15" font-weight="bold" fill="#a8323e">1</text>
+      <text x="216" y="250" font-weight="bold" fill="#a8323e">Delmål</text>
+      <circle cx="356" cy="210" r="14" fill="#fbe3e1" stroke="#a8323e" stroke-width="3"/>
+      <text x="356" y="216" font-size="15" font-weight="bold" fill="#a8323e">2</text>
+      <text x="356" y="250" font-weight="bold" fill="#a8323e">Delmål</text>
+      <circle cx="496" cy="210" r="14" fill="#fbe3e1" stroke="#a8323e" stroke-width="3"/>
+      <text x="496" y="216" font-size="15" font-weight="bold" fill="#a8323e">3</text>
+      <text x="496" y="250" font-weight="bold" fill="#a8323e">Delmål</text>
+      <circle cx="636" cy="210" r="14" fill="#fbe3e1" stroke="#a8323e" stroke-width="3"/>
+      <text x="636" y="216" font-size="15" font-weight="bold" fill="#a8323e">4</text>
+      <text x="636" y="250" font-weight="bold" fill="#a8323e">Delmål</text>
+    </g>
+    <!-- slutmål -->
+    <g transform="translate(800 210)">
+      <circle r="38" fill="#ffffff" stroke="#6c1827" stroke-width="3"/>
+      <circle r="25" fill="#fbe3e1" stroke="#6c1827" stroke-width="3"/>
+      <circle r="11" fill="#6c1827"/>
+    </g>
+    <text x="800" y="275" font-size="18" font-weight="bold" fill="#6c1827" text-anchor="middle">Slutmål</text>
+  </g>
+</svg>
