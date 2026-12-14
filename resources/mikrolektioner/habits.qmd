@@ -133,6 +133,10 @@ I en amerikansk studie fick 175 universitetsstudenter under en termin välja en 
 
 Av de dagar då studenterna hade tänkt göra det gjorde de det ungefär tre av fyra gånger. Ju fler gånger de hade gjort det, desto mer automatiskt kändes det. Och ju mer automatiskt det kändes, desto större var chansen att de faktiskt gjorde det nästa gång de hade tänkt göra det. På helger och under lovet var det svårare att hålla i vanan, troligen eftersom situationen då ofta såg annorlunda ut. Det fanns också stora skillnader mellan studenterna. För en del blev beteendet en vana under terminen, för andra inte.
 
+::: {.callout-note appearance="simple"}
+**Studien:** Fiorella, L. (2026). [From intention to automaticity: Daily evidence of habit formation in students' everyday lives](https://doi.org/10.1007/s10648-026-10235-3). *Educational Psychology Review, 38*, 139.
+:::
+
 ::: mcq
 I studien kändes det nya beteendet mer automatiskt ju fler gånger studenterna hade gjort det. Varför spelade det roll?
 
@@ -186,10 +190,6 @@ Tänk nu på en vana som brukar komma i vägen för dina studier eller din sömn
 #### [Fiorella (2020). The science of habit and its implications for student learning and well-being](https://doi.org/10.1007/s10648-020-09525-1)
 
 En översikt av hur vanor fungerar och hur forskningen om vanor kan användas för studier, teknikvanor och sömn.
-
-#### [Fiorella (2026). From intention to automaticity: Daily evidence of habit formation in students' everyday lives](https://doi.org/10.1007/s10648-026-10235-3)
-
-Studien som beskrivs under ”Ett exempel från forskningen”.
 
 #### [Fiorella (2027). Applying the psychology of habit: Using daily tracking to support beneficial habits](https://doi.org/10.1177/00986283261425248)
 
