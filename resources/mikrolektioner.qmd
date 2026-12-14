@@ -68,4 +68,14 @@ För att inte glömma det vi lärt oss gynnas vi mer av att att försöka minnas
 Även de bästa studiestrategierna hjälper bara om du faktiskt använder dem. Här får du lära dig hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål som tar dig dit du vill.
 :::
 ::::
+
+:::: kort
+![](mikrolektioner/bilder/implementation_intentions_kort.svg){fig-alt="Symbolen för att sätta ett mål"}
+
+::: kortinnehall
+[**Bestäm i förväg när, var och hur**](mikrolektioner/implementation_intentions.qmd){.stretched-link}
+
+Att ha bestämt sig för att plugga är inte samma sak som att faktiskt göra det. Här får du lära dig hur NÄR–DÅ-planer kan göra det lättare att komma igång och att hantera det som brukar komma emellan.
+:::
+::::
 :::::

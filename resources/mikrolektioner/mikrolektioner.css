@@ -321,6 +321,13 @@
   letter-spacing: 0.04em;
 }
 
+/* Plan med egna rutor, t.ex. SLUTMÅL och DELMÅL, behöver bredare etiketter */
+@media (min-width: 576px) {
+  .plan.egna-falt .plan-etikett {
+    flex-basis: 7rem;
+  }
+}
+
 .plan-rad textarea {
   flex: 1 1 auto;
 }

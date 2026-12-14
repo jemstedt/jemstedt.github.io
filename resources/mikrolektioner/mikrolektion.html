@@ -21,6 +21,9 @@
      Instruktionen följs av ett block  ::: {.exempelplan}
      Skriptet lägger in rutorna NÄR och DÅ och knappen "Visa exempelplan".
 
+     Egna rutor:  ::: {.plan falt="SLUTMÅL;DELMÅL 2;DELMÅL 1"}
+     Rutornas namn skrivs i falt, åtskilda med semikolon.
+
   Ingenting sparas. Allt händer i besökarens webbläsare.
 -->
 <script>
@@ -231,8 +234,13 @@
 
     var falt = document.createElement("div");
     falt.className = "plan-falt";
-    falt.appendChild(planRad("NÄR"));
-    falt.appendChild(planRad("DÅ"));
+    var egna = block.getAttribute("data-falt") || block.getAttribute("falt");
+    var etiketter = egna ? egna.split(";") : ["NÄR", "DÅ"];
+    etiketter.forEach(function (etikett) {
+      etikett = etikett.trim();
+      if (etikett) falt.appendChild(planRad(etikett));
+    });
+    if (egna) block.classList.add("egna-falt");
 
     var knapp = visaKnapp(exempel, "Visa exempelplan", "Dölj exempelplan");
 
