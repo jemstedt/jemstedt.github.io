@@ -78,4 +78,14 @@ För att inte glömma det vi lärt oss gynnas vi mer av att att försöka minnas
 Att ha bestämt sig för att plugga är inte samma sak som att faktiskt göra det. Här får du lära dig hur NÄR–DÅ-planer kan göra det lättare att komma igång och att hantera det som brukar komma emellan.
 :::
 ::::
+
+:::: kort
+![](mikrolektioner/bilder/habits_kort.svg){fig-alt="Symbolen för vanor"}
+
+::: kortinnehall
+[**Gör det till en vana**](mikrolektioner/habits.qmd){.stretched-link}
+
+Det du gör ofta i samma situation blir med tiden en vana, både det du vill göra och det du helst vill sluta med. Här får du lära dig hur du kan bygga nya goda vanor och bryta dåliga.
+:::
+::::
 :::::
