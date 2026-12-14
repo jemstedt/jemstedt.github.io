@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="titel beskrivning">
   <title id="titel">Planera baklänges</title>
-  <desc id="beskrivning">En tidslinje från i dag till ett slutmål längst till höger. Före slutmålet finns fyra delmål. Böjda pilar ovanför hoppar bakåt från slutmålet till varje delmål, med texten: börja vid slutmålet och gå bakåt. Vad behöver du ha gjort innan dess?</desc>
+  <desc id="beskrivning">En tidslinje från i dag till ett slutmål längst till höger. Före slutmålet finns fyra delmål. Böjda pilar ovanför hoppar bakåt från slutmålet till varje delmål, med rubriken Planera baklänges och texten: börja vid slutmålet och fråga dig vad du behöver ha gjort innan dess.</desc>
   <defs>
     <marker id="pil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 Z" fill="#eb6864"/>
@@ -8,8 +8,8 @@
   </defs>
   <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
     <rect x="0" y="0" width="900" height="300" rx="12" fill="#f5efeb"/>
-    <text x="450" y="40" font-size="21" font-weight="bold" fill="#6c1827" text-anchor="middle">Börja vid slutmålet och gå bakåt</text>
-    <text x="450" y="68" font-size="17" fill="#40474e" text-anchor="middle">Vad behöver du ha gjort innan dess?</text>
+    <text x="450" y="42" font-size="26" font-weight="bold" fill="#6c1827" text-anchor="middle">Planera baklänges</text>
+    <text x="450" y="72" font-size="18" fill="#40474e" text-anchor="middle">Börja vid slutmålet och fråga dig: vad behöver jag ha gjort innan dess?</text>
     <!-- bågar bakåt -->
     <g fill="none" stroke="#eb6864" stroke-width="3" marker-end="url(#pil)">
       <path d="M770 190 C740 120 670 120 646 176"/>
