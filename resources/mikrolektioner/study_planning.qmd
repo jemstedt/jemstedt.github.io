@@ -118,13 +118,18 @@ Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet 
 
 När du planerar framlänges från i dag är det lätt att fastna i det som ligger närmast. När du i stället utgår från slutmålet ser du tydligare vilka steg som behövs och i vilken ordning. Studenter som planerar baklänges inför en stor tenta följer ofta sin plan bättre och känner sig mindre stressade av tiden. För enkla mål med få steg spelar det däremot inte så stor roll hur du planerar.
 
-| När | Mål |
+| När | Delmål |
 |----------------------------------------------------|--------------------|
-| Vecka 1 | ”Ta reda på vad tentan tar upp och lägga in pluggtider i kalendern.” |
-| Vecka 2 | ”Ha läst hela kapitel 1 och klara kapitlets frågor från minnet.” |
-| Vecka 3 | ”Ha läst hela kapitel 2 och klara kapitlets frågor från minnet.” |
-| Vecka 4 | ”Klara blandade frågor från båda kapitlen utan att titta i boken.” |
-| **Slutmål (vecka 5)** | **”Klara tentan om kapitel 1 och 2.”** |
+| Vecka 1 | ”Gå igenom kursplanen och gamla tentor.” |
+| Vecka 1 | ”Lägg in pluggpass i kalendern för alla veckor fram till tentan.” |
+| Vecka 1 | ”Läs kapitel 1–2.” |
+| Vecka 2 | ”Läs kapitel 3–5.” |
+| Vecka 2 | ”Förklara de viktigaste begreppen i kapitel 1–5 utan att titta i boken.” |
+| Vecka 3 | ”Läs kapitel 6–8.” |
+| Vecka 3 | ”Svara på övningsfrågorna till kapitel 1–8 från minnet.” |
+| Vecka 4 | ”Skriv en gammal tenta på tid utan att titta i boken.” |
+| Vecka 4 | ”Repetera det du missade på den gamla tentan.” |
+| **Slutmål (vecka 5)** | **”Klara salstentan, som tar upp kapitel 1–8 och föreläsningarna.”** |
 
 Delmålen gör det också lättare att se om tiden räcker. När du uppskattar tiden för varje del för sig ser du tydligare allt som behöver göras, och då räknar du oftare med en mer realistisk tid än om du uppskattar hela uppgiften på en gång. Eftersom det ofta tar längre tid än du tror kan det ändå löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.
 
@@ -133,9 +138,9 @@ Glöm ändå inte bort slutmålet. Delmålen kan ge mest motivation i början, m
 ::: mcq
 Ditt slutmål är att klara en tenta om fem veckor. Vilket av de här är ett bra delmål för den första veckan?
 
-- ”Ha läst kapitel 1 och kunna svara på kapitlets frågor utan att titta i boken.”
+- ”Läs kapitel 1 och svara på kapitlets frågor utan att titta i boken.”
 
-  Ett delmål är ett mindre steg som tar dig en bit närmare slutmålet. Det här delmålet säger vad du ska kunna och när, och det går att klara på en vecka. När du har nått det vet du att du kommer framåt, och du ser vad nästa steg är.
+  Ett delmål är ett mindre steg som tar dig en bit närmare slutmålet. Det här delmålet säger exakt vad du ska göra, och det går att klara på en vecka. När du har nått det vet du att du kommer framåt, och du ser vad nästa steg är.
 
 - ”Plugga så mycket som möjligt den här veckan.”
 
@@ -204,9 +209,9 @@ Välj något du ska göra de närmaste veckorna, till exempel en tenta, en inlä
 
 **DELMÅL 3:** ”Vecka 3–4: Klara blandade övningsfrågor från hela kursdelen utan att titta i boken.”
 
-**DELMÅL 2:** ”Vecka 2: Ha läst kapitel 3 och 4 och kunna förklara de viktigaste begreppen med egna ord.”
+**DELMÅL 2:** ”Vecka 2: Läs kapitel 3 och 4 och förklara de viktigaste begreppen med egna ord.”
 
-**DELMÅL 1:** ”Vecka 1: Ta reda på vad tentan tar upp, lägga in pluggtider i kalendern och läsa kapitel 1 och 2.”
+**DELMÅL 1:** ”Vecka 1: Ta reda på vad tentan tar upp, lägg in pluggtider i kalendern och läs kapitel 1 och 2.”
 :::
 ::::
 
