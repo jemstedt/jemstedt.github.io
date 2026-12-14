@@ -366,3 +366,28 @@
     padding-left: 0.9rem;
   }
 }
+
+/* Frågor med flera rätta svar: etikett, fyrkantiga markeringar och räknare */
+.mcq-etikett {
+  display: inline-block;
+  margin-left: 0.6rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--ml-accent);
+  color: #fff;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  vertical-align: 0.05rem;
+}
+
+.mcq-flera .mcq-markering {
+  border-radius: 0.25rem;
+}
+
+.mcq-raknare {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ml-dampad);
+}

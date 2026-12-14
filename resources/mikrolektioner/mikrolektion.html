@@ -100,6 +100,29 @@
     var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
     var antalRatt = parseInt(block.getAttribute("data-ratt") || block.getAttribute("ratt"), 10) || 1;
     var alternativ = lasAlternativ(lista, antalRatt);
+    var flera = antalRatt > 1;
+
+    // Frågor med flera rätta svar ser annorlunda ut: en etikett vid
+    // frågenumret, fyrkantiga markeringar och en räknare under alternativen.
+    // Valen ligger kvar tills alternativet klickas en gång till.
+    var raknare = null;
+    if (flera) {
+      block.classList.add("mcq-flera");
+      var etikett = document.createElement("span");
+      etikett.className = "mcq-etikett";
+      etikett.textContent = "Flera rätta svar";
+      rubrik.appendChild(etikett);
+      raknare = document.createElement("p");
+      raknare.className = "mcq-raknare";
+    }
+
+    function uppdateraRaknare() {
+      if (!raknare) return;
+      var hittade = grupp.querySelectorAll(".mcq-rad.vald.ratt").length;
+      raknare.textContent = hittade === antalRatt
+        ? "Du har hittat alla " + antalRatt + " rätta svar."
+        : "Du har hittat " + hittade + " av " + antalRatt + " rätta svar.";
+    }
 
     var grupp = document.createElement("div");
     grupp.className = "mcq-alternativ";
@@ -132,18 +155,31 @@
       alt.feedback.insertBefore(omdome, alt.feedback.firstChild);
       alt.feedback.hidden = true;
 
+      function avmarkera(r) {
+        r.classList.remove("vald", "ratt", "fel");
+        r.querySelector(".mcq-knapp").setAttribute("aria-pressed", "false");
+        r.querySelector(".mcq-feedback").hidden = true;
+      }
+
       knapp.addEventListener("click", function () {
-        // Tidigare val nollställs när ett nytt alternativ väljs
-        grupp.querySelectorAll(".mcq-rad").forEach(function (annan) {
-          annan.classList.remove("vald", "ratt", "fel");
-          annan.querySelector(".mcq-knapp").setAttribute("aria-pressed", "false");
-          annan.querySelector(".mcq-feedback").hidden = true;
-        });
+        if (flera) {
+          // Flera rätta: klicka igen för att ta bort valet, övriga val ligger kvar
+          if (rad.classList.contains("vald")) {
+            avmarkera(rad);
+            uppdateraRaknare();
+            upplasning.textContent = raknare.textContent;
+            return;
+          }
+        } else {
+          // Ett rätt svar: tidigare val nollställs när ett nytt alternativ väljs
+          grupp.querySelectorAll(".mcq-rad").forEach(avmarkera);
+        }
 
         rad.classList.add("vald", alt.ratt ? "ratt" : "fel");
         knapp.setAttribute("aria-pressed", "true");
         alt.feedback.hidden = false;
-        upplasning.textContent = alt.feedback.innerText;
+        uppdateraRaknare();
+        upplasning.textContent = alt.feedback.innerText + (raknare ? " " + raknare.textContent : "");
       });
 
       rad.appendChild(knapp);
@@ -155,6 +191,10 @@
     block.appendChild(rubrik);
     block.appendChild(fraga);
     block.appendChild(grupp);
+    if (raknare) {
+      uppdateraRaknare();
+      block.appendChild(raknare);
+    }
     block.appendChild(upplasning);
   }
 

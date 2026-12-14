@@ -41,7 +41,7 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 ::: kortinnehall
 [**Öva flera gånger, med tid emellan**](mikrolektioner/distributed_practice.qmd){.stretched-link}
 
-Även om det känns som att du behärskar något efter en lektion eller övning på egen hand, glömmer du snabbt det du lär dig om det inte repiteras på rätt sätt. Här får du lära dig varför och hur du kan utnyttja fördelad övning som en studiestrategi.
+Även om det känns som att du behärskar något efter en lektion eller övning på egen hand, glömmer du snabbt det du lär dig om det inte repeteras på rätt sätt. Här får du lära dig varför och hur du kan utnyttja fördelad övning som en studiestrategi.
 :::
 ::::
 
@@ -51,7 +51,7 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 ::: kortinnehall
 [**Svara och förklara med det du har i minnet**](mikrolektioner/retrieval_practice.qmd){.stretched-link}
 
-För att inte glömma det vi lärt oss gynnas vi mer av att att försöka minnas än att läsa, titta, eller lyssna igen. Här ser du varför och hur kan utnytta minnesåterkallning som en studiestrategi.
+För att inte glömma det vi lärt oss gynnas vi mer av att försöka minnas än att läsa, titta, eller lyssna igen. Här ser du varför och hur du kan utnyttja minnesåterkallning som en studiestrategi.
 :::
 ::::
 :::::::
