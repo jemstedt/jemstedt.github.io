@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 540" width="1400" height="540" role="img" aria-labelledby="titel beskrivning" xmlns:c2pa="http://c2pa.org/manifest">
   <title id="titel">Upprepning stärker kopplingen mellan situation och handling</title>
-  <desc id="beskrivning">Tre rader visar samma situation, föreläsningen är slut, och samma handling, sammanfattar ur minnet, med en pil emellan. Första gången är pilen tunn: du behöver bestämma dig. Efter en tid är pilen tjockare: det går lättare. Efter flera veckor är pilen tjock: det går nästan av sig självt. Under raderna står: Varje upprepning stärker kopplingen mellan situationen och handlingen.</desc>
+  <desc id="beskrivning">Tre rader visar samma situation, föreläsningen är slut, och samma handling, skriver sammanfattning från minnet, med en pil emellan. Första gången är pilen tunn: du behöver bestämma dig. Efter en tid är pilen tjockare: det går lättare. Efter flera veckor är pilen tjock: det går nästan av sig självt. Under raderna står: Varje upprepning stärker kopplingen mellan situationen och handlingen.</desc>
   <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
     <text x="420" y="44" font-size="24" font-weight="bold" fill="#6c757d" text-anchor="middle">Situation</text>
     <text x="906" y="44" font-size="24" font-weight="bold" fill="#6c757d" text-anchor="middle">Handling</text>
@@ -11,7 +11,8 @@
     <path d="M576 144 H718" stroke="#eb6864" stroke-width="4" stroke-linecap="round"/>
     <polygon points="744,144 718,128 718,160" fill="#eb6864"/>
     <rect x="756" y="112" width="300" height="64" rx="32" fill="#ffffff" stroke="#6c1827" stroke-width="3"/>
-    <text x="906" y="152" font-size="22" fill="#40474e" text-anchor="middle">Sammanfattar ur minnet</text>
+    <text x="906" y="140" font-size="20" fill="#40474e" text-anchor="middle">Skriver sammanfattning</text>
+    <text x="906" y="164" font-size="20" fill="#40474e" text-anchor="middle">från minnet</text>
     <text x="1080" y="152" font-size="22" fill="#40474e">Du behöver bestämma dig</text>
     <rect x="0" y="222" width="1400" height="116" rx="12" fill="#f5efeb"/>
     <text x="33" y="289" font-size="26" font-weight="bold" fill="#a8323e">Efter en tid</text>
@@ -20,7 +21,8 @@
     <path d="M576 280 H711" stroke="#a8323e" stroke-width="11" stroke-linecap="round"/>
     <polygon points="744,280 711,257 711,303" fill="#a8323e"/>
     <rect x="756" y="248" width="300" height="64" rx="32" fill="#ffffff" stroke="#6c1827" stroke-width="3"/>
-    <text x="906" y="288" font-size="22" fill="#40474e" text-anchor="middle">Sammanfattar ur minnet</text>
+    <text x="906" y="276" font-size="20" fill="#40474e" text-anchor="middle">Skriver sammanfattning</text>
+    <text x="906" y="300" font-size="20" fill="#40474e" text-anchor="middle">från minnet</text>
     <text x="1080" y="288" font-size="22" fill="#40474e">Det går lättare</text>
     <rect x="0" y="358" width="1400" height="116" rx="12" fill="#f5efeb"/>
     <text x="33" y="425" font-size="26" font-weight="bold" fill="#6c1827">Efter flera veckor</text>
@@ -29,7 +31,8 @@
     <path d="M576 416 H702" stroke="#6c1827" stroke-width="20" stroke-linecap="round"/>
     <polygon points="744,416 702,384 702,448" fill="#6c1827"/>
     <rect x="756" y="384" width="300" height="64" rx="32" fill="#ffffff" stroke="#6c1827" stroke-width="3"/>
-    <text x="906" y="424" font-size="22" fill="#40474e" text-anchor="middle">Sammanfattar ur minnet</text>
+    <text x="906" y="412" font-size="20" fill="#40474e" text-anchor="middle">Skriver sammanfattning</text>
+    <text x="906" y="436" font-size="20" fill="#40474e" text-anchor="middle">från minnet</text>
     <text x="1080" y="424" font-size="22" fill="#40474e">Det går nästan av sig självt</text>
     <text x="700" y="526" font-size="24" fill="#4b5259" text-anchor="middle">Varje upprepning stärker kopplingen mellan situationen och handlingen.</text>
   </g>
