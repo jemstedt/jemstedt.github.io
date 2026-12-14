@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="sv" xml:lang="sv"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-2a4f2bfc591cd5498fe57ca28617a45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7648515a79679b3b16e4ac9be30e983f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -328,16 +331,16 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">På denna sida</h2>
    
   <ul>
-  <li><a href="#vad-kan-du-planera" id="toc-vad-kan-du-planera" class="nav-link active" data-scroll-target="#vad-kan-du-planera">Vad kan du planera?</a>
+  <li><a href="#varför-är-det-lätt-att-hamna-efter" id="toc-varför-är-det-lätt-att-hamna-efter" class="nav-link active" data-scroll-target="#varför-är-det-lätt-att-hamna-efter">Varför är det lätt att hamna efter?</a></li>
+  <li><a href="#planera-din-tid" id="toc-planera-din-tid" class="nav-link" data-scroll-target="#planera-din-tid">Planera din tid</a>
   <ul class="collapse">
   <li><a href="#välj-en-miljö-där-det-är-lätt-att-göra-rätt" id="toc-välj-en-miljö-där-det-är-lätt-att-göra-rätt" class="nav-link" data-scroll-target="#välj-en-miljö-där-det-är-lätt-att-göra-rätt">Välj en miljö där det är lätt att göra rätt</a></li>
   </ul></li>
-  <li><a href="#sätt-mål-som-går-att-uppnå" id="toc-sätt-mål-som-går-att-uppnå" class="nav-link" data-scroll-target="#sätt-mål-som-går-att-uppnå">Sätt mål som går att uppnå</a></li>
-  <li><a href="#planera-baklänges-med-delmål" id="toc-planera-baklänges-med-delmål" class="nav-link" data-scroll-target="#planera-baklänges-med-delmål">Planera baklänges med delmål</a></li>
+  <li><a href="#sätt-ett-slutmål" id="toc-sätt-ett-slutmål" class="nav-link" data-scroll-target="#sätt-ett-slutmål">Sätt ett slutmål</a></li>
+  <li><a href="#dela-upp-slutmålet-i-delmål" id="toc-dela-upp-slutmålet-i-delmål" class="nav-link" data-scroll-target="#dela-upp-slutmålet-i-delmål">Dela upp slutmålet i delmål</a></li>
+  <li><a href="#planera-baklänges" id="toc-planera-baklänges" class="nav-link" data-scroll-target="#planera-baklänges">Planera baklänges</a></li>
   <li><a href="#ett-exempel-från-forskningen" id="toc-ett-exempel-från-forskningen" class="nav-link" data-scroll-target="#ett-exempel-från-forskningen">Ett exempel från forskningen</a></li>
-  <li><a href="#frågor" id="toc-frågor" class="nav-link" data-scroll-target="#frågor">Frågor</a></li>
-  <li><a href="#förklara-med-egna-ord" id="toc-förklara-med-egna-ord" class="nav-link" data-scroll-target="#förklara-med-egna-ord">Förklara med egna ord</a></li>
-  <li><a href="#gör-en-plan" id="toc-gör-en-plan" class="nav-link" data-scroll-target="#gör-en-plan">Gör en plan</a></li>
+  <li><a href="#gör-en-egen-plan" id="toc-gör-en-egen-plan" class="nav-link" data-scroll-target="#gör-en-egen-plan">Gör en egen plan</a></li>
   <li><a href="#användbara-resurser" id="toc-användbara-resurser" class="nav-link" data-scroll-target="#användbara-resurser">Användbara resurser</a></li>
   </ul>
 </nav>
@@ -370,9 +373,44 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="bilder/planering_symbol.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Symbolen för att sätta ett delmål: två flaggor längs en prickad väg som leder fram till en måltavla." width="140"></p>
 </figure>
 </div>
-<p>Även de bästa studiestrategierna hjälper dig bara om du faktiskt använder dem. Det låter självklart, men det är lätt att skjuta upp det man behöver göra, något som kallas prokrastinering. Alla gör det ibland, och upp emot tre av fyra studenter gör det ofta. Med en plan blir det tydligare vad du ska göra och när, och då blir det lättare att komma igång och att hinna med det du behöver hinna innan till exempel en tenta eller en inlämning.</p>
-<section id="vad-kan-du-planera" class="level2">
-<h2 class="anchored" data-anchor-id="vad-kan-du-planera">Vad kan du planera?</h2>
+<p>Det är vanligt att underskatta hur lång tid saker tar, och det är också vanligt att skjuta upp det man behöver göra. Båda delarna kan göra att arbetet hopar sig inför en tenta eller en inlämning. Då blir studierna mer stressiga, och det blir svårare att lära sig det som kursen tar upp. Med en plan, och med mål och delmål, blir det tydligare vad du ska göra och när, och lättare att komma igång.</p>
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.</p>
+</div>
+</div>
+</div>
+<section id="varför-är-det-lätt-att-hamna-efter" class="level2">
+<h2 class="anchored" data-anchor-id="varför-är-det-lätt-att-hamna-efter">Varför är det lätt att hamna efter?</h2>
+<p>De flesta underskattar hur lång tid saker tar, även när de har gjort liknande uppgifter förut. Det kallas planeringsmisstaget. I en klassisk studie fick studenter i psykologi uppskatta hur lång tid det skulle ta att skriva klart sitt examensarbete. I genomsnitt räknade de med 34 dagar, men det tog 56, och bara ungefär tre av tio blev klara inom den tid de själva hade räknat med. Även när studenterna ombads tänka sig det sämsta tänkbara scenariot räknade de med kortare tid (49 dagar) än det faktiskt tog.</p>
+<p>Det är också lätt att skjuta upp det man behöver göra, något som kallas prokrastinering. Alla gör det ibland, och upp emot tre av fyra studenter gör det ofta.</p>
+<p>Att hamna efter påverkar både hur du mår och hur mycket du lär dig. I en svensk studie följdes drygt 3 500 studenter vid universitet i Stockholm och Örebro. De som sköt upp saker mer i början av studien hade nio månader senare i genomsnitt något mer nedstämdhet, stress och oro, sov sämre och kände sig oftare ensamma. Sambanden var svaga, men de fanns kvar även när forskarna tog hänsyn till hur studenterna mådde från början. Studenter som skjuter upp mycket får också i genomsnitt något sämre resultat. När arbetet skjuts upp till slutet blir det dessutom svårt att sprida ut övningen över tid, och då lär man sig ofta mindre och glömmer snabbare (läs mer i lektionen om <a href="../../resources/mikrolektioner/distributed_practice.html">fördelad övning</a>).</p>
+<!--
+  Så skriver du en flervalsfråga:
+  Första stycket är frågan. Varje punkt i listan är ett alternativ.
+  I varje punkt är första stycket alternativet och andra stycket feedbacken.
+  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+-->
+<div class="mcq">
+<p>En kurs har en inlämning om tre veckor. Uppgiften verkar enkel, och du tror att den tar två kvällar. Vad är klokast?</p>
+<ul>
+<li><p>Börja redan den här veckan och räkna med att det kan ta längre tid än du tror.</p>
+<p>Det är vanligt att underskatta hur lång tid saker tar, även uppgifter som verkar enkla. Om du börjar tidigt finns det marginal om något tar längre tid än väntat, och du hinner komma tillbaka till uppgiften med lite tid emellan.</p></li>
+<li><p>Vänta till sista veckan, eftersom två kvällar räcker.</p>
+<p>Två kvällar kan räcka, men det är vanligt att underskatta hur lång tid saker tar. I studien om examensarbetena tog det längre tid än studenterna hade räknat med, till och med längre än i deras sämsta tänkbara scenario. Om uppgiften visar sig vara svårare än väntat, eller om något annat kommer emellan, finns det ingen marginal kvar.</p></li>
+<li><p>Vänta tills du känner dig motiverad, så blir arbetet bättre.</p>
+<p>Det är lätt att vänta på motivationen, men den kommer ofta först när man har kommit igång. Att vänta på rätt känsla är ett vanligt sätt att skjuta upp saker. Det är lättare att börja om du har bestämt i förväg när du ska göra det.</p></li>
+</ul>
+</div>
+</section>
+<section id="planera-din-tid" class="level2">
+<h2 class="anchored" data-anchor-id="planera-din-tid">Planera din tid</h2>
+<p>Ett sätt att motverka både underskattning och prokrastinering är att planera sin tid och sätta mål och delmål. Med en plan blir det tydligare vad du ska göra och när, och då blir det lättare att komma igång och att hinna med det du behöver hinna innan till exempel en tenta eller en inlämning.</p>
+<p>En sammanställning av över 150 studier visar att studenter som planerar sin tid i genomsnitt skjuter upp saker mindre och får något bättre resultat. Det tydligaste sambandet gäller ändå välmåendet. Den som planerar sin tid upplever i regel mindre stress och är mer nöjd med livet. De flesta av studierna visar samband och inte orsak, men några experiment där deltagare har fått träna på att planera sin tid pekar åt samma håll.</p>
 <p>När du planerar dina studier kan du bestämma flera saker i förväg:</p>
 <ul>
 <li><strong>När</strong> ska du plugga, och vid vilken tid?</li>
@@ -385,11 +423,22 @@ ul.task-list li input[type="checkbox"] {
 <section id="välj-en-miljö-där-det-är-lätt-att-göra-rätt" class="level3">
 <h3 class="anchored" data-anchor-id="välj-en-miljö-där-det-är-lätt-att-göra-rätt">Välj en miljö där det är lätt att göra rätt</h3>
 <p>En del av planen är var du ska plugga. En god studiemiljö är en miljö där det är lätt att göra rätt och svårt att göra fel. Telefonen och annan underhållning är några av de vanligaste distraktionerna. Om telefonen ligger bredvid dig är det lätt att ta upp den, även när du egentligen inte vill. Lägg den i ett annat rum eller i väskan, så blir det lättare att låta bli.</p>
+<div class="mcq">
+<p>Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?</p>
+<ul>
+<li><p>Lägger telefonen i ett annat rum eller i väskan när du pluggar.</p>
+<p>En god studiemiljö gör det lätt att göra rätt och svårt att göra fel. När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den, och då blir det lättare att hålla fokus.</p></li>
+<li><p>Bestämmer dig för att inte titta på telefonen, men låter den ligga kvar på bordet.</p>
+<p>Det är bra att du har bestämt dig, men det är svårt att stå emot när telefonen ligger precis bredvid. Varje notis kan dra iväg uppmärksamheten. Det är lättare att låta bli om telefonen inte finns inom räckhåll.</p></li>
+<li><p>Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen.</p>
+<p>Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du pluggar.</p></li>
+</ul>
+</div>
 </section>
 </section>
-<section id="sätt-mål-som-går-att-uppnå" class="level2">
-<h2 class="anchored" data-anchor-id="sätt-mål-som-går-att-uppnå">Sätt mål som går att uppnå</h2>
-<p>Ett mål hjälper dig att veta vad du ska göra och när du är klar. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.</p>
+<section id="sätt-ett-slutmål" class="level2">
+<h2 class="anchored" data-anchor-id="sätt-ett-slutmål">Sätt ett slutmål</h2>
+<p>Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Ett mål hjälper dig att veta vad du ska göra och när du är klar. Flera studier vid universitet visar att studenter som får skriva ner sina mål och hur de ska nå dem klarar sina studier bättre (se exemplet längre ner). Målet ska gå att uppnå, men det får gärna vara ambitiöst. Det hjälper också om målet är specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 66%">
@@ -412,14 +461,38 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<div class="mcq">
+<p>Vilket av de här målen gör det lättast för dig att veta vad du ska göra?</p>
+<ul>
+<li><p>”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta i boken.”</p>
+<p>Målet säger både vad du ska kunna och när du ska kunna det. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att försöka förklara begreppen utan att titta.</p></li>
+<li><p>”Jag ska plugga mer på kapitel 3 den här veckan.”</p>
+<p>Målet säger vilket kapitel det handlar om, men inte vad du ska kunna. Hur mycket är ”mer”, och när är du klar? Ju mer specifikt målet är, desto lättare är det att veta vad du ska göra och om du har nått det.</p></li>
+<li><p>”Jag ska bli riktigt bra på hela kursen.”</p>
+<p>Det är bra att vara ambitiös, men målet säger varken vad du ska göra eller när. Det är också svårt att avgöra när du har nått det. Dela gärna upp ett sådant mål i mindre och mer specifika delmål.</p></li>
+</ul>
+</div>
 </section>
-<section id="planera-baklänges-med-delmål" class="level2">
-<h2 class="anchored" data-anchor-id="planera-baklänges-med-delmål">Planera baklänges med delmål</h2>
-<p>Ett stort mål, som att klara en tenta om några veckor, kan vara svårt att veta hur man ska börja med. Då kan du dela upp det i delmål. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.</p>
+<section id="dela-upp-slutmålet-i-delmål" class="level2">
+<h2 class="anchored" data-anchor-id="dela-upp-slutmålet-i-delmål">Dela upp slutmålet i delmål</h2>
+<p>Ett stort slutmål, som att klara en tenta om några veckor, kan kännas långt bort, och det kan vara svårt att veta hur man ska börja. Då kan du dela upp det i mindre delmål. Delmålen gör det tydligt vad du ska göra just nu, och du får se att du kommer framåt.</p>
+<p>Delmål kan också göra det lättare att uppskatta hur lång tid något tar. Studier visar att om man först delar upp en uppgift i mindre delar och uppskattar tiden för varje del, blir den sammanlagda uppskattningen längre, och därmed ofta mer realistisk, än om man uppskattar hela uppgiften på en gång.</p>
+<p>Glöm ändå inte bort slutmålet. Forskningen antyder att delmål kan vara mer motiverande i början, medan slutmålet kan vara mer motiverande när du närmar dig det. Det kan därför löna sig att ha båda i tankarna.</p>
+<div class="forklara">
+<p>Varför kan det vara lättare att nå ett stort mål, som att klara en tenta, om du delar upp det i delmål? Skriv ditt svar och jämför sedan med exempelsvaret.</p>
+<div class="exempelsvar">
+<p>Ett stort mål kan kännas långt bort, och det är svårt att veta var jag ska börja. När jag delar upp det i delmål vet jag vad jag ska göra just den här veckan, och jag kan se om jag ligger i fas. Varje delmål jag klarar visar att jag kommer framåt, vilket kan göra det lättare att fortsätta. Men jag ska inte glömma slutmålet, eftersom det kan ge mer motivation när jag närmar mig det.</p>
+</div>
+</div>
+</section>
+<section id="planera-baklänges" class="level2">
+<h2 class="anchored" data-anchor-id="planera-baklänges">Planera baklänges</h2>
+<p>Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.</p>
+<p>I en serie studier fick studenter planera inför bland annat en stor tenta, antingen framlänges från i dag eller baklänges från tentan. De som planerade baklänges såg tydligare vilka steg som behövdes, följde oftare sin plan, trodde mer på att de skulle nå målet och kände sig mindre stressade av tiden. Skillnaden fanns bara för stora mål med många steg. För enkla mål spelade det ingen roll hur man planerade.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 73%">
-<col style="width: 26%">
+<col style="width: 72%">
+<col style="width: 27%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -450,7 +523,29 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Delmålen gör det tydligt vad du ska göra just nu, och du får se att du kommer framåt. Glöm ändå inte bort slutmålet. Forskningen antyder att delmål kan vara mer motiverande i början, medan slutmålet kan vara mer motiverande när du närmar dig det. Det kan därför löna sig att ha båda i tankarna.</p>
+<p>När du planerar baklänges blir det också lättare att se om tiden räcker. Eftersom det är lätt att underskatta hur lång tid saker tar kan det löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.</p>
+<div class="mcq">
+<p>Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?</p>
+<ul>
+<li><p>Börja med tentan och gå bakåt: vad behöver du kunna veckan innan, och veckan innan dess?</p>
+<p>När du planerar baklänges utgår du från slutmålet och delar upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt. I studier har studenter som planerat baklänges inför en stor tenta oftare följt sin plan och känt sig mindre stressade av tiden.</p></li>
+<li><p>Börja läsa från början av boken och se hur långt du hinner.</p>
+<p>Det kan kännas som att du kommer igång direkt, men utan en plan är det svårt att veta om du hinner med allt. Det är lätt att lägga för mycket tid på början och för lite på slutet. Om du först planerar baklänges vet du hur mycket du behöver hinna varje vecka.</p></li>
+<li><p>Vänta med planeringen tills det är en vecka kvar, då vet du bättre vad som är viktigt.</p>
+<p>En vecka kan vara för kort tid för att hinna med allt, och då blir det svårt att sprida ut övningen. Om du planerar tidigt kan du dela upp arbetet i delmål och komma tillbaka till innehållet flera gånger innan tentan.</p></li>
+</ul>
+</div>
+<div class="mcq">
+<p>När gör det störst skillnad att planera baklänges i stället för framlänges?</p>
+<ul>
+<li><p>När målet är stort och består av många steg, till exempel en tenta om flera veckor.</p>
+<p>I studierna om baklängesplanering fanns skillnaden bara för stora mål med många steg. Då hjälper det att utgå från slutmålet, eftersom det blir tydligare vilka steg som behövs och i vilken ordning.</p></li>
+<li><p>När målet är litet och enkelt, till exempel att läsa en artikel till i morgon.</p>
+<p>För enkla mål med få steg spelade det ingen roll i studierna om studenterna planerade baklänges eller framlänges. Det är först när vägen till målet är lång och har många steg som baklängesplanering gör skillnad.</p></li>
+<li><p>Det gör lika stor skillnad oavsett hur stort målet är.</p>
+<p>I studierna fanns skillnaden bara för stora mål med många steg. För enkla mål spelade det ingen roll hur studenterna planerade.</p></li>
+</ul>
+</div>
 </section>
 <section id="ett-exempel-från-forskningen" class="level2">
 <h2 class="anchored" data-anchor-id="ett-exempel-från-forskningen">Ett exempel från forskningen</h2>
@@ -459,84 +554,23 @@ ul.task-list li input[type="checkbox"] {
   När videon finns, lägg den i mikrolektioner/video/ och ersätt rutan nedan med
   en video-rad likadan som i distributed_practice.qmd, men med den nya filen.
 -->
-<div class="callout callout-style-simple callout-note">
-<div class="callout-body d-flex">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-body-container">
-<p><strong>Kommer snart.</strong> Här kommer ett exempel från forskningen om hur planering och målsättning kan påverka studier.</p>
-</div>
-</div>
-</div>
+<p>Vid Erasmusuniversitetet i Rotterdam fick nya studenter på ekonomiprogrammet under sina första veckor göra en skrivövning om mål, som en del av en obligatorisk kurs. Under några timmar skrev de om vad de ville uppnå, satte upp sex till åtta mål och skrev planer för hur de skulle nå dem, vilka hinder som kunde dyka upp och hur de skulle följa upp att de kom framåt. Studenterna som gjorde övningen tog i genomsnitt drygt 20 procent fler högskolepoäng under första året än studenter som hade börjat på programmet åren innan. Det spelade ingen roll om målen handlade om studierna eller om något annat i livet, men de som skrev mer utförliga planer tog fler poäng. Studien var inte ett experiment med slumpad fördelning, så resultaten ska tolkas med viss försiktighet. Liknande resultat har ändå setts i en slumpad studie vid ett kanadensiskt universitet.</p>
 </section>
-<section id="frågor" class="level2">
-<h2 class="anchored" data-anchor-id="frågor">Frågor</h2>
-<div class="callout callout-style-simple callout-note">
-<div class="callout-body d-flex">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-body-container">
-<p>Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.</p>
-</div>
-</div>
-</div>
-<!--
-  Så skriver du en flervalsfråga:
-  Första stycket är frågan. Varje punkt i listan är ett alternativ.
-  I varje punkt är första stycket alternativet och andra stycket feedbacken.
-  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
--->
-<div class="mcq">
-<p>Vilket av de här målen gör det lättast för dig att veta vad du ska göra?</p>
-<ul>
-<li><p>”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta i boken.”</p>
-<p>Målet säger både vad du ska kunna och när du ska kunna det. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att försöka förklara begreppen utan att titta.</p></li>
-<li><p>”Jag ska plugga mer på kapitel 3 den här veckan.”</p>
-<p>Målet säger vilket kapitel det handlar om, men inte vad du ska kunna. Hur mycket är ”mer”, och när är du klar? Ju mer specifikt målet är, desto lättare är det att veta vad du ska göra och om du har nått det.</p></li>
-<li><p>”Jag ska bli riktigt bra på hela kursen.”</p>
-<p>Det är bra att vara ambitiös, men målet säger varken vad du ska göra eller när. Det är också svårt att avgöra när du har nått det. Dela gärna upp ett sådant mål i mindre och mer specifika delmål.</p></li>
-</ul>
-</div>
-<div class="mcq">
-<p>Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?</p>
-<ul>
-<li><p>Börja med tentan och gå bakåt: vad behöver du kunna veckan innan, och veckan innan dess?</p>
-<p>När du planerar baklänges utgår du från slutmålet och delar upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt.</p></li>
-<li><p>Börja läsa från början av boken och se hur långt du hinner.</p>
-<p>Det kan kännas som att du kommer igång direkt, men utan en plan är det svårt att veta om du hinner med allt. Det är lätt att lägga för mycket tid på början och för lite på slutet. Om du först planerar baklänges vet du hur mycket du behöver hinna varje vecka.</p></li>
-<li><p>Vänta med planeringen tills det är en vecka kvar, då vet du bättre vad som är viktigt.</p>
-<p>En vecka kan vara för kort tid för att hinna med allt, och då blir det svårt att sprida ut övningen. Om du planerar tidigt kan du dela upp arbetet i delmål och komma tillbaka till innehållet flera gånger innan tentan.</p></li>
-</ul>
-</div>
-<div class="mcq">
-<p>Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?</p>
-<ul>
-<li><p>Lägger telefonen i ett annat rum eller i väskan när du pluggar.</p>
-<p>En god studiemiljö gör det lätt att göra rätt och svårt att göra fel. När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den, och då blir det lättare att hålla fokus.</p></li>
-<li><p>Bestämmer dig för att inte titta på telefonen, men låter den ligga kvar på bordet.</p>
-<p>Det är bra att du har bestämt dig, men det är svårt att stå emot när telefonen ligger precis bredvid. Varje notis kan dra iväg uppmärksamheten. Det är lättare att låta bli om telefonen inte finns inom räckhåll.</p></li>
-<li><p>Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen.</p>
-<p>Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du pluggar.</p></li>
-</ul>
-</div>
-</section>
-<section id="förklara-med-egna-ord" class="level2">
-<h2 class="anchored" data-anchor-id="förklara-med-egna-ord">Förklara med egna ord</h2>
-<div class="forklara">
-<p>Varför kan det vara lättare att nå ett stort mål, som att klara en tenta, om du delar upp det i delmål? Skriv ditt svar och jämför sedan med exempelsvaret.</p>
-<div class="exempelsvar">
-<p>Ett stort mål kan kännas långt bort, och det är svårt att veta var jag ska börja. När jag delar upp det i delmål vet jag vad jag ska göra just den här veckan, och jag kan se om jag ligger i fas. Varje delmål jag klarar visar att jag kommer framåt, vilket kan göra det lättare att fortsätta. Men jag ska inte glömma slutmålet, eftersom det kan ge mer motivation när jag närmar mig det.</p>
-</div>
-</div>
-</section>
-<section id="gör-en-plan" class="level2">
-<h2 class="anchored" data-anchor-id="gör-en-plan">Gör en plan</h2>
-<div class="plan">
-<p>Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel när en ny kurs startar eller när du har fått ett nytt schema. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du hur du ska planera. Var så konkret att du vet exakt hur du ska börja.</p>
+<section id="gör-en-egen-plan" class="level2">
+<h2 class="anchored" data-anchor-id="gör-en-egen-plan">Gör en egen plan</h2>
+<div class="plan" data-falt="SLUTMÅL;DELMÅL 3;DELMÅL 2;DELMÅL 1">
+<p>Välj något du ska göra de närmaste veckorna, till exempel en tenta, en inlämning eller en del av en kurs. Skriv först slutmålet: vad ska du kunna eller ha gjort, och när? Planera sedan baklänges. Vad behöver du ha gjort strax innan slutmålet, och vad behöver du ha gjort innan dess? Delmål 1 blir då det du ska göra först.</p>
 <div class="exempelplan">
-<p><strong>NÄR</strong> en ny kurs startar, <strong>DÅ</strong> skriver jag upp när tentan är, delar upp kursen i ett delmål per vecka och lägger in pluggtider i kalendern.</p>
+<p><strong>SLUTMÅL:</strong> ”Klara tentan i kursens första del om fyra veckor.”</p>
+<p><strong>DELMÅL 3:</strong> ”Vecka 3–4: Klara blandade övningsfrågor från hela kursdelen utan att titta i boken.”</p>
+<p><strong>DELMÅL 2:</strong> ”Vecka 2: Ha läst kapitel 3 och 4 och kunna förklara de viktigaste begreppen med egna ord.”</p>
+<p><strong>DELMÅL 1:</strong> ”Vecka 1: Ta reda på vad tentan tar upp, lägga in pluggtider i kalendern och läsa kapitel 1 och 2.”</p>
+</div>
+</div>
+<div class="plan">
+<p>Det är lättare att komma igång med planen om du i förväg har bestämt när du ska börja med det första delmålet och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel en viss dag och tid eller något du ändå brukar göra. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du vad du ska göra. Var så konkret att du vet exakt hur du ska börja. Mer om varför sådana planer fungerar finns i lektionen <a href="../../resources/mikrolektioner/implementation_intentions.html">Bestäm i förväg när, var och hur</a>.</p>
+<div class="exempelplan">
+<p><strong>NÄR</strong> jag har ätit lunch på måndag, <strong>DÅ</strong> sätter jag mig i biblioteket, lägger telefonen i väskan och tar reda på vad tentan tar upp.</p>
 </div>
 </div>
 </section>
@@ -579,6 +613,9 @@ ul.task-list li input[type="checkbox"] {
   3. Plan:  ::: {.plan}
      Instruktionen följs av ett block  ::: {.exempelplan}
      Skriptet lägger in rutorna NÄR och DÅ och knappen "Visa exempelplan".
+
+     Egna rutor:  ::: {.plan falt="SLUTMÅL;DELMÅL 2;DELMÅL 1"}
+     Rutornas namn skrivs i falt, åtskilda med semikolon.
 
   Ingenting sparas. Allt händer i besökarens webbläsare.
 -->
@@ -790,8 +827,13 @@ ul.task-list li input[type="checkbox"] {
 
     var falt = document.createElement("div");
     falt.className = "plan-falt";
-    falt.appendChild(planRad("NÄR"));
-    falt.appendChild(planRad("DÅ"));
+    var egna = block.getAttribute("data-falt") || block.getAttribute("falt");
+    var etiketter = egna ? egna.split(";") : ["NÄR", "DÅ"];
+    etiketter.forEach(function (etikett) {
+      etikett = etikett.trim();
+      if (etikett) falt.appendChild(planRad(etikett));
+    });
+    if (egna) block.classList.add("egna-falt");
 
     var knapp = visaKnapp(exempel, "Visa exempelplan", "Dölj exempelplan");
 
