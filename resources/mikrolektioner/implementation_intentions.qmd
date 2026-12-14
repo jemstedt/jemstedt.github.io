@@ -80,6 +80,10 @@ Du märker att du ofta tittar på telefonen när den plingar under ett pluggpass
 
 I en amerikansk studie fick studenter anmäla sig till ett andra experiment, som de fick extrapoäng för att delta i. Alla anmälde sig till en tid. Hälften av studenterna fick dessutom göra en plan för exakt när och hur de skulle ta sig dit. Bland dem som gjorde en sådan plan kom 62 procent till experimentet. Bland dem som inte gjorde det kom bara 18 procent. Planen hjälpte både studenter som brukade skjuta upp saker och studenter som inte brukade göra det.
 
+::: {.callout-note appearance="simple"}
+**Studien:** Owens, S. G., Bowman, C. G., & Dill, C. A. (2008). [Overcoming procrastination: The effect of implementation intentions](https://doi.org/10.1111/j.1559-1816.2007.00309.x). *Journal of Applied Social Psychology, 38*(2), 366–384.
+:::
+
 ::: mcq
 Du har bestämt dig för att börja på en inlämning den här veckan. Hur ökar du chansen att det blir av?
 
@@ -129,10 +133,6 @@ Tänk nu på vad som brukar hindra dig när du pluggar. Skriv hindret i rutan N�
 #### [Gollwitzer & Sheeran (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes](https://doi.org/10.1016/S0065-2601(06)38002-1)
 
 En sammanställning av 94 studier som visar att NÄR–DÅ-planer ökar chansen att nå sina mål.
-
-#### [Owens, Bowman & Dill (2008). Overcoming procrastination: The effect of implementation intentions](https://doi.org/10.1111/j.1559-1816.2007.00309.x)
-
-Studien från exemplet i lektionen, där studenter som gjorde en plan oftare kom till ett experiment.
 
 ## Användbara resurser
 

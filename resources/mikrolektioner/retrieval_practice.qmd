@@ -29,6 +29,10 @@ Så här kan du göra när du har läst, lyssnat på eller tittat på något som
 
 {{< video video/minnesaterkallning.mp4 title="Minnesåterkallning: ett exempel från forskningen" >}}
 
+::: {.callout-note appearance="simple"}
+**Studien:** Roediger, H. L., & Karpicke, J. D. (2006). [Test-enhanced learning: Taking memory tests improves long-term retention](https://doi.org/10.1111/j.1467-9280.2006.01693.x). *Psychological Science, 17*(3), 249–255.
+:::
+
 ## Frågor
 
 ::: {.callout-note appearance="simple"}
@@ -148,10 +152,6 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 ::::
 
 ## Läs mer om forskningen
-
-#### [Roediger & Karpicke (2006). Test-enhanced learning: Taking memory tests improves long-term retention](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
-
-Studien från videon. Studenter som testade sig själva på en text mindes mer efter en vecka än studenter som läste om texten.
 
 #### [Agarwal, Nunes & Blunt (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms](https://doi.org/10.1007/s10648-021-09595-9)
 

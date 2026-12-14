@@ -190,6 +190,10 @@ När gör det störst skillnad att planera baklänges i stället för framlänge
 
 I en klassisk studie fick studenter i psykologi som skrev sitt examensarbete uppskatta hur lång tid det skulle ta att bli klara. I genomsnitt räknade de med 34 dagar, men det tog 56. Bara ungefär tre av tio blev klara inom den tid de själva hade räknat med. Studenterna fick också uppskatta hur lång tid det skulle ta om allt gick så dåligt som möjligt. Även då räknade de i genomsnitt med kortare tid, 49 dagar, än det faktiskt tog. När studenterna gjorde sina uppskattningar tänkte de mest på hur de skulle göra arbetet, och sällan på sådant som tidigare hade kommit emellan.
 
+::: {.callout-note appearance="simple"}
+**Studien:** Buehler, R., Griffin, D., & Ross, M. (1994). [Exploring the "planning fallacy": Why people underestimate their task completion times](https://doi.org/10.1037/0022-3514.67.3.366). *Journal of Personality and Social Psychology, 67*(3), 366–381.
+:::
+
 ## Gör en egen plan
 
 :::: {.plan falt="SLUTMÅL;DELMÅL 3;DELMÅL 2;DELMÅL 1"}
@@ -215,10 +219,6 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 ::::
 
 ## Läs mer om forskningen
-
-#### [Buehler, Griffin & Ross (1994). Exploring the "planning fallacy": Why people underestimate their task completion times](https://doi.org/10.1037/0022-3514.67.3.366)
-
-Studien från exemplet i lektionen. Studenter som skrev examensarbete räknade med betydligt kortare tid än det faktiskt tog.
 
 #### [Aeon, Faber & Panaccio (2021). Does time management work? A meta-analysis](https://doi.org/10.1371/journal.pone.0245066)
 

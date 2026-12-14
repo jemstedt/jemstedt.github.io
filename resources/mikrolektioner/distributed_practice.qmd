@@ -27,6 +27,10 @@ Fördelad övning behöver inte betyda att du gör samma sak varje gång. Det ka
 
 {{< video video/fordelad_ovning.mp4 title="Fördelad övning: ett exempel från forskningen" >}}
 
+::: {.callout-note appearance="simple"}
+**Studien:** Rohrer, D., & Taylor, K. (2006). [The effects of overlearning and distributed practise on the retention of mathematics knowledge](https://doi.org/10.1002/acp.1266). *Applied Cognitive Psychology, 20*(9), 1209–1224.
+:::
+
 ## Frågor
 
 ::: {.callout-note appearance="simple"}
@@ -143,10 +147,6 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 ::::
 
 ## Läs mer om forskningen
-
-#### [Rohrer & Taylor (2006). The effects of overlearning and distributed practise on the retention of mathematics knowledge](https://doi.org/10.1002/acp.1266)
-
-Studien från videon. Studenter som spred ut övningen på matematikuppgifter mindes mer efter fyra veckor än studenter som övade allt vid ett tillfälle.
 
 #### [Mawson & Kang (2025). The distributed practice effect on classroom learning: A meta-analytic review of applied research](https://doi.org/10.3390/bs15060771)
 
