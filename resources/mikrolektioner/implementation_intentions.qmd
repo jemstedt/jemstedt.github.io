@@ -21,10 +21,7 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 
 En NÄR–DÅ-plan kopplar ihop en situation med en handling: **NÄR** situation X inträffar, **DÅ** gör jag Y. Situationen ska vara lätt att känna igen, till exempel en viss tid, en viss plats eller något du ändå brukar göra. Handlingen ska vara så konkret att du vet exakt hur du ska börja.
 
-| | Exempel |
-|-----------------------------------------------|------------------------|
-| **Bara ett mål** | ”Jag ska plugga mer statistik den här veckan.” |
-| **NÄR–DÅ-plan** | ”NÄR jag har ätit lunch på tisdag, DÅ går jag till biblioteket och gör övningsuppgifterna till kapitel 4.” |
+![](bilder/nar_da_plan.svg){fig-alt="Två rader. Bara ett mål: ingen tydlig situation, bara ett frågetecken, och en streckad pil till plugga mer. Du måste bestämma dig varje gång. NÄR–DÅ-plan: efter lunch på tisdag, med en pil till läs kapitel 1. Situationen påminner dig."}
 
 När situationen sedan inträffar påminner den dig om vad du har bestämt. Du behöver inte fatta beslutet igen, och då blir det lättare att komma igång även när du inte känner dig särskilt motiverad. Den som gör NÄR–DÅ-planer når också oftare sina mål än den som bara har bestämt sig för ett mål.
 
