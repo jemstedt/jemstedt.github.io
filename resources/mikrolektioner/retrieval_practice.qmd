@@ -147,6 +147,28 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 :::
 ::::
 
+## Läs mer om forskningen
+
+#### [Roediger & Karpicke (2006). Test-enhanced learning: Taking memory tests improves long-term retention](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+
+Studien från videon. Studenter som testade sig själva på en text mindes mer efter en vecka än studenter som läste om texten.
+
+#### [Agarwal, Nunes & Blunt (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms](https://doi.org/10.1007/s10648-021-09595-9)
+
+En översikt av omkring 50 experiment i riktiga klassrum. Minnesåterkallning gav nästan alltid bättre resultat.
+
+#### [Dunlosky m.fl. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology](https://doi.org/10.1177/1529100612453266)
+
+En genomgång av tio vanliga studietekniker. Att testa sig själv och fördelad övning bedöms som mest användbara.
+
+#### [Soderstrom & Bjork (2015). Learning versus performance: An integrative review](https://doi.org/10.1177/1745691615569000)
+
+En översikt om skillnaden mellan hur det går under övningen och vad du faktiskt lär dig på sikt.
+
+#### [Bjork & Bjork (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf)
+
+En lättläst text om önskvärda svårigheter, skriven för studenter.
+
 ## Användbara resurser
 
 #### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)

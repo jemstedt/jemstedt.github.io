@@ -142,6 +142,28 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 :::
 ::::
 
+## Läs mer om forskningen
+
+#### [Rohrer & Taylor (2006). The effects of overlearning and distributed practise on the retention of mathematics knowledge](https://doi.org/10.1002/acp.1266)
+
+Studien från videon. Studenter som spred ut övningen på matematikuppgifter mindes mer efter fyra veckor än studenter som övade allt vid ett tillfälle.
+
+#### [Mawson & Kang (2025). The distributed practice effect on classroom learning: A meta-analytic review of applied research](https://doi.org/10.3390/bs15060771)
+
+En sammanställning av 22 studier i riktiga klassrum med över 3 000 elever och studenter. Fördelad övning gav bättre resultat än samlad övning.
+
+#### [Latimier, Peyre & Ramus (2021). A meta-analytic review of the benefit of spacing out retrieval practice episodes on retention](https://doi.org/10.1007/s10648-020-09572-8)
+
+En sammanställning av studier som visar att minnesåterkallning ger mer när tillfällena sprids ut över tid.
+
+#### [Soderstrom & Bjork (2015). Learning versus performance: An integrative review](https://doi.org/10.1177/1745691615569000)
+
+En översikt om skillnaden mellan hur det går under övningen och vad du faktiskt lär dig på sikt.
+
+#### [Bjork & Bjork (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf)
+
+En lättläst text om önskvärda svårigheter, skriven för studenter.
+
 ## Användbara resurser
 
 #### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)

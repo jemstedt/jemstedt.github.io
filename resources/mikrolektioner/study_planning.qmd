@@ -210,6 +210,16 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 :::
 ::::
 
+## Läs mer om forskningen
+
+#### [Aeon, Faber & Panaccio (2021). Does time management work? A meta-analysis](https://doi.org/10.1371/journal.pone.0245066)
+
+En sammanställning av omkring 160 studier. Tidsplanering hänger ihop med något bättre prestation och framför allt med bättre välmående.
+
+#### [Rozental m.fl. (2022). Procrastination among university students: Differentiating severe cases in need of support from less severe cases](https://doi.org/10.3389/fpsyg.2022.783570)
+
+En enkätstudie med 732 svenska universitetsstudenter om hur vanligt det är att skjuta upp saker, och när det blir ett problem som behöver stöd.
+
 ## Användbara resurser
 
 #### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
