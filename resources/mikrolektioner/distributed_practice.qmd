@@ -27,6 +27,10 @@ Fördelad övning behöver inte betyda att du gör samma sak varje gång. Det ka
 
 {{< video video/fordelad_ovning.mp4 title="Fördelad övning: ett exempel från forskningen" >}}
 
+::: {.callout-note appearance="simple"}
+**Studien:** Rohrer, D., & Taylor, K. (2006). [The effects of overlearning and distributed practise on the retention of mathematics knowledge](https://doi.org/10.1002/acp.1266). *Applied Cognitive Psychology, 20*(9), 1209–1224.
+:::
+
 ## Frågor
 
 ::: {.callout-note appearance="simple"}
@@ -141,6 +145,24 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 **NÄR** jag har ätit lunch på fredagar, **DÅ** tar jag 20 minuter och repeterar det vi har haft i kursen den här veckan och veckan innan.
 :::
 ::::
+
+## Läs mer om forskningen
+
+#### [Mawson & Kang (2025). The distributed practice effect on classroom learning: A meta-analytic review of applied research](https://doi.org/10.3390/bs15060771)
+
+En sammanställning av 22 studier i riktiga klassrum med över 3 000 elever och studenter. Fördelad övning gav bättre resultat än samlad övning.
+
+#### [Latimier, Peyre & Ramus (2021). A meta-analytic review of the benefit of spacing out retrieval practice episodes on retention](https://doi.org/10.1007/s10648-020-09572-8)
+
+En sammanställning av studier som visar att minnesåterkallning ger mer när tillfällena sprids ut över tid.
+
+#### [Soderstrom & Bjork (2015). Learning versus performance: An integrative review](https://doi.org/10.1177/1745691615569000)
+
+En översikt om skillnaden mellan hur det går under övningen och vad du faktiskt lär dig på sikt.
+
+#### [Bjork & Bjork (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf)
+
+En lättläst text om önskvärda svårigheter, skriven för studenter.
 
 ## Användbara resurser
 

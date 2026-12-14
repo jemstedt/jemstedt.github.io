@@ -87,7 +87,7 @@ Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
 
 ## Sätt ett slutmål
 
-Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att plugga mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre (se exemplet längre ner). Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
+Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att plugga mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
 
 |   | Exempel |
 |-----------------------------------------------|------------------------|
@@ -112,21 +112,7 @@ Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
 
 ## Dela upp slutmålet i delmål
 
-Ett stort slutmål, som att klara en tenta om några veckor, kan kännas långt bort, och det kan vara svårt att veta var du ska börja. Dela då upp det i mindre delmål. Delmålen gör det tydligt vad du ska göra just nu, och du ser att du kommer framåt.
-
-Delmål gör det också lättare att uppskatta hur lång tid något tar. När du uppskattar tiden för varje del för sig ser du tydligare allt som behöver göras, och då räknar du oftare med en mer realistisk tid än om du uppskattar hela uppgiften på en gång.
-
-Glöm ändå inte bort slutmålet. Delmålen kan ge mest motivation i början, medan slutmålet kan ge mer motivation när du närmar dig det. Ha därför båda i tankarna.
-
-:::: forklara
-Varför kan det vara lättare att nå ett stort mål, som att klara en tenta, om du delar upp det i delmål? Skriv ditt svar och jämför sedan med exempelsvaret.
-
-::: exempelsvar
-Ett stort mål kan kännas långt bort, och det är svårt att veta var jag ska börja. När jag delar upp det i delmål vet jag vad jag ska göra just den här veckan, och jag kan se om jag ligger i fas. Varje delmål jag klarar visar att jag kommer framåt, vilket kan göra det lättare att fortsätta. Men jag ska inte glömma slutmålet, eftersom det kan ge mer motivation när jag närmar mig det.
-:::
-::::
-
-## Planera baklänges
+Ett stort slutmål, som att klara en tenta om några veckor, kan kännas långt bort, och det kan vara svårt att veta var du ska börja. Dela då upp det i mindre delmål. Ett delmål är ett mindre steg på vägen mot slutmålet. Delmålen gör det tydligt vad du ska göra just nu, och du ser att du kommer framåt.
 
 Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.
 
@@ -140,7 +126,25 @@ När du planerar framlänges från i dag är det lätt att fastna i det som ligg
 | Vecka 4 | ”Klara blandade frågor från båda kapitlen utan att titta i boken.” |
 | **Slutmål (vecka 5)** | **”Klara tentan om kapitel 1 och 2.”** |
 
-När du planerar baklänges blir det också lättare att se om tiden räcker. Eftersom det ofta tar längre tid än du tror kan det löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.
+Delmålen gör det också lättare att se om tiden räcker. När du uppskattar tiden för varje del för sig ser du tydligare allt som behöver göras, och då räknar du oftare med en mer realistisk tid än om du uppskattar hela uppgiften på en gång. Eftersom det ofta tar längre tid än du tror kan det ändå löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.
+
+Glöm ändå inte bort slutmålet. Delmålen kan ge mest motivation i början, medan slutmålet kan ge mer motivation när du närmar dig det. Ha därför båda i tankarna.
+
+::: mcq
+Ditt slutmål är att klara en tenta om fem veckor. Vilket av de här är ett bra delmål för den första veckan?
+
+- ”Ha läst kapitel 1 och kunna svara på kapitlets frågor utan att titta i boken.”
+
+  Ett delmål är ett mindre steg som tar dig en bit närmare slutmålet. Det här delmålet säger vad du ska kunna och när, och det går att klara på en vecka. När du har nått det vet du att du kommer framåt, och du ser vad nästa steg är.
+
+- ”Plugga så mycket som möjligt den här veckan.”
+
+  Det kan kännas som ett bra mål, eftersom varje timme tar dig närmare tentan. Men det säger inte vad du ska kunna eller när du är klar, och då är det svårt att avgöra om du har nått det. Bestäm hellre vad du ska kunna efter veckan.
+
+- ”Klara tentan.”
+
+  Att klara tentan är slutmålet, inte ett delmål. Slutmålet ligger fem veckor bort, och då kan det vara svårt att veta vad du ska göra just nu. Dela hellre upp vägen dit i mindre steg, till exempel ett för varje vecka.
+:::
 
 ::: mcq
 Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
@@ -184,7 +188,11 @@ När gör det störst skillnad att planera baklänges i stället för framlänge
 -->
 ```
 
-Vid Erasmusuniversitetet i Rotterdam fick nya studenter på ekonomiprogrammet under sina första veckor göra en skrivövning om mål, som en del av en obligatorisk kurs. Under några timmar skrev de om vad de ville uppnå, satte upp sex till åtta mål och skrev planer för hur de skulle nå dem, vilka hinder som kunde dyka upp och hur de skulle följa upp att de kom framåt. Studenterna som gjorde övningen tog i genomsnitt drygt 20 procent fler högskolepoäng under första året än studenter som hade börjat på programmet åren innan. Det spelade ingen roll om målen handlade om studierna eller om något annat i livet, men de som skrev mer utförliga planer tog fler poäng. Studien jämförde olika årskullar, så resultatet ska tolkas med viss försiktighet, men liknande resultat har setts i fler studier.
+I en klassisk studie fick studenter i psykologi som skrev sitt examensarbete uppskatta hur lång tid det skulle ta att bli klara. I genomsnitt räknade de med 34 dagar, men det tog 56. Bara ungefär tre av tio blev klara inom den tid de själva hade räknat med. Studenterna fick också uppskatta hur lång tid det skulle ta om allt gick så dåligt som möjligt. Även då räknade de i genomsnitt med kortare tid, 49 dagar, än det faktiskt tog. När studenterna gjorde sina uppskattningar tänkte de mest på hur de skulle göra arbetet, och sällan på sådant som tidigare hade kommit emellan.
+
+::: {.callout-note appearance="simple"}
+**Studien:** Buehler, R., Griffin, D., & Ross, M. (1994). [Exploring the "planning fallacy": Why people underestimate their task completion times](https://doi.org/10.1037/0022-3514.67.3.366). *Journal of Personality and Social Psychology, 67*(3), 366–381.
+:::
 
 ## Gör en egen plan
 
@@ -209,6 +217,16 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 **NÄR** jag har ätit lunch på måndag, **DÅ** sätter jag mig i biblioteket, lägger telefonen i väskan och tar reda på vad tentan tar upp.
 :::
 ::::
+
+## Läs mer om forskningen
+
+#### [Aeon, Faber & Panaccio (2021). Does time management work? A meta-analysis](https://doi.org/10.1371/journal.pone.0245066)
+
+En sammanställning av omkring 160 studier. Tidsplanering hänger ihop med något bättre prestation och framför allt med bättre välmående.
+
+#### [Rozental m.fl. (2022). Procrastination among university students: Differentiating severe cases in need of support from less severe cases](https://doi.org/10.3389/fpsyg.2022.783570)
+
+En enkätstudie med 732 svenska universitetsstudenter om hur vanligt det är att skjuta upp saker, och när det blir ett problem som behöver stöd.
 
 ## Användbara resurser
 
