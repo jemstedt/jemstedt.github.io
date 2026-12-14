@@ -83,9 +83,9 @@ Att ha bestämt sig för att plugga är inte samma sak som att faktiskt göra de
 ![](mikrolektioner/bilder/habits_kort.svg){fig-alt="Symbolen för vanor"}
 
 ::: kortinnehall
-[**Gör det till en vana**](mikrolektioner/habits.qmd){.stretched-link}
+[**Förbättra dina studievanor**](mikrolektioner/habits.qmd){.stretched-link}
 
-Det du gör ofta i samma situation blir med tiden en vana, både det du vill göra och det du helst vill sluta med. Här får du lära dig hur du kan bygga nya goda vanor och bryta dåliga.
+Det du gör ofta i samma situation blir med tiden en vana, både det du vill göra och det du helst vill sluta med. Här får du lära dig hur du kan bygga nya goda studievanor och bryta dåliga.
 :::
 ::::
 :::::

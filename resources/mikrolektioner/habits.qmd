@@ -1,5 +1,5 @@
 ---
-title: "Varför ska du bygga goda vanor?"
+title: "Varför ska du förbättra dina studievanor?"
 search: false
 css: mikrolektioner.css
 include-after-body: mikrolektion.html
