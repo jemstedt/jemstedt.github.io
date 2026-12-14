@@ -118,12 +118,17 @@ Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet 
 
 När du planerar framlänges från i dag är det lätt att fastna i det som ligger närmast. När du i stället utgår från slutmålet ser du tydligare vilka steg som behövs och i vilken ordning. Studenter som planerar baklänges inför en stor tenta följer ofta sin plan bättre och känner sig mindre stressade av tiden. För enkla mål med få steg spelar det däremot inte så stor roll hur du planerar.
 
-| När | Mål |
+| När | Delmål |
 |----------------------------------------------------|--------------------|
-| Vecka 1 | ”Ha gått igenom kursplanen och gamla tentor, lagt in pluggpass i kalendern och läst kapitel 1–2.” |
-| Vecka 2 | ”Ha läst kapitel 3–5 och kunna förklara de viktigaste begreppen utan att titta i boken.” |
-| Vecka 3 | ”Ha läst kapitel 6–8 och klara övningsfrågorna till kapitel 1–8 från minnet.” |
-| Vecka 4 | ”Ha skrivit en gammal tenta på tid utan att titta i boken och repeterat det jag missade.” |
+| Vecka 1 | ”Ha gått igenom kursplanen och gamla tentor.” |
+| Vecka 1 | ”Ha lagt in pluggpass i kalendern för alla veckor fram till tentan.” |
+| Vecka 1 | ”Ha läst kapitel 1–2.” |
+| Vecka 2 | ”Ha läst kapitel 3–5.” |
+| Vecka 2 | ”Kunna förklara de viktigaste begreppen i kapitel 1–5 utan att titta i boken.” |
+| Vecka 3 | ”Ha läst kapitel 6–8.” |
+| Vecka 3 | ”Klara övningsfrågorna till kapitel 1–8 från minnet.” |
+| Vecka 4 | ”Ha skrivit en gammal tenta på tid utan att titta i boken.” |
+| Vecka 4 | ”Ha repeterat det jag missade på den gamla tentan.” |
 | **Slutmål (vecka 5)** | **”Klara salstentan, som tar upp kapitel 1–8 och föreläsningarna.”** |
 
 Delmålen gör det också lättare att se om tiden räcker. När du uppskattar tiden för varje del för sig ser du tydligare allt som behöver göras, och då räknar du oftare med en mer realistisk tid än om du uppskattar hela uppgiften på en gång. Eftersom det ofta tar längre tid än du tror kan det ändå löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.
