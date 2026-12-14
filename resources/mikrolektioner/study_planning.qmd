@@ -87,7 +87,7 @@ Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
 
 ## Sätt ett slutmål
 
-Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att plugga mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre (se exemplet längre ner). Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
+Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att plugga mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
 
 |   | Exempel |
 |-----------------------------------------------|------------------------|
@@ -184,7 +184,7 @@ När gör det störst skillnad att planera baklänges i stället för framlänge
 -->
 ```
 
-Vid Erasmusuniversitetet i Rotterdam fick nya studenter på ekonomiprogrammet under sina första veckor göra en skrivövning om mål, som en del av en obligatorisk kurs. Under några timmar skrev de om vad de ville uppnå, satte upp sex till åtta mål och skrev planer för hur de skulle nå dem, vilka hinder som kunde dyka upp och hur de skulle följa upp att de kom framåt. Studenterna som gjorde övningen tog i genomsnitt drygt 20 procent fler högskolepoäng under första året än studenter som hade börjat på programmet åren innan. Det spelade ingen roll om målen handlade om studierna eller om något annat i livet, men de som skrev mer utförliga planer tog fler poäng. Studien jämförde olika årskullar, så resultatet ska tolkas med viss försiktighet, men liknande resultat har setts i fler studier.
+I en klassisk studie fick studenter i psykologi som skrev sitt examensarbete uppskatta hur lång tid det skulle ta att bli klara. I genomsnitt räknade de med 34 dagar, men det tog 56. Bara ungefär tre av tio blev klara inom den tid de själva hade räknat med. Studenterna fick också uppskatta hur lång tid det skulle ta om allt gick så dåligt som möjligt. Även då räknade de i genomsnitt med kortare tid, 49 dagar, än det faktiskt tog. När studenterna gjorde sina uppskattningar tänkte de mest på hur de skulle göra arbetet, och sällan på sådant som tidigare hade kommit emellan.
 
 ## Gör en egen plan
 
@@ -211,6 +211,10 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 ::::
 
 ## Läs mer om forskningen
+
+#### [Buehler, Griffin & Ross (1994). Exploring the "planning fallacy": Why people underestimate their task completion times](https://doi.org/10.1037/0022-3514.67.3.366)
+
+Studien från exemplet i lektionen. Studenter som skrev examensarbete räknade med betydligt kortare tid än det faktiskt tog.
 
 #### [Aeon, Faber & Panaccio (2021). Does time management work? A meta-analysis](https://doi.org/10.1371/journal.pone.0245066)
 
