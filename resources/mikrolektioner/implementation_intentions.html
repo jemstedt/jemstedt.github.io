@@ -403,14 +403,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Hur planen är formulerad spelar roll. Det kan kännas naturligt att planera att anstränga dig ännu mer när något stör. Men en sådan plan säger inte vad du ska göra med det som stör, och den kan till och med göra att du tänker mer på det. Det fungerar ofta bättre att planera att strunta i det som stör, till exempel: <strong>NÄR</strong> någon börjar prata i läsesalen, <strong>DÅ</strong> struntar jag i det och läser vidare.</p>
 <p>NÄR–DÅ-planer är ändå ingen mirakelmetod. De fungerar troligen bäst när målet är viktigt för dig, när situationen är tydlig och när handlingen är konkret.</p>
 <div class="mcq">
-<p>Du märker att du ofta tittar på telefonen när den plingar under ett pluggpass. Vilken plan är bäst?</p>
+<p>Du märker att du ofta tappar fokus under ett pluggpass när du kommer att tänka på något annat du måste göra. Vilken plan är bäst?</p>
 <ul>
-<li><p>”NÄR telefonen plingar, DÅ låter jag den vara och läser vidare.”</p>
-<p>Planen säger vad du ska göra med det som stör, nämligen låta det vara. Då behöver du inte bestämma dig på nytt varje gång telefonen plingar, och du tänker mindre på den.</p></li>
-<li><p>”NÄR telefonen plingar, DÅ anstränger jag mig ännu mer med uppgiften.”</p>
-<p>Det låter bra, och det kan kännas som att det är just mer ansträngning som behövs. Men planen säger inte vad du ska göra med telefonen, och den kan göra att du tänker ännu mer på det som stör. Planera hellre att låta telefonen vara.</p></li>
-<li><p>”Jag ska försöka låta bli telefonen.”</p>
-<p>Det är bra att du har bestämt dig, men det här är ett mål snarare än en plan. Det säger inte i vilken situation du ska göra något eller vad du ska göra då. Koppla hellre ihop situationen, att telefonen plingar, med en konkret handling.</p></li>
+<li><p>”NÄR jag kommer att tänka på något annat jag måste göra, DÅ skriver jag ned det på en lapp och läser vidare.”</p>
+<p>Planen säger vad du ska göra med det som stör, nämligen skriva ned det och låta det vara. Då behöver du inte bestämma dig på nytt varje gång, och du tänker mindre på det.</p></li>
+<li><p>”NÄR jag kommer att tänka på något annat jag måste göra, DÅ anstränger jag mig ännu mer med uppgiften.”</p>
+<p>Det låter bra, och det kan kännas som att det är just mer ansträngning som behövs. Men planen säger inte vad du ska göra med det du kom att tänka på, och den kan göra att du tänker ännu mer på det som stör. Planera hellre att skriva ned det och låta det vara.</p></li>
+<li><p>”Jag ska försöka låta bli att tänka på annat.”</p>
+<p>Det är bra att du har bestämt dig, men det här är ett mål snarare än en plan. Det säger inte i vilken situation du ska göra något eller vad du ska göra då. Koppla hellre ihop situationen, att du kommer att tänka på något annat, med en konkret handling.</p></li>
 </ul>
 </div>
 </section>
@@ -464,7 +464,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="plan">
 <p>Tänk nu på vad som brukar hindra dig när du pluggar. Skriv hindret i rutan NÄR och vad du ska göra när det dyker upp i rutan DÅ.</p>
 <div class="exempelplan">
-<p><strong>NÄR</strong> jag får lust att ta upp telefonen, <strong>DÅ</strong> lägger jag den i väskan och läser vidare.</p>
+<p><strong>NÄR</strong> jag kommer till ett stycke som jag inte förstår, <strong>DÅ</strong> markerar jag det, läser vidare och går tillbaka till det när jag har läst klart avsnittet.</p>
 </div>
 </div>
 </section>
@@ -594,6 +594,29 @@ ul.task-list li input[type="checkbox"] {
     var fraga = flyttaInnehallFore(block, lista, "mcq-fraga");
     var antalRatt = parseInt(block.getAttribute("data-ratt") || block.getAttribute("ratt"), 10) || 1;
     var alternativ = lasAlternativ(lista, antalRatt);
+    var flera = antalRatt > 1;
+
+    // Frågor med flera rätta svar ser annorlunda ut: en etikett vid
+    // frågenumret, fyrkantiga markeringar och en räknare under alternativen.
+    // Valen ligger kvar tills alternativet klickas en gång till.
+    var raknare = null;
+    if (flera) {
+      block.classList.add("mcq-flera");
+      var etikett = document.createElement("span");
+      etikett.className = "mcq-etikett";
+      etikett.textContent = "Flera rätta svar";
+      rubrik.appendChild(etikett);
+      raknare = document.createElement("p");
+      raknare.className = "mcq-raknare";
+    }
+
+    function uppdateraRaknare() {
+      if (!raknare) return;
+      var hittade = grupp.querySelectorAll(".mcq-rad.vald.ratt").length;
+      raknare.textContent = hittade === antalRatt
+        ? "Du har hittat alla " + antalRatt + " rätta svar."
+        : "Du har hittat " + hittade + " av " + antalRatt + " rätta svar.";
+    }
 
     var grupp = document.createElement("div");
     grupp.className = "mcq-alternativ";
@@ -626,18 +649,31 @@ ul.task-list li input[type="checkbox"] {
       alt.feedback.insertBefore(omdome, alt.feedback.firstChild);
       alt.feedback.hidden = true;
 
+      function avmarkera(r) {
+        r.classList.remove("vald", "ratt", "fel");
+        r.querySelector(".mcq-knapp").setAttribute("aria-pressed", "false");
+        r.querySelector(".mcq-feedback").hidden = true;
+      }
+
       knapp.addEventListener("click", function () {
-        // Tidigare val nollställs när ett nytt alternativ väljs
-        grupp.querySelectorAll(".mcq-rad").forEach(function (annan) {
-          annan.classList.remove("vald", "ratt", "fel");
-          annan.querySelector(".mcq-knapp").setAttribute("aria-pressed", "false");
-          annan.querySelector(".mcq-feedback").hidden = true;
-        });
+        if (flera) {
+          // Flera rätta: klicka igen för att ta bort valet, övriga val ligger kvar
+          if (rad.classList.contains("vald")) {
+            avmarkera(rad);
+            uppdateraRaknare();
+            upplasning.textContent = raknare.textContent;
+            return;
+          }
+        } else {
+          // Ett rätt svar: tidigare val nollställs när ett nytt alternativ väljs
+          grupp.querySelectorAll(".mcq-rad").forEach(avmarkera);
+        }
 
         rad.classList.add("vald", alt.ratt ? "ratt" : "fel");
         knapp.setAttribute("aria-pressed", "true");
         alt.feedback.hidden = false;
-        upplasning.textContent = alt.feedback.innerText;
+        uppdateraRaknare();
+        upplasning.textContent = alt.feedback.innerText + (raknare ? " " + raknare.textContent : "");
       });
 
       rad.appendChild(knapp);
@@ -649,6 +685,10 @@ ul.task-list li input[type="checkbox"] {
     block.appendChild(rubrik);
     block.appendChild(fraga);
     block.appendChild(grupp);
+    if (raknare) {
+      uppdateraRaknare();
+      block.appendChild(raknare);
+    }
     block.appendChild(upplasning);
   }
 
