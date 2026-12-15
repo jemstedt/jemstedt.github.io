@@ -13,7 +13,7 @@ image: bilder/minnesaterkallning_kort.svg
 
 När du har läst en text, tittat på en video eller lyssnat på en föreläsning känns det ofta som att du hänger med och förstår innehållet. Om du sedan övar på samma sätt igen kan det kännas som att du fortfarande förstår allt. Men att känna att du förstår något som presenteras för dig är inte samma sak som att du kommer minnas det eller att du kommer kunna förklara det själv på sikt. För att befästa det du lärt dig och se till att du själv kan använda kunskapen kan du öva genom att försöka minnas det och sedan förklara innehållet själv.
 
-Minnesåterkallning hjälper dig också att förstå vad du faktiskt har lärt dig. När du läser om känns allt bekant, och då är det svårt att avgöra vad du kan. När du försöker minnas märker du i stället tydligt vad du kan och vad du behöver öva mer på.
+Minnesåterkallning hjälper dig också att förstå vad du faktiskt har lärt dig. Att innehållet känns bekant när du läser om det visar inte om du kan förklara det själv. När du försöker minnas märker du i stället tydligt vad du kan och vad du behöver öva mer på.
 
 ## Vad är minnesåterkallning?
 
