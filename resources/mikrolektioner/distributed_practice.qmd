@@ -148,6 +148,10 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 
 ## Läs mer om forskningen
 
+#### [Rohrer & Taylor (2006). The effects of overlearning and distributed practise on the retention of mathematics knowledge](https://doi.org/10.1002/acp.1266)
+
+Studien som exemplet från forskningen bygger på. Studenter som delade upp övningen på två tillfällen mindes mer flera veckor senare än studenter som övade lika länge vid ett tillfälle.
+
 #### [Mawson & Kang (2025). The distributed practice effect on classroom learning: A meta-analytic review of applied research](https://doi.org/10.3390/bs15060771)
 
 En sammanställning av 22 studier i riktiga klassrum med över 3 000 elever och studenter. Fördelad övning gav bättre resultat än samlad övning.
@@ -163,6 +167,18 @@ En översikt om skillnaden mellan hur det går under övningen och vad du faktis
 #### [Bjork & Bjork (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf)
 
 En lättläst text om önskvärda svårigheter, skriven för studenter.
+
+#### [Carpenter, Pan & Butler (2022). The science of effective learning with spacing and retrieval practice](https://doi.org/10.1038/s44159-022-00089-1)
+
+En översikt om minnesåterkallning och fördelad övning, och om varför de två strategierna inte används så ofta som de skulle kunna.
+
+#### [Cepeda m.fl. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://doi.org/10.1037/0033-2909.132.3.354)
+
+En stor sammanställning av studier om fördelad övning, och om hur långt uppehållet mellan övningstillfällena bör vara.
+
+#### [Dunlosky m.fl. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology](https://doi.org/10.1177/1529100612453266)
+
+En genomgång av tio vanliga studietekniker. Att testa sig själv och fördelad övning bedöms som mest användbara.
 
 ## Användbara resurser
 

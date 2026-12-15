@@ -127,6 +127,10 @@ Tänk nu på vad som brukar hindra dig när du pluggar. Skriv hindret i rutan N�
 
 ## Läs mer om forskningen
 
+#### [Owens, Bowman & Dill (2008). Overcoming procrastination: The effect of implementation intentions](https://doi.org/10.1111/j.1559-1816.2007.00309.x)
+
+Studien som exemplet från forskningen bygger på, där studenter som gjorde en plan för när och hur de skulle ta sig till ett experiment oftare kom dit.
+
 #### [Gollwitzer & Sheeran (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes](https://doi.org/10.1016/S0065-2601(06)38002-1)
 
 En sammanställning av 94 studier som visar att NÄR–DÅ-planer ökar chansen att nå sina mål.

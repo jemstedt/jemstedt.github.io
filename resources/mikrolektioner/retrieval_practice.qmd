@@ -153,6 +153,10 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 
 ## Läs mer om forskningen
 
+#### [Roediger & Karpicke (2006). Test-enhanced learning: Taking memory tests improves long-term retention](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+
+Studien som exemplet från forskningen bygger på. Studenter som övade på att återkalla en text mindes mer en vecka senare än studenter som läste texten igen.
+
 #### [Agarwal, Nunes & Blunt (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms](https://doi.org/10.1007/s10648-021-09595-9)
 
 En översikt av omkring 50 experiment i riktiga klassrum. Minnesåterkallning gav nästan alltid bättre resultat.
@@ -168,6 +172,10 @@ En översikt om skillnaden mellan hur det går under övningen och vad du faktis
 #### [Bjork & Bjork (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf)
 
 En lättläst text om önskvärda svårigheter, skriven för studenter.
+
+#### [Carpenter, Pan & Butler (2022). The science of effective learning with spacing and retrieval practice](https://doi.org/10.1038/s44159-022-00089-1)
+
+En översikt om minnesåterkallning och fördelad övning, och om varför de två strategierna inte används så ofta som de skulle kunna.
 
 ## Användbara resurser
 
