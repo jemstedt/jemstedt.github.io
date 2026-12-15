@@ -23,7 +23,7 @@ När du bedömer hur väl du kan något utgår du ofta från hur lätt du först
 
 Du vet troligen både att du glömmer och att du lär dig mer när du övar. Men den kunskapen följer inte alltid med av sig själv när du bedömer vad du kan. Det kan därför hjälpa att uttryckligen fråga dig själv: Hur mycket av det här kommer jag att kunna förklara om en vecka, om jag inte går tillbaka till det?
 
-Glömska betyder att du inte längre kommer ihåg något som du tidigare kunde komma ihåg, till exempel vad ett begrepp betyder eller hur ett resonemang hänger ihop. Det kan gå snabbt, särskilt de första dagarna efter att du har lärt dig något. Men kunskapen är sällan helt borta. När du går tillbaka till ett kapitel du har läst förut brukar du förstå det snabbare än första gången. Lite glömska gör dessutom att du lär dig mer när du repeterar. När du inte direkt kommer ihåg vad ett begrepp betyder behöver du tänka efter, och då går du igenom det du kan om ämnet. Det är de tankarna som stärker kunskapen i minnet, så länge du till slut kommer ihåg svaret.
+Glömska betyder att du inte längre lyckas med något som du tidigare klarade, till exempel att förklara vad ett begrepp betyder eller hur ett resonemang hänger ihop. Det kan gå snabbt, särskilt de första dagarna efter att du har lärt dig något. Men kunskapen är sällan helt borta. När du går tillbaka till ett kapitel du har läst förut brukar du förstå det snabbare än första gången. Lite glömska gör dessutom att du lär dig mer när du repeterar. När du inte direkt kan förklara vad ett begrepp betyder behöver du tänka efter, och då går du igenom det du kan om ämnet. Det är de tankarna som stärker kunskapen i minnet, så länge du till slut lyckas förklara begreppet.
 
 ```{=html}
 <!--
@@ -68,7 +68,7 @@ Du har läst en svår text en gång och förstår bara en del av den. Tentan är
 
 ## Hur vet du vad du kan?
 
-Direkt efter att du har pluggat kommer du ihåg det mesta, eftersom du nyss läste det. Därför är det svårt att skilja på det du kommer att minnas och det du kommer att glömma. Om du väntar en stund, lägger undan boken och anteckningarna och sedan försöker svara på frågor om innehållet, får du ofta en bättre bild av vad du kan. Det viktiga är att du bara ser frågan och måste komma ihåg svaret själv. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv.
+Direkt efter att du har pluggat kan du ofta förklara det mesta, eftersom du nyss läste det. Därför är det svårt att skilja på det du kommer att minnas och det du kommer att glömma. Om du väntar en stund, lägger undan boken och anteckningarna och sedan försöker svara på frågor om innehållet, får du ofta en bättre bild av vad du kan. Det viktiga är att du bara ser frågan och själv måste formulera svaret. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv.
 
 Även det du kan i dag kan du ha glömt till tentan. Att du har svarat rätt på en fråga en gång betyder alltså inte att du är klar med den. Gå tillbaka till innehållet efter några dagar, även till det du redan kan. I lektionerna om [minnesåterkallning](retrieval_practice.qmd) och [fördelad övning](distributed_practice.qmd) får du lära dig mer om hur du kan göra.
 
@@ -77,7 +77,7 @@ Du har läst ett avsnitt och vill veta vilka begrepp du behöver öva mer på. H
 
 - Vänta en stund, lägg undan texten och försök sedan förklara begreppen.
 
-  När du väntar en stund har du inte texten lika färskt i minnet, och när texten är undanlagd måste du komma ihåg förklaringen själv. Då märker du vilka begrepp du kan förklara och vilka du inte kan. Öva mer på dem du inte kunde förklara, och kontrollera i texten vad du missade.
+  När du väntar en stund har du inte texten lika färskt i minnet, och när texten är undanlagd måste du formulera förklaringen själv. Då märker du vilka begrepp du kan förklara och vilka du inte kan. Öva mer på dem du inte kunde förklara, och kontrollera i texten vad du missade.
 
 - Läs igenom begreppen direkt och se vilka du känner igen.
 
@@ -93,7 +93,7 @@ Du övar med frågekort och har svarat rätt på ett av korten en gång. Vad gö
 
 - Behåller det och övar på det igen om några dagar.
 
-  Att du kan svaret nu betyder inte att du kan det om en vecka. Om du övar på kortet igen efter några dagar har du hunnit glömma lite, och då behöver du tänka efter för att komma ihåg svaret. Det är de tankarna som stärker kunskapen i minnet.
+  Att du kan svaret nu betyder inte att du kan det om en vecka. Om du övar på kortet igen efter några dagar har du hunnit glömma lite, och då behöver du tänka efter för att lyckas svara. Det är de tankarna som stärker kunskapen i minnet.
 
 - Lägger det åt sidan, eftersom du redan kan svaret på frågan.
 
@@ -101,7 +101,7 @@ Du övar med frågekort och har svarat rätt på ett av korten en gång. Vad gö
 
 - Lägger det åt sidan och tar fram det igen kvällen före tentan.
 
-  Kvällen före tentan kan du ha glömt så mycket att du inte längre kommer ihåg svaret. Då lär du dig inte så mycket av att försöka. Öva på kortet igen efter några dagar, medan du fortfarande kan komma ihåg svaret.
+  Kvällen före tentan kan du ha glömt så mycket att du inte längre lyckas svara. Då lär du dig inte så mycket av att försöka. Öva på kortet igen efter några dagar, medan du fortfarande lyckas svara på det.
 :::
 
 ## Ett exempel från forskningen
@@ -144,7 +144,7 @@ Studenterna i studien trodde att de skulle minnas lika mycket oavsett när teste
 Varför kan det kännas som att det du kan nu är det du kommer att kunna på tentan? Skriv ditt svar och jämför sedan med exempelsvaret.
 
 ::: exempelsvar
-När jag precis har pluggat kommer jag ihåg det mesta, eftersom jag nyss läste det. Jag bedömer vad jag kan utifrån hur väl jag förstår och känner igen innehållet just nu, och då tar jag inte med att jag glömmer det jag inte går tillbaka till, eller att jag lär mig mer av det jag övar på. Om jag i stället väntar en stund, lägger undan boken och försöker svara på frågor om innehållet ser jag bättre vad jag faktiskt kan. Och även det jag kan nu behöver jag gå tillbaka till efter några dagar.
+När jag precis har pluggat kan jag ofta förklara det mesta, eftersom jag nyss läste det. Jag bedömer vad jag kan utifrån hur väl jag förstår och känner igen innehållet just nu, och då tar jag inte med att jag glömmer det jag inte går tillbaka till, eller att jag lär mig mer av det jag övar på. Om jag i stället väntar en stund, lägger undan boken och försöker svara på frågor om innehållet ser jag bättre vad jag faktiskt kan. Och även det jag kan nu behöver jag gå tillbaka till efter några dagar.
 :::
 ::::
 
@@ -174,7 +174,7 @@ En översikt om vad människor tror om sitt eget lärande, och om varför känsl
 
 #### [Rhodes & Tauber (2011). The influence of delaying judgments of learning on metacognitive accuracy: A meta-analytic review](https://doi.org/10.1037/a0021705)
 
-En sammanställning av studier som visar att det blir lättare att bedöma vad du kan om du väntar en stund och försöker komma ihåg svaret själv.
+En sammanställning av studier som visar att det blir lättare att bedöma vad du kan om du väntar en stund och försöker svara själv.
 
 #### [Soderstrom & Bjork (2015). Learning versus performance: An integrative review](https://doi.org/10.1177/1745691615569000)
 
