@@ -50,19 +50,19 @@ Hur planen är formulerad spelar roll. Det kan kännas naturligt att planera att
 NÄR–DÅ-planer är ändå ingen mirakelmetod. De fungerar troligen bäst när målet är viktigt för dig, när situationen är tydlig och när handlingen är konkret.
 
 ::: mcq
-Du märker att du ofta tittar på telefonen när den plingar under ett pluggpass. Vilken plan är bäst?
+Du märker att du ofta tappar fokus under ett pluggpass när du kommer att tänka på något annat du måste göra. Vilken plan är bäst?
 
-- ”NÄR telefonen plingar, DÅ låter jag den vara och läser vidare.”
+- ”NÄR jag kommer att tänka på något annat jag måste göra, DÅ skriver jag ned det på en lapp och läser vidare.”
 
-  Planen säger vad du ska göra med det som stör, nämligen låta det vara. Då behöver du inte bestämma dig på nytt varje gång telefonen plingar, och du tänker mindre på den.
+  Planen säger vad du ska göra med det som stör, nämligen skriva ned det och låta det vara. Då behöver du inte bestämma dig på nytt varje gång, och du tänker mindre på det.
 
-- ”NÄR telefonen plingar, DÅ anstränger jag mig ännu mer med uppgiften.”
+- ”NÄR jag kommer att tänka på något annat jag måste göra, DÅ anstränger jag mig ännu mer med uppgiften.”
 
-  Det låter bra, och det kan kännas som att det är just mer ansträngning som behövs. Men planen säger inte vad du ska göra med telefonen, och den kan göra att du tänker ännu mer på det som stör. Planera hellre att låta telefonen vara.
+  Det låter bra, och det kan kännas som att det är just mer ansträngning som behövs. Men planen säger inte vad du ska göra med det du kom att tänka på, och den kan göra att du tänker ännu mer på det som stör. Planera hellre att skriva ned det och låta det vara.
 
-- ”Jag ska försöka låta bli telefonen.”
+- ”Jag ska försöka låta bli att tänka på annat.”
 
-  Det är bra att du har bestämt dig, men det här är ett mål snarare än en plan. Det säger inte i vilken situation du ska göra något eller vad du ska göra då. Koppla hellre ihop situationen, att telefonen plingar, med en konkret handling.
+  Det är bra att du har bestämt dig, men det här är ett mål snarare än en plan. Det säger inte i vilken situation du ska göra något eller vad du ska göra då. Koppla hellre ihop situationen, att du kommer att tänka på något annat, med en konkret handling.
 :::
 
 ## Ett exempel från forskningen
@@ -121,7 +121,7 @@ Välj något du behöver göra den här veckan, till exempel att börja på en i
 Tänk nu på vad som brukar hindra dig när du pluggar. Skriv hindret i rutan NÄR och vad du ska göra när det dyker upp i rutan DÅ.
 
 ::: exempelplan
-**NÄR** jag får lust att ta upp telefonen, **DÅ** lägger jag den i väskan och läser vidare.
+**NÄR** jag kommer till ett stycke som jag inte förstår, **DÅ** markerar jag det, läser vidare och går tillbaka till det när jag har läst klart avsnittet.
 :::
 ::::
 

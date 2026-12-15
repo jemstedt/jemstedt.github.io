@@ -37,11 +37,11 @@ Det gäller både goda och dåliga vanor. En vana fortsätter ofta även när de
 ```
 
 ::: mcq
-A tar ofta upp telefonen och börjar scrolla så fort hen sätter sig för att plugga, trots att hen har bestämt sig för att låta bli. Vad är den troligaste förklaringen?
+A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för att plugga, trots att hen har bestämt sig för att börja direkt. Vad är den troligaste förklaringen?
 
-- Att sätta sig för att plugga har blivit en situation som sätter igång vanan att ta upp telefonen.
+- Att sätta sig för att plugga har blivit en situation som sätter igång vanan att öppna mejlen och nyhetssajterna.
 
-  Det kan kännas som att det handlar om dålig viljestyrka. Men när A har tagit upp telefonen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att lägga telefonen i ett annat rum.
+  Det kan kännas som att det handlar om dålig viljestyrka. Men när A har öppnat mejlen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att stänga webbläsaren och bara ha kursmaterialet öppet.
 
 - A har för dålig viljestyrka och behöver skärpa sig.
 
@@ -49,7 +49,7 @@ A tar ofta upp telefonen och börjar scrolla så fort hen sätter sig för att p
 
 - A vill egentligen inte plugga.
 
-  A kan vilja plugga och ändå ta upp telefonen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
+  A kan vilja plugga och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
 :::
 
 ## Skapa en ny god vana
@@ -179,11 +179,11 @@ Det är lättare att följa en plan om du i förväg har bestämt när du ska ge
 Tänk nu på en vana som brukar komma i vägen för dina studier eller din sömn. Skriv vanan i den första rutan och vad som brukar sätta igång den i den andra. I den sista rutan skriver du hur du ska ändra situationen så att vanan inte sätts igång, eller så att den blir svårare att genomföra.
 
 ::: exempelplan
-**VANAN:** ”Jag scrollar på telefonen i sängen innan jag ska sova.”
+**VANAN:** ”Jag sätter på en serie så fort jag kommer hem, i stället för att plugga.”
 
-**SÄTTS IGÅNG AV:** ”Telefonen ligger på laddning bredvid sängen.”
+**SÄTTS IGÅNG AV:** ”Jag sätter mig i soffan och fjärrkontrollen ligger på bordet.”
 
-**SÅ ÄNDRAR JAG SITUATIONEN:** ”Jag laddar telefonen i köket och lägger en bok på kudden.”
+**SÅ ÄNDRAR JAG SITUATIONEN:** ”Jag går direkt till skrivbordet när jag kommer hem och lägger fjärrkontrollen i en låda.”
 :::
 ::::
 
@@ -193,9 +193,9 @@ Tänk nu på en vana som brukar komma i vägen för dina studier eller din sömn
 
 En översikt av hur vanor fungerar och hur forskningen om vanor kan användas för studier, teknikvanor och sömn.
 
-#### [Fiorella (2027). Applying the psychology of habit: Using daily tracking to support beneficial habits](https://doi.org/10.1177/00986283261425248)
+#### [Fiorella (2026). Applying the psychology of habit: Using daily tracking to support beneficial habits](https://doi.org/10.1177/00986283261425248)
 
-En tidigare studie från samma kurs, med en beskrivning av hur studenterna arbetade med sina vanor.
+En annan studie från samma kurs, med en beskrivning av hur studenterna arbetade med sina vanor.
 
 ## Användbara resurser
 
