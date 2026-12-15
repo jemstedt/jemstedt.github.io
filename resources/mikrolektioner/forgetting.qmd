@@ -11,7 +11,7 @@ image: bilder/forgetting_kort.svg
 
 ![](bilder/forgetting_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för glömska: ett timglas."}
 
-När du precis har läst ett kapitel eller varit på en föreläsning känns innehållet ofta tydligt och lätt att få fram. Då kan det vara lätt att utgå från att det kommer att vara ungefär likadant när det är dags för tentan, som om minnet står still. Men minnet förändras ofta mer än det känns som. Det du inte går tillbaka till kan du glömma snabbare än du tror, och det du övar mer på kan du lära dig bättre än du tror. Om du utgår från att det du kan nu är det du kommer att kunna sen, kan det vara lätt att sluta plugga för tidigt och att planera in för lite repetition.
+När du precis har läst ett kapitel eller varit på en föreläsning känns innehållet ofta tydligt och lätt att få fram. Vi människor har en tendens att utgå från att hur det är nu också är representativt för hur det kommer att vara vid ett senare tillfälle, till exempel på tentan. Men minnet förändras ofta mer än det känns som. Det du inte går tillbaka till kan du glömma snabbare än du tror, och det du övar mer på kan du lära dig bättre än du tror. Om du utgår från att det du kan nu är det du kommer att kunna sen, kan det vara lätt att sluta plugga för tidigt och att planera in för lite repetition.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -19,7 +19,7 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 
 ## Varför kan det kännas som att minnet står still?
 
-När du bedömer hur väl du kan något utgår du ofta från hur lätt det känns just nu. Det du nyss har läst känns tydligt, och det som är svårt känns svårt. Men känslan säger inte så mycket om vad som händer med minnet efter det. Den kan kännas ungefär likadan oavsett om tentan är i morgon eller om en månad, och oavsett om du ska gå tillbaka till innehållet igen eller inte.
+När du bedömer hur väl du kan något utgår du ofta från hur lätt det känns just nu, och tar för givet att det kommer att kännas ungefär likadant senare. Det du nyss har läst känns tydligt, och det som är svårt känns svårt. Men känslan säger inte så mycket om vad som händer med minnet efter det. Den kan kännas ungefär likadan oavsett om tentan är i morgon eller om en månad, och oavsett om du ska gå tillbaka till innehållet igen eller inte.
 
 Du vet troligen både att du glömmer och att du lär dig mer när du övar. Men den kunskapen följer inte alltid med av sig själv när du bedömer vad du kan. Det kan därför hjälpa att uttryckligen fråga dig själv: Hur mycket av det här kommer jag att minnas om en vecka, om jag inte går tillbaka till det?
 
