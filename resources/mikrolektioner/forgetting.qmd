@@ -11,7 +11,7 @@ image: bilder/forgetting_kort.svg
 
 ![](bilder/forgetting_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för glömska: ett timglas."}
 
-När du precis har läst ett kapitel eller varit på en föreläsning känner du ofta igen begreppen, kan följa resonemangen och kan kanske svara på frågor om innehållet. Vi människor har en tendens att utgå från att hur det är nu också är representativt för hur det kommer att vara vid ett senare tillfälle, till exempel på tentan. Men det du kan svara på och förklara förändras ofta mer över tid än du räknar med. Det du inte går tillbaka till kan du glömma snabbare än du tror, och det du övar mer på kan du lära dig bättre än du tror. Om du utgår från att det du kan i dag är det du kommer att kunna på tentan, kan det vara lätt att sluta plugga för tidigt och att planera in för lite repetition.
+När du precis har läst ett kapitel eller varit på en föreläsning känner du ofta igen begreppen, kan följa resonemangen och kan kanske svara på frågor om innehållet. Vi människor har en tendens att utgå från att hur det är nu också är representativt för hur det kommer att vara vid ett senare tillfälle, till exempel på tentan. Men minnet förändras ofta mer än du tror. Det du inte går tillbaka till kan du glömma snabbare än du tror, och det du övar mer på kan du lära dig bättre än du tror. Om du utgår från att det du kan i dag är det du kommer att kunna på tentan, kan det vara lätt att sluta plugga för tidigt och att planera in för lite repetition.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
