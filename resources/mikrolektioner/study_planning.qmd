@@ -235,6 +235,14 @@ En sammanställning av omkring 160 studier. Tidsplanering hänger ihop med någo
 
 En enkätstudie med 732 svenska universitetsstudenter om hur vanligt det är att skjuta upp saker, och när det blir ett problem som behöver stöd.
 
+#### [Morisano m.fl. (2010). Setting, elaborating, and reflecting on personal goals improves academic performance](https://doi.org/10.1037/a0018478)
+
+En studie där universitetsstudenter med svaga studieresultat gjorde en skrivövning om sina mål. Efter övningen fick de bättre betyg än studenter som gjorde en liknande övning utan mål.
+
+#### [Locke & Latham (2002). Building a practically useful theory of goal setting and task motivation](https://doi.org/10.1037/0003-066X.57.9.705)
+
+En översikt av forskningen om mål, och om när tydliga mål hjälper.
+
 ## Användbara resurser
 
 #### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
