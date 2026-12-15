@@ -32,20 +32,6 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 -->
 ```
 
-## Hur håller du koll på ditt eget lärande?
-
-::::: kortgrid
-:::: kort
-![](mikrolektioner/bilder/forgetting_kort.svg){fig-alt="Symbolen för glömska"}
-
-::: kortinnehall
-[**Räkna med att du glömmer**](mikrolektioner/forgetting.qmd){.stretched-link}
-
-Direkt efter att du har pluggat kan det verka som att du kommer att kunna lika mycket på tentan. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
-:::
-::::
-:::::
-
 ## Vad kan du göra för att inte glömma det du lär dig?
 
 ::::::: kortgrid
@@ -100,6 +86,20 @@ Att ha bestämt sig för att plugga är inte samma sak som att faktiskt göra de
 [**Att skapa och förändra vanor**](mikrolektioner/habits.qmd){.stretched-link}
 
 Det du gör ofta i samma situation blir med tiden en vana, både det du vill göra och det du helst vill sluta med. Här får du lära dig hur du kan skapa nya goda vanor och förändra dåliga.
+:::
+::::
+:::::
+
+## Ännu okategoriserade
+
+::::: kortgrid
+:::: kort
+![](mikrolektioner/bilder/forgetting_kort.svg){fig-alt="Symbolen för glömska"}
+
+::: kortinnehall
+[**Räkna med att du glömmer**](mikrolektioner/forgetting.qmd){.stretched-link}
+
+Direkt efter att du har pluggat kan det verka som att du kommer att kunna lika mycket på tentan. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
 :::
 ::::
 :::::
