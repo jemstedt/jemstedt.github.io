@@ -11,7 +11,7 @@ image: bilder/planering_kort.svg
 
 ![](bilder/planering_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att sätta ett delmål: två flaggor längs en prickad väg som leder fram till en måltavla."}
 
-När en tenta eller en inlämning ligger flera veckor bort känns det ofta som att det finns gott om tid. Uppgiften verkar inte så stor, och det känns rimligt att vänta lite med att börja. Men det tar ofta längre tid än du tror, och när det sedan är dags hopar sig arbetet. Då blir studierna mer stressiga, och det blir svårare att lära sig det som kursen tar upp. Med en plan, och med mål och delmål, blir det tydligare vad du ska göra och när, och lättare att komma igång.
+När en tenta eller en inlämning ligger flera veckor bort känns det ofta som att det finns gott om tid. Uppgiften verkar inte så stor, och det känns rimligt att vänta lite med att börja. Men det tar ofta längre tid än du tror, och när det sedan är dags blir det mycket på en gång. Då blir studierna mer stressiga, och det blir svårare att lära sig det som kursen tar upp. Med en plan, och med mål och delmål, blir det tydligare vad du ska göra och när, och lättare att komma igång.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -61,7 +61,7 @@ När du planerar dina studier kan du bestämma flera saker i förväg:
 - **Vad** ska du göra, till exempel läsa ett kapitel, lära dig begrepp eller skriva på en uppsats?
 - **Hur** ska du göra det, till exempel med vilken studiestrategi?
 
-Alla delarna kan brista. Du kan ha bestämt vad du ska göra men inte när, eller veta när du ska plugga men inte vad du ska göra då. Ju fler av delarna du har bestämt, desto mindre behöver du fundera på när det väl är dags att börja.
+Ofta saknas någon av delarna. Du kan ha bestämt vad du ska göra men inte när, eller veta när du ska plugga men inte vad du ska göra då. Ju fler av delarna du har bestämt, desto mindre behöver du fundera på när det väl är dags att börja.
 
 Det finns inget sätt att planera som passar alla. Prova dig fram och se vad som fungerar för dig.
 
@@ -116,7 +116,7 @@ Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
 
 Ett stort slutmål, som att klara en tenta om några veckor, kan kännas långt bort, och det kan vara svårt att veta var du ska börja. Dela då upp det i mindre delmål. Ett delmål är ett mindre steg på vägen mot slutmålet. Delmålen gör det tydligt vad du ska göra just nu, och du ser att du kommer framåt.
 
-Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.
+Ett sätt att hitta delmålen är att planera baklänges. Börja med slutmålet och fråga dig: vad måste jag kunna innan dess? Kursplanen, där det står vad du ska kunna efter kursen och hur kursen examineras, och gamla tentor från tidigare år kan hjälpa dig att se vad slutmålet kräver. Gå sedan bakåt vecka för vecka, tills du vet vad du ska göra den här veckan.
 
 När du planerar framlänges från i dag är det lätt att fastna i det som ligger närmast. När du i stället utgår från slutmålet ser du tydligare vilka steg som behövs och i vilken ordning. Studenter som planerar baklänges inför en stor tenta följer ofta sin plan bättre och känner sig mindre stressade av tiden. För enkla mål med få steg spelar det däremot inte så stor roll hur du planerar.
 
@@ -129,9 +129,9 @@ När du planerar framlänges från i dag är det lätt att fastna i det som ligg
 | Vecka 2 | ”Förklara de viktigaste begreppen i kapitel 1–5 utan att titta i boken.” |
 | Vecka 3 | ”Läs kapitel 6–8.” |
 | Vecka 3 | ”Svara på övningsfrågorna till kapitel 1–8 från minnet.” |
-| Vecka 4 | ”Skriv en gammal tenta på tid utan att titta i boken.” |
+| Vecka 4 | ”Skriv en gammal tenta med samma tid som på den riktiga tentan, utan att titta i boken.” |
 | Vecka 4 | ”Repetera det du missade på den gamla tentan.” |
-| **Slutmål (vecka 5)** | **”Klara salstentan, som tar upp kapitel 1–8 och föreläsningarna.”** |
+| **Slutmål (vecka 5)** | **”Klara tentan, som tar upp kapitel 1–8 och föreläsningarna.”** |
 
 Delmålen gör det också lättare att se om tiden räcker. När du uppskattar tiden för varje del för sig ser du tydligare allt som behöver göras, och då räknar du oftare med en mer realistisk tid än om du uppskattar hela uppgiften på en gång. Eftersom det ofta tar längre tid än du tror kan det ändå löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.
 
@@ -169,22 +169,6 @@ Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
   En vecka kan vara för kort tid för att hinna med allt, och då blir det svårt att sprida ut övningen. Planera hellre tidigt, så kan du dela upp arbetet i delmål och komma tillbaka till innehållet flera gånger innan tentan.
 :::
 
-::: mcq
-När gör det störst skillnad att planera baklänges i stället för framlänges?
-
-- När målet är stort och har många steg, eftersom stegen då är svåra att se från i dag.
-
-  När vägen till målet är lång är det lätt att fastna i det som ligger närmast och missa det som behövs längre fram. Om du utgår från slutmålet blir det tydligare vilka steg som behövs och i vilken ordning.
-
-- När målet är litet och enkelt, eftersom det då går snabbt att planera alla steg.
-
-  Det går snabbt att planera ett litet mål, men när målet bara har några få steg ser du dem ändå tydligt. Då spelar det inte så stor roll om du planerar baklänges eller framlänges. Spara baklängesplaneringen till större mål.
-
-- Det gör lika stor skillnad oavsett hur stort målet är, eftersom metoden är densamma.
-
-  Det kan kännas rimligt att ett bra sätt att planera alltid fungerar lika bra. Men för enkla mål med få steg är stegen redan tydliga, och då spelar det inte så stor roll hur du planerar. Det är när vägen till målet är lång som det hjälper att börja från slutet.
-:::
-
 ## Ett exempel från forskningen
 
 ```{=html}
@@ -207,7 +191,7 @@ I en klassisk studie fick studenter i psykologi som skrev sitt examensarbete upp
 Välj något du ska göra de närmaste veckorna, till exempel en tenta, en inlämning eller en del av en kurs. Skriv först slutmålet: vad ska du kunna eller ha gjort, och när? Planera sedan baklänges. Vad behöver du ha gjort strax innan slutmålet, och vad behöver du ha gjort innan dess? Delmål 1 blir då det du ska göra först.
 
 ::: exempelplan
-**SLUTMÅL:** ”Klara tentan i kursens första del om fyra veckor.”
+**SLUTMÅL:** ”Klara tentan i kursens första del om fem veckor.”
 
 **DELMÅL 3:** ”Vecka 3–4: Klara blandade övningsfrågor från hela kursdelen utan att titta i boken.”
 

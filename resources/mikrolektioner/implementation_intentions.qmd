@@ -11,7 +11,7 @@ image: bilder/implementation_intentions_kort.svg
 
 ![](bilder/implementation_intentions_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att sätta ett mål: en pil som träffar mitten av en måltavla."}
 
-När du har bestämt dig för att plugga mer känns det ofta som att det viktigaste är gjort. Men när det väl är dags kommer något annat emellan, eller så blir det aldrig av att börja. Att ha bestämt sig för något är inte samma sak som att faktiskt göra det. Ett enkelt sätt att minska glappet är att i förväg bestämma när, var och hur du ska göra det.
+När du har bestämt dig för att plugga mer känns det ofta som att det viktigaste är gjort. Men när det väl är dags kommer något annat emellan, eller så blir det aldrig av att börja. Att ha bestämt sig för något är inte samma sak som att faktiskt göra det. Ett enkelt sätt att se till att det blir av är att i förväg bestämma när, var och hur du ska göra det.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -43,9 +43,9 @@ Vilken av de här planerna gör det lättast att komma igång?
 
 ## Planera för hinder
 
-NÄR–DÅ-planer kan också hjälpa dig att hantera sådant som brukar komma emellan. Tänk efter vad som brukar hindra dig, till exempel telefonen, en kompis som hör av sig eller en känsla av att uppgiften är för svår. Bestäm sedan vad du ska göra när det händer: **NÄR** jag får lust att ta upp telefonen, **DÅ** lägger jag den i väskan och läser vidare.
+NÄR–DÅ-planer kan också hjälpa dig att hantera sådant som brukar komma emellan. Tänk efter vad som brukar hindra dig, till exempel telefonen, en kompis som hör av sig eller en känsla av att uppgiften är för svår. Bestäm sedan vad du ska göra när det händer: **NÄR** en kompis skriver till mig under pluggpasset, **DÅ** svarar jag först när passet är slut.
 
-Hur planen är formulerad spelar roll. Det kan kännas naturligt att planera att anstränga dig ännu mer när något stör. Men en sådan plan säger inte vad du ska göra med det som stör, och den kan till och med göra att du tänker mer på det. Det fungerar ofta bättre att planera att strunta i det som stör, till exempel: **NÄR** någon börjar prata i läsesalen, **DÅ** struntar jag i det och läser vidare.
+Hur planen är formulerad spelar roll. Det kan kännas naturligt att planera att anstränga dig ännu mer när något stör. Men en sådan plan säger inte vad du ska göra med det som stör, och den kan till och med göra att du tänker mer på det, eftersom planen hela tiden påminner dig om det som stör. Det fungerar ofta bättre att planera att strunta i det som stör, till exempel: **NÄR** någon börjar prata i biblioteket, **DÅ** struntar jag i det och läser vidare.
 
 NÄR–DÅ-planer är ändå ingen mirakelmetod. De fungerar troligen bäst när målet är viktigt för dig, när situationen är tydlig och när handlingen är konkret.
 
@@ -75,7 +75,7 @@ Du märker att du ofta tappar fokus under ett pluggpass när du kommer att tänk
 -->
 ```
 
-I en amerikansk studie fick studenter anmäla sig till ett andra experiment, som de fick extrapoäng för att delta i. Alla anmälde sig till en tid. Hälften av studenterna fick dessutom göra en plan för exakt när och hur de skulle ta sig dit. Bland dem som gjorde en sådan plan kom 62 procent till experimentet. Bland dem som inte gjorde det kom bara 18 procent. Planen hjälpte både studenter som brukade skjuta upp saker och studenter som inte brukade göra det.
+I en amerikansk studie fick studenter anmäla sig till ett andra experiment, som gav dem lite extra poäng i kursen. Alla anmälde sig till en tid. Hälften av studenterna fick dessutom göra en plan för exakt när och hur de skulle ta sig dit. Bland dem som gjorde en sådan plan kom 62 procent till experimentet. Bland dem som inte gjorde det kom bara 18 procent. Planen hjälpte både studenter som brukade skjuta upp saker och studenter som inte brukade göra det.
 
 ::: {.callout-note appearance="simple"}
 **Studien:** Owens, S. G., Bowman, C. G., & Dill, C. A. (2008). [Overcoming procrastination: The effect of implementation intentions](https://doi.org/10.1111/j.1559-1816.2007.00309.x). *Journal of Applied Social Psychology, 38*(2), 366–384.
