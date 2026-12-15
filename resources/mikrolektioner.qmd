@@ -32,6 +32,20 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 -->
 ```
 
+## Hur håller du koll på ditt eget lärande?
+
+::::: kortgrid
+:::: kort
+![](mikrolektioner/bilder/forgetting_kort.svg){fig-alt="Symbolen för glömska"}
+
+::: kortinnehall
+[**Räkna med att du glömmer**](mikrolektioner/forgetting.qmd){.stretched-link}
+
+Direkt efter att du har pluggat kan det kännas som att du kommer att kunna det lika bra på tentan. Här får du lära dig varför minnet ofta förändras mer än det känns som, och hur du kan ta reda på vad du faktiskt kan.
+:::
+::::
+:::::
+
 ## Vad kan du göra för att inte glömma det du lär dig?
 
 ::::::: kortgrid

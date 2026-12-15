@@ -1,0 +1,199 @@
+---
+title: "Varför glömmer du mer än du tror?"
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+body-classes: mikrolektion
+image: bilder/forgetting_kort.svg
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+![](bilder/forgetting_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för glömska: ett timglas."}
+
+När du precis har läst ett kapitel eller varit på en föreläsning känns innehållet ofta tydligt och lätt att få fram. Vi människor har en tendens att utgå från att hur det är nu också är representativt för hur det kommer att vara vid ett senare tillfälle, till exempel på tentan. Men minnet förändras ofta mer än det känns som. Det du inte går tillbaka till kan du glömma snabbare än du tror, och det du övar mer på kan du lära dig bättre än du tror. Om du utgår från att det du kan nu är det du kommer att kunna sen, kan det vara lätt att sluta plugga för tidigt och att planera in för lite repetition.
+
+::: {.callout-note appearance="simple"}
+Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
+:::
+
+## Varför kan det kännas som att minnet står still?
+
+När du bedömer hur väl du kan något utgår du ofta från hur lätt det känns just nu, och tar för givet att det kommer att kännas ungefär likadant senare. Det du nyss har läst känns tydligt, och det som är svårt känns svårt. Men känslan säger inte så mycket om vad som händer med minnet efter det. Den kan kännas ungefär likadan oavsett om tentan är i morgon eller om en månad, och oavsett om du ska gå tillbaka till innehållet igen eller inte.
+
+Du vet troligen både att du glömmer och att du lär dig mer när du övar. Men den kunskapen följer inte alltid med av sig själv när du bedömer vad du kan. Det kan därför hjälpa att uttryckligen fråga dig själv: Hur mycket av det här kommer jag att minnas om en vecka, om jag inte går tillbaka till det?
+
+Glömska betyder att det blir svårare att få fram något ur minnet. Det kan gå snabbt, särskilt de första dagarna efter att du har lärt dig något. Men kunskapen är sällan helt borta, och när du går tillbaka kommer den ofta tillbaka lättare än första gången. Lite glömska gör dessutom att du lär dig mer när du repeterar. När du har glömt lite behöver du leta i minnet för att få fram kunskapen, och då går du igenom det du kan om ämnet. Det är de tankarna som stärker kunskapen i minnet, så länge du fortfarande lyckas få fram svaret.
+
+```{=html}
+<!--
+  Så skriver du en flervalsfråga:
+  Första stycket är frågan. Varje punkt i listan är ett alternativ.
+  I varje punkt är första stycket alternativet och andra stycket feedbacken.
+  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+-->
+```
+
+::: mcq
+Du har precis läst klart ett kapitel och allt känns tydligt. Tentan är om tre veckor. Hur mycket kommer du troligen att minnas av kapitlet då?
+
+- Troligen mindre än nu, om du inte går tillbaka till kapitlet innan dess.
+
+  Det är lätt att tro att det som känns tydligt nu kommer att kännas likadant senare. Men utan repetition glömmer du ofta en hel del, särskilt de första dagarna. Planera in tillfällen då du går tillbaka till kapitlet innan tentan.
+
+- Ungefär lika mycket som nu, eftersom innehållet känns så tydligt.
+
+  Känslan av att innehållet är tydligt säger mest hur det är just nu. Den tar inte med att du glömmer de kommande dagarna. Fråga dig själv hur mycket du kommer att minnas om en vecka, och planera in tid för att gå tillbaka till kapitlet.
+
+- Mer än nu, eftersom kunskapen hinner sätta sig i minnet med tiden.
+
+  Kunskapen blir inte starkare bara av att tiden går. Det är när du går tillbaka till innehållet och försöker få fram det som kunskapen stärks i minnet. Om du inte gör det glömmer du troligen en stor del.
+:::
+
+::: mcq
+Du har läst en svår text en gång och förstår bara en del av den. Tentan är om tre veckor. Vad gäller troligen?
+
+- Du kan troligen lära dig mer om du går tillbaka till texten flera gånger.
+
+  När något känns svårt nu är det lätt att tro att det kommer att förbli svårt. Men varje gång du går tillbaka till texten och försöker förklara den ur minnet lär du dig mer, ofta mer än du tror. Planera in flera tillfällen med tid emellan.
+
+- Det du inte förstod nu kommer du troligen inte att förstå senare heller.
+
+  Känslan av att något är svårt säger hur det är just nu, inte hur det blir efter mer övning. Om du går tillbaka till texten flera gånger lär du dig ofta mer än du tror. Ge inte upp efter första gången.
+
+- Det spelar inte så stor roll hur mycket mer du pluggar på texten.
+
+  Det är lätt att underskatta hur mycket mer övning ger, eftersom du bara känner hur det är just nu. Varje gång du går tillbaka till texten och försöker få fram innehållet ur minnet stärks kunskapen. Planera in flera tillfällen före tentan.
+:::
+
+## Hur vet du vad du kan?
+
+Direkt efter att du har pluggat är innehållet färskt, och då känns det mesta lätt. Därför är det svårt att skilja på det du kommer att minnas och det du kommer att glömma. Om du väntar en stund och sedan försöker få fram svaret utan att titta, får du ofta en bättre bild av vad du kan. Det viktiga är att du bara ser frågan och själv måste plocka fram svaret. Om svaret står framför dig känns det bekant, och då säger känslan inte så mycket.
+
+Även det du kan i dag kan du ha glömt till tentan. Att du har svarat rätt på en fråga en gång betyder alltså inte att du är klar med den. Gå tillbaka till innehållet efter några dagar, även till det du redan kan. I lektionerna om [minnesåterkallning](retrieval_practice.qmd) och [fördelad övning](distributed_practice.qmd) får du lära dig mer om hur du kan göra.
+
+::: mcq
+Du har läst ett avsnitt och vill veta vilka begrepp du behöver öva mer på. Hur gör du?
+
+- Vänta en stund och försök sedan förklara begreppen utan att titta.
+
+  När du väntar en stund är innehållet inte lika färskt, och när du inte tittar måste du själv få fram förklaringen. Då märker du tydligt vad du kan och vad du inte får fram. Öva mer på det du inte fick fram, och kontrollera i texten vad du missade.
+
+- Läs igenom begreppen direkt och känn efter vilka som känns bekanta.
+
+  Direkt efter att du har läst känns det mesta bekant, eftersom det är färskt. Då är det svårt att skilja på det du kommer att minnas och det du kommer att glömma. Vänta en stund och försök förklara begreppen utan att titta.
+
+- Titta på begreppen och deras förklaringar och bedöm vilka som verkar svåra.
+
+  När förklaringen står framför dig känns den ofta bekant och begriplig. Det säger inte så mycket om du kan få fram den själv. Titta bara på begreppen och försök förklara dem ur minnet.
+:::
+
+::: mcq
+Du övar med frågekort och har svarat rätt på ett av korten en gång. Vad gör du med kortet?
+
+- Behåller det och övar på det igen om några dagar.
+
+  Att du kan svaret nu betyder inte att du kan det om en vecka. Om du övar på kortet igen efter några dagar har du hunnit glömma lite, och då behöver du leta efter svaret. Det är de tankarna som stärker kunskapen i minnet.
+
+- Lägger det åt sidan, eftersom du redan kan svaret på frågan.
+
+  Det känns ofta som att du är klar med ett kort när du har svarat rätt en gång. Men det du kan i dag kan du ha glömt till tentan. Behåll kortet och öva på det igen efter några dagar.
+
+- Lägger det åt sidan och tar fram det igen kvällen före tentan.
+
+  Kvällen före tentan kan du ha glömt så mycket att du inte längre får fram svaret. Då ger försöket inte så mycket. Öva på kortet igen efter några dagar, medan du fortfarande kan få fram svaret.
+:::
+
+## Ett exempel från forskningen
+
+```{=html}
+<!--
+  Platshållare: här ska en video läggas in.
+  När videon finns, lägg den i mikrolektioner/video/ och lägg in en video-rad
+  likadan som i distributed_practice.qmd, men med den nya filen.
+-->
+```
+
+I en studie fick universitetsstudenter lära sig 60 ordpar. En del av orden i paren hörde ihop och andra inte. Studenterna delades in i tre grupper. En grupp fick veta att de skulle testas direkt, en grupp att de skulle testas nästa dag och en grupp att de skulle testas om en vecka. Efter varje ordpar fick studenterna uppskatta hur troligt det var att de skulle minnas det vid testet.
+
+Alla tre grupperna trodde att de skulle minnas ungefär hälften av ordparen. Gruppen som testades direkt mindes också ungefär hälften. Men gruppen som testades nästa dag mindes ungefär tre av tio, och gruppen som testades efter en vecka ungefär två av tio. Studenterna märkte tydligt skillnad på lätta och svåra ordpar, men när testet skulle komma påverkade inte vad de trodde. I ett senare experiment fick andra studenter i stället uppskatta hur mycket de skulle glömma. Då räknade de med glömska, men fortfarande med mindre än den som faktiskt skedde.
+
+::: {.callout-note appearance="simple"}
+**Studien:** Koriat, A., Bjork, R. A., Sheffer, L., & Bar, S. K. (2004). [Predicting one's own forgetting: The role of experience-based and theory-based processes](https://doi.org/10.1037/0096-3445.133.4.643). *Journal of Experimental Psychology: General, 133*(4), 643–656.
+:::
+
+::: mcq
+Studenterna i studien trodde att de skulle minnas lika mycket oavsett när testet kom. Vad är den troligaste förklaringen?
+
+- De utgick från hur lätt ordparen kändes just då, oavsett när testet skulle komma.
+
+  Medan studenterna lärde sig ordparen kändes en del lätta och andra svåra, och det märkte de tydligt. Men känslan just då säger inget om hur lång tid det är kvar till testet. När du bedömer vad du kan, fråga dig själv hur mycket du kommer att minnas när du faktiskt behöver kunskapen.
+
+- De visste inte om att människor glömmer det de har lärt sig efter en tid.
+
+  Studenterna visste troligen att människor glömmer. När de fick frågan om hur mycket de skulle glömma räknade de också med glömska. Men den kunskapen följde inte med av sig själv när de bedömde ordparen ett och ett.
+
+- De hade lärt sig ordparen så bra att de inte skulle glömma dem.
+
+  Grupperna som testades senare mindes betydligt mindre än gruppen som testades direkt. Studenterna glömde alltså mycket. Det var bara deras uppskattningar som inte tog med glömskan.
+:::
+
+## Förklara med egna ord
+
+:::: forklara
+Varför kan det kännas som att det du kan nu är det du kommer att kunna på tentan? Skriv ditt svar och jämför sedan med exempelsvaret.
+
+::: exempelsvar
+När jag precis har pluggat är innehållet färskt och lätt att få fram. Jag bedömer vad jag kan utifrån hur det känns just nu, och den känslan tar inte med att jag glömmer det jag inte går tillbaka till, eller att jag lär mig mer av det jag övar på. Om jag i stället väntar en stund och testar mig utan att titta ser jag bättre vad jag faktiskt kan. Och även det jag kan nu behöver jag gå tillbaka till efter några dagar.
+:::
+::::
+
+## Gör en plan
+
+:::: plan
+Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som återkommer ofta och som är lätt att känna igen, till exempel när du har läst klart ett avsnitt eller kommer hem från en föreläsning. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du hur du ska ta reda på vad du kan och när du ska gå tillbaka till innehållet. Var så konkret att du vet exakt hur du ska börja.
+
+::: exempelplan
+**NÄR** jag har läst klart ett avsnitt i kursboken, **DÅ** skriver jag tre frågor om avsnittet och svarar på dem utan att titta dagen efter.
+:::
+::::
+
+## Läs mer om forskningen
+
+#### [Kornell & Bjork (2009). A stability bias in human memory: Overestimating remembering and underestimating learning](https://doi.org/10.1037/a0017350)
+
+En serie experiment som visar att människor ofta tror att minnet kommer att förbli som det är nu. Både glömska och nyttan av att plugga mer underskattas.
+
+#### [Kornell & Bjork (2007). The promise and perils of self-regulated study](https://doi.org/10.3758/BF03194055)
+
+En text om hur studenter väljer vad de ska plugga på, och om varför det kan bli fel att sluta öva på det som känns färdigt.
+
+#### [Bjork, Dunlosky & Kornell (2013). Self-regulated learning: Beliefs, techniques, and illusions](https://doi.org/10.1146/annurev-psych-113011-143823)
+
+En översikt om vad människor tror om sitt eget lärande, och om varför känslan av att kunna något ofta stämmer dåligt med vad som faktiskt fastnar.
+
+#### [Rhodes & Tauber (2011). The influence of delaying judgments of learning on metacognitive accuracy: A meta-analytic review](https://doi.org/10.1037/a0021705)
+
+En sammanställning av studier som visar att det blir lättare att bedöma vad du kan om du väntar en stund och försöker få fram svaret själv.
+
+#### [Soderstrom & Bjork (2015). Learning versus performance: An integrative review](https://doi.org/10.1177/1745691615569000)
+
+En översikt om skillnaden mellan hur det går under övningen och vad du faktiskt lär dig på sikt.
+
+## Användbara resurser
+
+#### [Svara och förklara med det du har i minnet](retrieval_practice.qmd)
+
+En mikrolektion om hur du kan öva genom att försöka minnas, och samtidigt se vad du faktiskt kan.
+
+#### [Öva flera gånger, med tid emellan](distributed_practice.qmd)
+
+En mikrolektion om hur du kan sprida ut övningen så att lite glömska hjälper dig att lära dig mer.
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
+------------------------------------------------------------------------
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
