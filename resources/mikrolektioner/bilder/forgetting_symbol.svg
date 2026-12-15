@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>Glömska</title>
+  <!-- Axlar -->
+  <path d="M3 3V21H21" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Streckad linje: det du tror att du kommer att minnas -->
+  <path d="M6 6C10 6.4 14.5 7.2 20 8" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 1.8"/>
+  <!-- Heldragen kurva: det du faktiskt minns -->
+  <path d="M6 6C7.5 13 11 16.6 20 17.6" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

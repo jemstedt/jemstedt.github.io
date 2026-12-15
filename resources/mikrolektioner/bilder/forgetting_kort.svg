@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="titel">
+  <title id="titel">Glömska</title>
+
+  <!-- Bakgrund i samma ton som de andra korten -->
+  <rect x="0" y="0" width="800" height="450" fill="#faebe5"/>
+
+  <!-- Symbolen för glömska (från forgetting_symbol.svg), centrerad och förstorad -->
+  <g transform="translate(400 225) scale(11) translate(-12 -12)">
+    <path d="M3 3V21H21" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M6 6C10 6.4 14.5 7.2 20 8" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 1.8"/>
+    <path d="M6 6C7.5 13 11 16.6 20 17.6" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

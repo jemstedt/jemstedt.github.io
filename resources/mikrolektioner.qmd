@@ -36,6 +36,16 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 
 ::::::: kortgrid
 :::: kort
+![](mikrolektioner/bilder/forgetting_kort.svg){fig-alt="Symbolen för glömska"}
+
+::: kortinnehall
+[**Räkna med att du glömmer**](mikrolektioner/forgetting.qmd){.stretched-link}
+
+Direkt efter att du har pluggat känns det ofta som att du kommer att minnas det mesta. Här får du lära dig varför du troligen glömmer mer än du tror och hur du kan ta reda på vad du faktiskt kan.
+:::
+::::
+
+:::: kort
 ![](mikrolektioner/bilder/fordelad_ovning_kort.svg){fig-alt="Symbolen för fördelad övning"}
 
 ::: kortinnehall
