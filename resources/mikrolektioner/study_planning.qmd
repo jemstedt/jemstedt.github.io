@@ -92,18 +92,18 @@ Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt d
 |   | Exempel |
 |-----------------------------------------------|------------------------|
 | **Ospecifikt mål** | ”Studera mer.” |
-| **Specifikt mål** | ”Senast onsdag ska jag kunna förklara de tio nyckelbegreppen i kapitel 1 utan att titta i boken.” |
+| **Specifikt mål** | ”Före seminariet på fredag ska jag ha läst artikeln och skrivit ner tre frågor att ta upp.” |
 
 ::: mcq
 Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
 
-- ”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta.”
+- ”Före seminariet på torsdag ska jag ha läst artikeln och skrivit ner två frågor.”
 
-  Målet säger både vad du ska kunna och när du ska kunna det. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att försöka förklara begreppen utan att titta.
+  Målet säger både vad du ska göra och när du ska vara klar. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att se om du har läst artikeln och har dina frågor nedskrivna.
 
-- ”Jag ska plugga mer på kapitel 3 den här veckan och läsa det flera gånger.”
+- ”Jag ska förbereda mig ordentligt inför seminariet och läsa artikeln noga.”
 
-  Målet säger vilket kapitel det handlar om, men inte vad du ska kunna. Hur mycket är ”mer”, och när är du klar? Gör målet mer specifikt, så blir det lättare att veta vad du ska göra och om du har nått det.
+  Målet säger vilket seminarium det handlar om, men inte vad du ska ha gjort. Hur mycket är ”ordentligt”, och när är du klar? Gör målet mer specifikt, så blir det lättare att veta vad du ska göra och om du har nått det.
 
 - ”Jag ska bli riktigt bra på hela kursen och verkligen förstå allt.”
 
