@@ -39,15 +39,15 @@ Det gäller både goda och dåliga vanor. En vana fortsätter ofta även när de
 ::: mcq
 A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för att plugga, trots att hen har bestämt sig för att börja direkt. Vad är den troligaste förklaringen?
 
-- Att sätta sig för att plugga har blivit en situation som sätter igång vanan att öppna mejlen och nyhetssajterna.
+- Att sätta sig vid datorn för att plugga har blivit en situation som sätter igång vanan.
 
   Det kan kännas som att det handlar om dålig viljestyrka. Men när A har öppnat mejlen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att stänga webbläsaren och bara ha kursmaterialet öppet.
 
-- A har för dålig viljestyrka och behöver skärpa sig.
+- A har för dålig viljestyrka och behöver skärpa sig för att kunna börja direkt.
 
   Det är lätt att tänka så. Men en vana sätts igång av situationen, inte av ett beslut, och då räcker det sällan att skärpa sig. Att stå emot gång på gång är krävande, särskilt när du är trött. Det fungerar ofta bättre att ändra situationen så att vanan inte sätts igång alls.
 
-- A vill egentligen inte plugga.
+- A vill egentligen inte plugga och letar efter något annat att göra i stället.
 
   A kan vilja plugga och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
 :::
@@ -57,40 +57,40 @@ A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för 
 Det tar tid och många upprepningar innan något blir en vana. Du kan göra det lättare för dig själv på flera sätt:
 
 1. **Välj något konkret och litet.** ”Plugga mer” är svårt att upprepa, men ”svara på några övningsfrågor efter varje föreläsning” går att göra varje gång.
-2. **Koppla det till en situation som återkommer.** Välj en tid, en plats eller något du redan brukar göra, till exempel: **NÄR** jag har ätit lunch, **DÅ** sätter jag mig vid samma bord i biblioteket och repeterar. Läs mer i lektionen om [NÄR–DÅ-planer](implementation_intentions.qmd).
+2. **Koppla det till en situation som återkommer.** Välj en tid, en plats eller något du redan brukar göra, till exempel: **NÄR** jag har ätit lunch, **DÅ** läser jag kurslitteraturen i en kvart. Läs mer i lektionen om [NÄR–DÅ-planer](implementation_intentions.qmd).
 3. **Gör det lätt att börja.** Förbered situationen i förväg, till exempel genom att lägga fram kursboken på skrivbordet kvällen innan. Ju mindre som står i vägen, desto lättare är det att komma igång.
 4. **Gör det trevligt.** En vana byggs lättare upp om den känns bra direkt, inte bara på sikt. Plugga på ett ställe du tycker om eller tillsammans med en kurskamrat, eller spara en podd du gillar till promenaden till biblioteket. Lägg också märke till känslan av att ha gjort det du bestämt.
 
 Räkna med att det kan ta flera veckor innan något känns automatiskt. Om du missar en dag gör det inte så mycket. Det viktiga är att du kommer tillbaka till vanan nästa gång situationen inträffar. Var extra uppmärksam på helger, lov och perioder när ditt schema ändras, eftersom vanor ofta störs när situationen ser annorlunda ut. Det kan också hjälpa att bocka av varje dag du har gjort det, så att du ser att det går framåt.
 
 ::: mcq
-Du vill börja repetera kurslitteraturen regelbundet. Vilken plan har störst chans att bli en vana?
+Du vill börja läsa kurslitteraturen regelbundet. Vilken plan har störst chans att bli en vana?
 
-- Repetera en kvart direkt efter lunch varje vardag, vid samma bord i biblioteket.
+- Läsa kurslitteraturen en kvart direkt efter lunch varje vardag.
 
-  Det kan kännas som att ett så kort pass inte räcker. Men det som gör något till en vana är att du gör det ofta i samma situation, eftersom varje upprepning stärker kopplingen mellan situationen och handlingen. Ett kort pass vid en fast tid och plats är lätt att upprepa, och efter hand kan lunchen räcka för att du ska komma igång.
+  Det kan kännas som att ett så kort pass inte räcker. Men det som gör något till en vana är att du gör det ofta i samma situation, eftersom varje upprepning stärker kopplingen mellan situationen och handlingen. Ett kort pass vid en fast tid är lätt att upprepa, och efter hand kan lunchen räcka för att du ska komma igång.
 
-- Repetera i fyra timmar på söndagar, när du har mest tid.
+- Läsa i fyra timmar på söndagar, eftersom du då har mest tid och kan komma långt.
 
   Ett långt pass kan kännas effektivt, men det blir få upprepningar och det är tungt att komma igång. Helger ser dessutom ofta olika ut från vecka till vecka. Välj hellre korta pass som du kan göra ofta i samma situation.
 
-- Repetera när du känner dig motiverad.
+- Läsa när du känner dig motiverad, eftersom det då går lättare att koncentrera sig.
 
   Det låter rimligt, men motivationen kommer och går, och då blir det svårt att upprepa samma sak i samma situation. En vana behöver en situation som återkommer, till exempel en viss tid eller något du ändå brukar göra. När vanan väl har byggts upp behöver du inte lika mycket motivation för att börja.
 :::
 
 ::: mcq
-Du har repeterat efter lunch varje vardag i två veckor, men det känns fortfarande inte automatiskt. Vad gör du?
+Du har läst kurslitteraturen efter lunch varje vardag i två veckor, men det känns fortfarande inte automatiskt. Vad gör du?
 
-- Fortsätt som förut, eftersom det ofta tar flera veckor innan något känns automatiskt.
+- Fortsätt, eftersom det ofta tar flera veckor innan något känns automatiskt.
 
-  Det är lätt att tappa sugen när det fortfarande känns som en ansträngning. Men varje gång du repeterar efter lunch stärks kopplingen mellan situationen och handlingen, och det tar ofta längre tid än två veckor. Fortsätt, och bocka gärna av de dagar du har gjort det så att du ser att det går framåt.
+  Det är lätt att tappa sugen när det fortfarande känns som en ansträngning. Men varje gång du läser efter lunch stärks kopplingen mellan situationen och handlingen, och det tar ofta längre tid än två veckor. Fortsätt, och bocka gärna av de dagar du har gjort det så att du ser att det går framåt.
 
-- Byt till en ny tid och plats som känns roligare.
+- Byt till en tid och plats som känns roligare, så att det blir lättare att komma igång.
 
   Det kan kännas som en nystart, men kopplingen till den gamla situationen följer inte med, och då börjar du delvis om. Byt bara om tiden eller platsen verkligen inte fungerar. Försök annars göra den situation du har valt trevligare.
 
-- Sluta, eftersom vanan uppenbarligen inte passar dig.
+- Sluta och välj en annan vana, eftersom den här uppenbarligen inte passar dig.
 
   Att det inte känns automatiskt än betyder inte att vanan inte passar dig. Det tar ofta flera veckor, och tiden varierar mycket mellan olika personer och olika vanor. Ge det mer tid innan du drar några slutsatser.
 :::
@@ -142,7 +142,7 @@ Av de dagar då studenterna hade tänkt göra det gjorde de det ungefär tre av 
 ::: mcq
 I studien kändes det nya beteendet mer automatiskt ju fler gånger studenterna hade gjort det. Varför spelade det roll?
 
-- När det kändes mer automatiskt var det mer sannolikt att studenterna faktiskt gjorde det de hade tänkt göra.
+- När det kändes mer automatiskt gjorde studenterna oftare det de hade tänkt göra.
 
   Varje upprepning stärkte kopplingen mellan situationen och handlingen. Då behövde studenterna inte bestämma sig på nytt varje gång, och det blev lättare att komma igång. Upprepningarna i början gör alltså att det blir lättare att hålla i vanan senare.
 
@@ -171,7 +171,7 @@ En vana sätts igång av situationen, inte av ett beslut. Om jag bara försöker
 Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som återkommer ofta och som är lätt att känna igen, till exempel när du har ätit lunch eller kommer hem från en föreläsning. Skriv situationen i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du vilken ny vana du vill bygga. Var så konkret att du vet exakt hur du ska börja.
 
 ::: exempelplan
-**NÄR** jag har ätit lunch på vardagar, **DÅ** sätter jag mig vid samma bord i biblioteket och svarar på övningsfrågor i en kvart.
+**NÄR** jag har ätit lunch på vardagar, **DÅ** läser jag kurslitteraturen i en kvart.
 :::
 ::::
 

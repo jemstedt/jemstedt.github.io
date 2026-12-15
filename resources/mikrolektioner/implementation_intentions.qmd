@@ -28,15 +28,15 @@ När situationen sedan inträffar påminner den dig om vad du har bestämt. Du b
 ::: mcq
 Vilken av de här planerna gör det lättast att komma igång?
 
-- ”NÄR jag har ätit lunch på tisdag, DÅ går jag till biblioteket och gör övningsuppgifterna till kapitel 4.”
+- ”NÄR jag har ätit lunch på tisdag, DÅ gör jag övningarna till kapitel 4 i biblioteket.”
 
   Planen säger både när och var du ska börja och exakt vad du ska göra. När du har ätit lunch på tisdag påminner situationen dig om planen, och du behöver inte fundera på vad du ska göra.
 
-- ”Jag ska plugga statistik någon gång i veckan när jag har tid.”
+- ”Jag ska plugga statistik någon gång den här veckan, när jag har lite tid över.”
 
   Planen säger vad du ska göra, men inte när eller var. ”När jag har tid” är svårt att känna igen, eftersom det sällan känns som att det finns tid över. Välj hellre en tydlig situation, till exempel en viss dag och tid.
 
-- ”NÄR jag känner mig motiverad, DÅ pluggar jag statistik.”
+- ”NÄR jag känner mig motiverad, DÅ går jag till biblioteket och pluggar statistik.”
 
   Planen har en NÄR-del, men situationen är en känsla som kanske aldrig kommer. Motivationen kommer ofta först när du har kommit igång. Välj hellre en situation som säkert inträffar, till exempel en viss tid eller något du ändå brukar göra.
 :::
@@ -52,7 +52,7 @@ NÄR–DÅ-planer är ändå ingen mirakelmetod. De fungerar troligen bäst när
 ::: mcq
 Du märker att du ofta tappar fokus under ett pluggpass när du kommer att tänka på något annat du måste göra. Vilken plan är bäst?
 
-- ”NÄR jag kommer att tänka på något annat jag måste göra, DÅ skriver jag ned det på en lapp och läser vidare.”
+- ”NÄR jag kommer att tänka på något annat jag måste göra, DÅ skriver jag ned det och läser vidare.”
 
   Planen säger vad du ska göra med det som stör, nämligen skriva ned det och låta det vara. Då behöver du inte bestämma dig på nytt varje gång, och du tänker mindre på det.
 
@@ -60,7 +60,7 @@ Du märker att du ofta tappar fokus under ett pluggpass när du kommer att tänk
 
   Det låter bra, och det kan kännas som att det är just mer ansträngning som behövs. Men planen säger inte vad du ska göra med det du kom att tänka på, och den kan göra att du tänker ännu mer på det som stör. Planera hellre att skriva ned det och låta det vara.
 
-- ”Jag ska försöka låta bli att tänka på annat.”
+- ”Jag ska försöka låta bli att tänka på annat och hålla fokus på uppgiften.”
 
   Det är bra att du har bestämt dig, men det här är ett mål snarare än en plan. Det säger inte i vilken situation du ska göra något eller vad du ska göra då. Koppla hellre ihop situationen, att du kommer att tänka på något annat, med en konkret handling.
 :::
@@ -84,11 +84,11 @@ I en amerikansk studie fick studenter anmäla sig till ett andra experiment, som
 ::: mcq
 Du har bestämt dig för att börja på en inlämning den här veckan. Hur ökar du chansen att det blir av?
 
-- Bestäm exakt när och var du ska börja, till exempel i biblioteket direkt efter seminariet på torsdag.
+- Bestäm exakt när och var du ska börja, till exempel i biblioteket efter torsdagens seminarium.
 
   När du har kopplat ihop en tydlig situation med en handling påminner situationen dig om planen när den inträffar. Då behöver du inte bestämma dig igen, och det blir lättare att komma igång.
 
-- Påminn dig själv om hur viktig inlämningen är, eftersom det ökar motivationen.
+- Påminn dig själv om hur viktig inlämningen är, eftersom det ökar motivationen att börja.
 
   Det kan kännas motiverande att tänka på varför inlämningen är viktig, men det säger inte när du ska börja. Motivationen räcker ofta inte när något annat kommer emellan. Bestäm hellre exakt när och var du ska börja.
 

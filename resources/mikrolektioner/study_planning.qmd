@@ -41,7 +41,7 @@ En kurs har en inlämning om tre veckor. Uppgiften verkar enkel, och du tror att
 
   Även uppgifter som verkar enkla tar ofta längre tid än du har räknat med. Om du börjar tidigt finns det marginal om något kommer emellan, och du hinner komma tillbaka till uppgiften med lite tid emellan.
 
-- Vänta till sista veckan, eftersom två kvällar räcker.
+- Vänta till sista veckan, eftersom två kvällar räcker för en enkel uppgift.
 
   Två kvällar kan räcka, och det känns ofta som att det finns gott om tid. Men när du tänker på uppgiften i förväg ser du sällan allt som kan komma emellan. Om uppgiften visar sig vara svårare än väntat finns det ingen marginal kvar. Börja hellre tidigt.
 
@@ -72,7 +72,7 @@ En del av planen är var du ska plugga. En god studiemiljö är en miljö där d
 ::: mcq
 Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
 
-- Lägger telefonen i ett annat rum eller i väskan, eftersom det då blir lättare att låta bli.
+- Lägger telefonen i ett annat rum, eftersom det då blir lättare att låta bli den.
 
   När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den. Då blir det lättare att hålla fokus på det du pluggar.
 
@@ -80,7 +80,7 @@ Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
 
   Det är bra att du har bestämt dig, men det är svårt att stå emot när telefonen ligger precis bredvid. Varje notis kan dra iväg uppmärksamheten. Lägg hellre telefonen utom räckhåll.
 
-- Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen.
+- Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen särskilt länge.
 
   Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du pluggar.
 :::
@@ -97,15 +97,15 @@ Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt d
 ::: mcq
 Vilket av de här målen gör det lättast för dig att veta vad du ska göra?
 
-- ”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta i boken.”
+- ”Senast fredag ska jag kunna förklara begreppen i kapitel 3 utan att titta.”
 
   Målet säger både vad du ska kunna och när du ska kunna det. Du vet exakt vad du ska göra, och du kan själv kontrollera om du har nått målet genom att försöka förklara begreppen utan att titta.
 
-- ”Jag ska plugga mer på kapitel 3 den här veckan.”
+- ”Jag ska plugga mer på kapitel 3 den här veckan och läsa det flera gånger.”
 
   Målet säger vilket kapitel det handlar om, men inte vad du ska kunna. Hur mycket är ”mer”, och när är du klar? Gör målet mer specifikt, så blir det lättare att veta vad du ska göra och om du har nått det.
 
-- ”Jag ska bli riktigt bra på hela kursen.”
+- ”Jag ska bli riktigt bra på hela kursen och verkligen förstå allt.”
 
   Det är bra att vara ambitiös, men målet säger varken vad du ska göra eller när. Det är också svårt att avgöra när du har nått det. Dela hellre upp ett sådant mål i mindre och mer specifika delmål.
 :::
@@ -144,11 +144,11 @@ Ditt slutmål är att klara en tenta om fem veckor. Vilket av de här är ett br
 
   Ett delmål är ett mindre steg som tar dig en bit närmare slutmålet. Det här delmålet säger exakt vad du ska göra, och det går att klara på en vecka. När du har nått det vet du att du kommer framåt, och du ser vad nästa steg är.
 
-- ”Plugga så mycket som möjligt den här veckan.”
+- ”Plugga så mycket som möjligt den här veckan, så att du hinner långt.”
 
   Det kan kännas som ett bra mål, eftersom varje timme tar dig närmare tentan. Men det säger inte vad du ska kunna eller när du är klar, och då är det svårt att avgöra om du har nått det. Bestäm hellre vad du ska kunna efter veckan.
 
-- ”Klara tentan.”
+- ”Klara tentan om fem veckor med så bra betyg som möjligt.”
 
   Att klara tentan är slutmålet, inte ett delmål. Slutmålet ligger fem veckor bort, och då kan det vara svårt att veta vad du ska göra just nu. Dela hellre upp vägen dit i mindre steg, till exempel ett för varje vecka.
 :::
@@ -160,7 +160,7 @@ Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
 
   När du utgår från slutmålet och går bakåt delar du upp vägen dit i delmål. Då vet du vad du behöver göra varje vecka, och det blir lättare att se om du hinner med allt. Det gör det också lättare att följa planen.
 
-- Börja läsa från början av boken och se hur långt du hinner.
+- Börja läsa från början av boken och se hur långt du hinner varje vecka.
 
   Det kan kännas som att du kommer igång direkt, men utan en plan är det svårt att veta om du hinner med allt. Det är lätt att lägga för mycket tid på början och för lite på slutet. Planera först baklänges, så vet du hur mycket du behöver hinna varje vecka.
 
@@ -172,15 +172,15 @@ Du har en tenta om fem veckor. Hur kommer du bäst igång med planeringen?
 ::: mcq
 När gör det störst skillnad att planera baklänges i stället för framlänges?
 
-- När målet är stort och består av många steg, eftersom stegen då är svårare att se om du börjar från i dag.
+- När målet är stort och har många steg, eftersom stegen då är svåra att se från i dag.
 
   När vägen till målet är lång är det lätt att fastna i det som ligger närmast och missa det som behövs längre fram. Om du utgår från slutmålet blir det tydligare vilka steg som behövs och i vilken ordning.
 
-- När målet är litet och enkelt, eftersom det då går snabbt att planera.
+- När målet är litet och enkelt, eftersom det då går snabbt att planera alla steg.
 
   Det går snabbt att planera ett litet mål, men när målet bara har några få steg ser du dem ändå tydligt. Då spelar det inte så stor roll om du planerar baklänges eller framlänges. Spara baklängesplaneringen till större mål.
 
-- Det gör lika stor skillnad oavsett hur stort målet är.
+- Det gör lika stor skillnad oavsett hur stort målet är, eftersom metoden är densamma.
 
   Det kan kännas rimligt att ett bra sätt att planera alltid fungerar lika bra. Men för enkla mål med få steg är stegen redan tydliga, och då spelar det inte så stor roll hur du planerar. Det är när vägen till målet är lång som det hjälper att börja från slutet.
 :::
