@@ -32,9 +32,9 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 -->
 ```
 
-## Vad kan du göra för att inte glömma det du lär dig?
+## Kan du det i morgon också?
 
-::::::: kortgrid
+::::: kortgrid
 :::: kort
 ![](mikrolektioner/bilder/forgetting_kort.svg){fig-alt="Symbolen för glömska"}
 
@@ -44,7 +44,11 @@ Här finns korta lektioner om goda studievanor som kan stötta ditt långsiktiga
 Direkt efter att du har pluggat kan det kännas som att du kommer att kunna det lika bra på tentan. Här får du lära dig varför minnet ofta förändras mer än det känns som, och hur du kan ta reda på vad du faktiskt kan.
 :::
 ::::
+:::::
 
+## Vad kan du göra för att inte glömma det du lär dig?
+
+::::::: kortgrid
 :::: kort
 ![](mikrolektioner/bilder/fordelad_ovning_kort.svg){fig-alt="Symbolen för fördelad övning"}
 
