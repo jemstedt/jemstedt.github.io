@@ -11,15 +11,15 @@ image: bilder/minnesaterkallning_kort.svg
 
 ![](bilder/minnesaterkallning_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för minnesåterkallning: två böjda pilar som bildar en cirkel."}
 
-När du har läst en text, tittat på en video eller lyssnat på en föreläsning känns det ofta som att du hänger med och förstod det som förmedlades. Om du sen övar på samma sätt igen kan det kännas som att du fortfarande förstår allt. Men att känna att du förstår något som presenteras för dig är inte samma sak som att du kommer minnas det eller att du kommer kunna förklara det själv på sikt. För att befästa det du lärt dig och se till så att du själv kan använda kunskapen kan du öva genom att försöka minnas det och sen förklara innehållet själv.
+När du har läst en text, tittat på en video eller lyssnat på en föreläsning känns det ofta som att du hänger med och förstår innehållet. Om du sedan övar på samma sätt igen kan det kännas som att du fortfarande förstår allt. Men att känna att du förstår något som presenteras för dig är inte samma sak som att du kommer minnas det eller att du kommer kunna förklara det själv på sikt. För att befästa det du lärt dig och se till att du själv kan använda kunskapen kan du öva genom att försöka minnas det och sedan förklara innehållet själv.
 
 Minnesåterkallning hjälper dig också att förstå vad du faktiskt har lärt dig. När du läser om känns allt bekant, och då är det svårt att avgöra vad du kan. När du försöker minnas märker du i stället tydligt vad du kan och vad du behöver öva mer på.
 
 ## Vad är minnesåterkallning?
 
-Minnesåterkallning är en strategi som går ut på att du övar genom att plocka fram kunskapen från minnet. Strategin gynnar långsiktigt lärande mer, jämfört med att exempelvis läsa, lyssna eller titta om på något en gång till. Du kan använda minnesåterkallning som en studiestrategi genom att till exempel skriva ned det du minns från ett tidigare övningstillfälle, svara på övningsfrågor eller förklara innehållet för en kurskamrat, men baserat på den kunskap du har i minnet, inte genom att kolla upp svaren.
+Minnesåterkallning är en strategi som går ut på att du övar genom att plocka fram kunskapen från minnet. Strategin gynnar långsiktigt lärande jämfört med att till exempel läsa, lyssna eller titta om på något en gång till. Du kan använda minnesåterkallning som en studiestrategi genom att till exempel skriva ned det du minns från ett tidigare övningstillfälle, svara på övningsfrågor eller förklara innehållet för en kurskamrat, men utan att titta i boken eller kolla upp svaren.
 
-När du försöker minnas går du igenom det du kan för att hitta svaret. Dessa tankar bidrar till att förankra kunskapen i minnet. Men det är därför viktigt att först ha något att minnas. Om du inte förstod innehållet av exempelvis en text, är det därför inte fel att läsa den igen innan du övar genom minnesåterkallning. Om du inte får fram något alls ger försöket inte mycket. Gå då tillbaka till materialet innan du försöker igen. Kontrollera alltid efteråt vad du missade.
+När du försöker minnas går du igenom det du kan för att hitta svaret. Dessa tankar bidrar till att förankra kunskapen i minnet. Det är alltså viktigt att först ha förstått det du ska minnas. Om du inte förstod en text är det inte fel att läsa den igen innan du övar. Om du inte får fram något alls ger försöket inte mycket. Gå då tillbaka till materialet innan du försöker igen. Kontrollera alltid efteråt vad du missade.
 
 Så här kan du göra när du har läst, lyssnat på eller tittat på något som du ska lära dig:
 
@@ -62,11 +62,11 @@ Vilka av de här aktiviteterna är exempel på minnesåterkallning? Flera altern
 
   När du förklarar utan att titta måste du själv ta fram innehållet ur minnet. Det spelar ingen roll om du förklarar för någon annan eller för dig själv, det viktiga är att du inte har svaren framför dig.
 
-- Besvara övningsfrågor baserat på vad du redan har lärt dig.
+- Svara på övningsfrågor utan att titta i boken.
 
   När du svarar utifrån det du redan kan, utan att slå upp svaren, behöver du leta efter svaret i minnet, och då går du igenom det du kan om ämnet. Det gäller både frågor där du skriver svaret själv och flervalsfrågor som de här. Kontrollera sedan vad du missade.
 
-- Skriva en sammanfattning av en text baserat på vad du minns om den.
+- Skriva en sammanfattning av en text med texten undanlagd.
 
   När du skriver sammanfattningen utifrån det du minns, med texten undanlagd, måste du själv plocka fram innehållet ur minnet. Det fungerar ännu bättre om det har gått några dagar sedan du läste texten, eftersom du då behöver anstränga dig lite mer för att få fram det. Kontrollera sedan i texten vad du missade.
 
@@ -137,7 +137,7 @@ Du har precis varit på en föreläsning. Hur följer du bäst upp den?
 Varför lär du dig mer av att testa dig själv på innehållet i en text än av att läsa om samma text en gång till? Skriv ditt svar och jämför sedan med exempelsvaret.
 
 ::: exempelsvar
-När jag läser om en text känns den bekant, men läsandet ger inte upphov till de tankar som gynnar lärandet. När jag testar mig själv måste jag leta efter kunskapen, och då går jag igenom det jag kan om ämnet. Dessutom ser jag vad jag inte kan ännu, så att jag vet vad jag ska öva mer på.
+När jag läser om en text känns den bekant, men jag behöver inte själv leta efter svaren. När jag testar mig själv måste jag leta efter kunskapen, och då går jag igenom det jag kan om ämnet. Dessutom ser jag vad jag inte kan ännu, så att jag vet vad jag ska öva mer på.
 :::
 ::::
 

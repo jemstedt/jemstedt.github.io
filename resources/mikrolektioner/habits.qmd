@@ -11,7 +11,7 @@ image: bilder/habits_kort.svg
 
 ![](bilder/habits_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för vanor: en kalender där fem dagar är avbockade och en dag är kvar."}
 
-Du har kanske bestämt dig för att plugga lite varje dag, låta bli telefonen under pluggpassen eller gå och lägga dig tidigare. De första dagarna går det bra, men sedan glider du tillbaka till det du brukar göra. Då är det lätt att tro att du saknar viljestyrka. Men mycket av det du gör varje dag styrs inte av beslut, utan av vanor som sätts igång av situationen du befinner dig i. Om du förstår hur vanor fungerar kan du i stället forma situationen, så att det du vill göra blir lättare och det du vill sluta med blir svårare.
+Du har kanske bestämt dig för att plugga lite varje dag, låta bli telefonen under pluggpassen eller gå och lägga dig tidigare. De första dagarna går det bra, men sedan faller du tillbaka i gamla vanor. Då är det lätt att tro att du saknar viljestyrka. Men mycket av det du gör varje dag styrs inte av beslut, utan av vanor som sätts igång av situationen du befinner dig i. Om du förstår hur vanor fungerar kan du i stället forma situationen, så att det du vill göra blir lättare och det du vill sluta med blir svårare.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -43,11 +43,11 @@ A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för 
 
   Det kan kännas som att det handlar om dålig viljestyrka. Men när A har öppnat mejlen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att stänga webbläsaren och bara ha kursmaterialet öppet.
 
-- A har för dålig viljestyrka och behöver skärpa sig för att kunna börja direkt.
+- Hen har för dålig viljestyrka och behöver skärpa sig för att kunna börja direkt.
 
   Det är lätt att tänka så. Men en vana sätts igång av situationen, inte av ett beslut, och då räcker det sällan att skärpa sig. Att stå emot gång på gång är krävande, särskilt när du är trött. Det fungerar ofta bättre att ändra situationen så att vanan inte sätts igång alls.
 
-- A vill egentligen inte plugga och letar efter något annat att göra i stället.
+- Hen vill egentligen inte plugga och letar efter något annat att göra i stället.
 
   A kan vilja plugga och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
 :::
@@ -84,7 +84,7 @@ Du har läst kurslitteraturen efter lunch varje vardag i två veckor, men det k�
 
 - Fortsätt, eftersom det ofta tar flera veckor innan något känns automatiskt.
 
-  Det är lätt att tappa sugen när det fortfarande känns som en ansträngning. Men varje gång du läser efter lunch stärks kopplingen mellan situationen och handlingen, och det tar ofta längre tid än två veckor. Fortsätt, och bocka gärna av de dagar du har gjort det så att du ser att det går framåt.
+  Det är lätt att vilja ge upp när det fortfarande känns som en ansträngning. Men varje gång du läser efter lunch stärks kopplingen mellan situationen och handlingen, och det tar ofta längre tid än två veckor. Fortsätt, och bocka gärna av de dagar du har gjort det så att du ser att det går framåt.
 
 - Byt till en tid och plats som känns roligare, så att det blir lättare att komma igång.
 
@@ -99,8 +99,8 @@ Du har läst kurslitteraturen efter lunch varje vardag i två veckor, men det k�
 
 Det kan kännas som att det enda sättet att bryta en dålig vana är att stå emot varje gång. Men att stå emot i stunden är krävande, och det fungerar sämre när du är trött eller stressad. Så länge situationen finns kvar fortsätter den dessutom att sätta igång vanan. Det fungerar ofta bättre att ändra situationen, så att vanan inte sätts igång alls eller så att den blir svårare att genomföra:
 
-1. **Ta bort det som sätter igång vanan.** Lägg telefonen i ett annat rum när du pluggar, stäng av aviseringar och ha bara de flikar öppna som du behöver.
-2. **Gör det krångligare.** Logga ut från appar som brukar ta din tid, eller ladda telefonen utanför sovrummet. Även ett litet hinder kan räcka för att du ska hinna tänka efter.
+1. **Ta bort det som sätter igång vanan.** Lägg telefonen i ett annat rum när du pluggar, stäng av notiser och ha bara de flikar öppna som du behöver.
+2. **Gör det krångligare.** Logga ut från appar som brukar ta din tid, eller ladda telefonen utanför sovrummet och använd en vanlig väckarklocka. Även ett litet hinder kan räcka för att du ska hinna tänka efter.
 3. **Bestäm vad du ska göra i stället.** **NÄR** jag får lust att ta upp telefonen, **DÅ** läser jag klart stycket först.
 
 Ofta hänger goda och dåliga vanor ihop. För att lägga dig tidigare kan du till exempel behöva bryta vanan att titta på serier i sängen. När din situation ändå förändras, till exempel när du börjar en ny termin, flyttar eller får ett nytt schema, brukar gamla vanor störas. Det är därför ett bra tillfälle att bygga nya.
