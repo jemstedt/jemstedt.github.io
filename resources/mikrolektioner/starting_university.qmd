@@ -50,7 +50,7 @@ En ny kurs börjar på måndag. Du har fått schemat och en länk till kursens s
 
 ## Tiden utan undervisning är också studietid
 
-På universitetet är det tänkt att du ska studera ungefär lika mycket som en heltidsanställd arbetar, det vill säga runt 40 timmar i veckan. Undervisningen är bara en del av den tiden. Resten är tid då du ska läsa, öva och skriva på egen hand. En dag eller en vecka utan undervisning betyder alltså oftast inte att du är ledig. Det kan till exempel vara tid som är tänkt för en hemtenta, ett grupparbete eller för att läsa in kurslitteraturen.
+Om du studerar på heltid är det tänkt att du ska studera ungefär lika mycket som en heltidsanställd arbetar, det vill säga runt 40 timmar i veckan. Undervisningen är bara en del av den tiden. Resten är tid då du ska läsa, öva och skriva på egen hand. En dag eller en vecka utan undervisning betyder alltså oftast inte att du är ledig. Det kan till exempel vara tid som är tänkt för en hemtenta, ett grupparbete eller för att läsa in kurslitteraturen.
 
 Det kan hjälpa att se studierna som ett jobb. Bestäm när din studiedag börjar och slutar, och studera på samma tider även de dagar då du inte har undervisning. Då hinner du mer, och du behöver inte heller studera på kvällar och helger för att komma ikapp. I lektionen [Planera dina studier](study_planning.qmd) får du lära dig mer om hur du kan göra.
 
