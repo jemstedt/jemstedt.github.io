@@ -147,7 +147,7 @@ När jag läser om en text känns den bekant, men jag behöver inte själv leta 
 Gör en plan för när och hur du ska testa dig själv på det du pluggar. I rutan NÄR skriver du en situation som återkommer och är lätt att känna igen, till exempel när du har läst klart ett avsnitt. I rutan DÅ skriver du hur du ska testa dig själv, så konkret att du vet exakt hur du ska börja.
 
 ::: exempelplan
-**NÄR** jag har läst klart ett avsnitt i kursboken, **DÅ** stänger jag boken, skriver ned de viktigaste begreppen och kontrollerar sedan.
+**NÄR** jag har läst klart ett avsnitt i kursboken, **DÅ** stänger jag boken och skriver ned de viktigaste begreppen ur minnet innan jag kontrollerar i boken.
 :::
 ::::
 

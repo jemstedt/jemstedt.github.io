@@ -144,7 +144,7 @@ När jag övar allt vid ett tillfälle är informationen färsk hela tiden. Svar
 Gör en plan för när du ska gå tillbaka till det du redan har pluggat. I rutan NÄR skriver du en situation som återkommer varje vecka och är lätt att känna igen, till exempel något du alltid gör en viss dag. I rutan DÅ skriver du vad du ska repetera och hur, så konkret att du vet exakt hur du ska börja.
 
 ::: exempelplan
-**NÄR** jag har ätit lunch på fredagar, **DÅ** repeterar jag i 20 minuter det vi har haft i kursen de senaste två veckorna.
+**NÄR** jag har ätit lunch på fredagar, **DÅ** tar jag 20 minuter och repeterar det vi har haft i kursen den här veckan och veckan innan.
 :::
 ::::
 
