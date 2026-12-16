@@ -37,11 +37,11 @@ Det gäller både goda och dåliga vanor. En vana fortsätter ofta även när de
 ```
 
 ::: mcq
-A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för att studera, trots att hen har bestämt sig för att börja direkt. Vad är den troligaste förklaringen?
+Student A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för att studera, trots att hen har bestämt sig för att börja direkt. Vad är den troligaste förklaringen?
 
 - Att sätta sig vid datorn för att studera har blivit en situation som sätter igång vanan.
 
-  Det kan kännas som att det handlar om dålig viljestyrka. Men när A har öppnat mejlen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att stänga webbläsaren och bara ha kursmaterialet öppet.
+  Det kan kännas som att det handlar om dålig viljestyrka. Men när Student A har öppnat mejlen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att stänga webbläsaren och bara ha kursmaterialet öppet.
 
 - Hen har för dålig viljestyrka och behöver skärpa sig för att kunna börja direkt.
 
@@ -49,7 +49,7 @@ A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för 
 
 - Hen vill egentligen inte studera och letar efter något annat att göra i stället.
 
-  A kan vilja studera och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
+  Student A kan vilja studera och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad Student A är. Ändra hellre situationen än att ifrågasätta motivationen.
 :::
 
 ## Skapa en ny god vana
@@ -106,19 +106,19 @@ Det kan kännas som att det enda sättet att bryta en dålig vana är att stå e
 Ofta hänger goda och dåliga vanor ihop. För att lägga dig tidigare kan du till exempel behöva bryta vanan att titta på serier i sängen. När din situation ändå förändras, till exempel när du börjar en ny termin, flyttar eller får ett nytt schema, brukar gamla vanor störas. Det är därför ett bra tillfälle att bygga nya.
 
 ::: mcq
-B vill sluta kolla sociala medier under studiepassen. Vad fungerar troligen bäst?
+Student B vill sluta kolla sociala medier under studiepassen. Vad fungerar troligen bäst?
 
 - Lägga telefonen i ett annat rum innan studiepasset börjar.
 
-  Det kan kännas som att det borde räcka att bestämma sig. Men så länge telefonen ligger bredvid sätter den igång vanan, och då måste B stå emot gång på gång. När telefonen är borta sätts vanan inte igång, och B behöver inte lägga kraft på att stå emot. Gör det till en del av hur varje studiepass börjar.
+  Det kan kännas som att det borde räcka att bestämma sig. Men så länge telefonen ligger bredvid sätter den igång vanan, och då måste Student B stå emot gång på gång. När telefonen är borta sätts vanan inte igång, och Student B behöver inte lägga kraft på att stå emot. Gör det till en del av hur varje studiepass börjar.
 
 - Ha telefonen på bordet och öva på att stå emot, så att viljestyrkan blir starkare.
 
-  Det låter rimligt att viljestyrka kan tränas, men att stå emot i stunden är krävande och fungerar sämre när B är trött eller stressad. Situationen finns ju kvar och sätter igång vanan varje gång. Det fungerar ofta bättre att ta bort frestelsen än att öva på att stå emot den.
+  Det låter rimligt att viljestyrka kan tränas, men att stå emot i stunden är krävande och fungerar sämre när Student B är trött eller stressad. Situationen finns ju kvar och sätter igång vanan varje gång. Det fungerar ofta bättre att ta bort frestelsen än att öva på att stå emot den.
 
 - Påminna sig själv om hur viktig tentan är varje gång hen tar upp telefonen.
 
-  Det är bra att veta varför tentan är viktig, men en vana sätts igång av situationen, inte av hur motiverad B är. Påminnelsen kommer dessutom först när telefonen redan är i handen. Ändra hellre situationen innan studiepasset börjar.
+  Det är bra att veta varför tentan är viktig, men en vana sätts igång av situationen, inte av hur motiverad Student B är. Påminnelsen kommer dessutom först när telefonen redan är i handen. Ändra hellre situationen innan studiepasset börjar.
 :::
 
 ## Ett exempel från forskningen

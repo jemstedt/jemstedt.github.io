@@ -55,7 +55,7 @@ På universitetet är det tänkt att heltidsstudier ska ta ungefär lika mycket 
 Det kan hjälpa att se studierna som ett jobb. Bestäm när din studiedag börjar och slutar, och studera på samma tider även de dagar då du inte har undervisning. Då hinner du mer, och du behöver inte heller studera på kvällar och helger för att komma ikapp. I lektionen [Planera dina studier](study_planning.qmd) får du lära dig mer om hur du kan göra.
 
 ::: mcq
-A har undervisning på måndag och torsdag. Resten av veckan står det inget i schemat. Hur bör A troligen se på tisdag, onsdag och fredag?
+Student A har undervisning på måndag och torsdag. Resten av veckan står det inget i schemat. Hur bör Student A troligen se på tisdag, onsdag och fredag?
 
 - Som studiedagar, eftersom det mesta av lärandet är tänkt att ske på egen hand.
 
@@ -77,7 +77,7 @@ På universitetet är det ofta mycket mer att läsa än på gymnasiet. En kurs p
 Planera därför in tid både för att läsa och för att gå tillbaka till det du har läst. Lägg undan boken då och då och försök förklara innehållet med egna ord. När du försöker förklara något går du igenom det du kan om ämnet, och det är de tankarna som stärker kunskapen i minnet. I lektionerna om [minnesåterkallning](retrieval_practice.qmd) och [fördelad övning](distributed_practice.qmd) får du lära dig mer om hur du kan göra.
 
 ::: mcq
-B har en tenta om fyra veckor och flera hundra sidor att läsa. Hur bör B troligen planera sin läsning?
+Student B har en tenta om fyra veckor och flera hundra sidor att läsa. Hur bör Student B troligen planera sin läsning?
 
 - Läsa en del varje vecka och planera in tid för att försöka förklara det lästa utan boken.
 
