@@ -65,7 +65,7 @@ För att inte glömma det vi lärt oss gynnas vi mer av att försöka minnas än
 ::: kortinnehall
 [**Planera dina studier**](mikrolektioner/study_planning.qmd){.stretched-link}
 
-Även de bästa studiestrategierna hjälper bara om du faktiskt använder dem. Här får du lära dig hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål som tar dig dit du vill.
+Även de bästa studiestrategierna hjälper bara om du faktiskt använder dem. Här får du lära dig hur du kan planera när, var och hur du ska studera, och hur du kan sätta mål och delmål som tar dig dit du vill.
 :::
 ::::
 
@@ -75,7 +75,7 @@ För att inte glömma det vi lärt oss gynnas vi mer av att försöka minnas än
 ::: kortinnehall
 [**Bestäm i förväg när, var och hur**](mikrolektioner/implementation_intentions.qmd){.stretched-link}
 
-Att ha bestämt sig för att plugga är inte samma sak som att faktiskt göra det. Här får du lära dig hur NÄR–DÅ-planer kan göra det lättare att komma igång och att hantera det som brukar komma emellan.
+Att ha bestämt sig för att studera är inte samma sak som att faktiskt göra det. Här får du lära dig hur NÄR–DÅ-planer kan göra det lättare att komma igång och att hantera det som brukar komma emellan.
 :::
 ::::
 
@@ -99,7 +99,7 @@ Det du gör ofta i samma situation blir med tiden en vana, både det du vill gö
 ::: kortinnehall
 [**Räkna med att du glömmer**](mikrolektioner/forgetting.qmd){.stretched-link}
 
-Direkt efter att du har pluggat kan det verka som att du kommer att kunna lika mycket på tentan. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
+Direkt efter att du har studerat kan det verka som att du kommer att kunna lika mycket på tentan. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
 :::
 ::::
 
@@ -107,7 +107,7 @@ Direkt efter att du har pluggat kan det verka som att du kommer att kunna lika m
 ![](mikrolektioner/bilder/starting_university_kort.svg){fig-alt="Symbolen för att börja på universitetet"}
 
 ::: kortinnehall
-[**Börja plugga på universitetet**](mikrolektioner/starting_university.qmd){.stretched-link}
+[**Börja studera på universitetet**](mikrolektioner/starting_university.qmd){.stretched-link}
 
 På universitetet har du mindre undervisning och mer att läsa än på gymnasiet, och mycket av lärandet är tänkt att ske på egen hand. Här får du lära dig vad som är nytt, hur du kan använda tiden mellan undervisningstillfällena och vem du kan vända dig till.
 :::

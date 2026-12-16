@@ -11,7 +11,7 @@ image: bilder/starting_university_kort.svg
 
 ![](bilder/starting_university_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att börja på universitetet: en byggnad med gavel, pelare och trappsteg."}
 
-På gymnasiet hade du troligen lektioner varje dag, och läraren sa ofta vad du skulle läsa, när läxorna skulle vara klara och vad som skulle komma på provet. När du börjar på universitetet kan det kännas som att du har gott om tid. Schemat har luckor, och ingen frågar om du har läst det du skulle. Men på universitetet är det tänkt att en stor del av lärandet sker när du pluggar på egen hand. Om du utgår från att det fungerar som på gymnasiet är det lätt att hamna efter redan de första veckorna, utan att märka det.
+På gymnasiet hade du troligen lektioner varje dag, och läraren sa ofta vad du skulle läsa, när läxorna skulle vara klara och vad som skulle komma på provet. När du börjar på universitetet kan det kännas som att du har gott om tid. Schemat har luckor, och ingen frågar om du har läst det du skulle. Men på universitetet är det tänkt att en stor del av lärandet sker när du studerar på egen hand. Om du utgår från att det fungerar som på gymnasiet är det lätt att hamna efter redan de första veckorna, utan att märka det.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -50,24 +50,24 @@ En ny kurs börjar på måndag. Du har fått schemat och en länk till kursens s
 
 ## Tiden utan undervisning är också studietid
 
-På universitetet är det tänkt att du ska plugga ungefär lika mycket som en heltidsanställd arbetar, det vill säga runt 40 timmar i veckan. Undervisningen är bara en del av den tiden. Resten är tid då du ska läsa, öva och skriva på egen hand. En dag eller en vecka utan undervisning betyder alltså oftast inte att du är ledig. Det kan till exempel vara tid som är tänkt för en hemtenta, ett grupparbete eller för att läsa in kurslitteraturen.
+På universitetet är det tänkt att du ska studera ungefär lika mycket som en heltidsanställd arbetar, det vill säga runt 40 timmar i veckan. Undervisningen är bara en del av den tiden. Resten är tid då du ska läsa, öva och skriva på egen hand. En dag eller en vecka utan undervisning betyder alltså oftast inte att du är ledig. Det kan till exempel vara tid som är tänkt för en hemtenta, ett grupparbete eller för att läsa in kurslitteraturen.
 
-Det kan hjälpa att se studierna som ett jobb. Bestäm när din studiedag börjar och slutar, och plugga på samma tider även de dagar då du inte har undervisning. Då hinner du mer, och du behöver inte heller plugga på kvällar och helger för att komma ikapp. I lektionen [Planera dina studier](study_planning.qmd) får du lära dig mer om hur du kan göra.
+Det kan hjälpa att se studierna som ett jobb. Bestäm när din studiedag börjar och slutar, och studera på samma tider även de dagar då du inte har undervisning. Då hinner du mer, och du behöver inte heller studera på kvällar och helger för att komma ikapp. I lektionen [Planera dina studier](study_planning.qmd) får du lära dig mer om hur du kan göra.
 
 ::: mcq
 A har undervisning på måndag och torsdag. Resten av veckan står det inget i schemat. Hur bör A troligen se på tisdag, onsdag och fredag?
 
 - Som studiedagar, eftersom det mesta av lärandet är tänkt att ske på egen hand.
 
-  När schemat är tomt är det lätt att tro att det inte finns något att göra. Men på universitetet är det tänkt att det mesta av pluggandet sker mellan undervisningstillfällena. Planera in vad du ska göra under dagarna utan undervisning, på ungefär samma tider som en arbetsdag.
+  När schemat är tomt är det lätt att tro att det inte finns något att göra. Men på universitetet är det tänkt att det mesta av studierna sker mellan undervisningstillfällena. Planera in vad du ska göra under dagarna utan undervisning, på ungefär samma tider som en arbetsdag.
 
 - Som lediga dagar, eftersom undervisningen är det som visar hur mycket som krävs.
 
-  På gymnasiet var det ofta lektionerna som visade hur mycket du behövde jobba. På universitetet är undervisningen bara en del av studietiden, och resten är tänkt för eget pluggande. Planera in vad du ska göra de dagar då du inte har undervisning.
+  På gymnasiet var det ofta lektionerna som visade hur mycket du behövde jobba. På universitetet är undervisningen bara en del av studietiden, och resten är tänkt för egna studier. Planera in vad du ska göra de dagar då du inte har undervisning.
 
-- Som tid att ta igen det du inte hann, eftersom det ofta räcker att plugga inför tentan.
+- Som tid att ta igen det du inte hann, eftersom det ofta räcker att studera inför tentan.
 
-  Det kan kännas som att du hinner ikapp när tentan närmar sig. Men om du väntar blir det ofta mer att göra än du tror, och då är det lätt att hamna efter. Använd dagarna utan undervisning till att plugga regelbundet, från början av kursen.
+  Det kan kännas som att du hinner ikapp när tentan närmar sig. Men om du väntar blir det ofta mer att göra än du tror, och då är det lätt att hamna efter. Använd dagarna utan undervisning till att studera regelbundet, från början av kursen.
 :::
 
 ## Det är mycket mer att läsa
@@ -96,10 +96,10 @@ B har en tenta om fyra veckor och flera hundra sidor att läsa. Hur bör B troli
 
 På gymnasiet räckte det ofta att kunna återge det som stod i boken. På universitetet vill lärarna i stället oftast se att du kan tänka vidare. Det kan betyda att du förklarar hur olika begrepp och teorier hänger ihop, att du jämför olika forskares resultat eller att du använder det du har lärt dig i en ny situation. Lärarna vill inte heller veta vad du tycker eller känner om ämnet, utan att du kan motivera det du skriver.
 
-Det påverkar hur du bör plugga. Om du bara försöker lära dig det som står i texten blir det svårt att använda kunskapen på nya sätt. Fråga dig därför när du läser: Varför är det så här? Hur hänger det här ihop med det jag läste förra veckan? Var kan jag använda det här? När du försöker svara på sådana frågor måste du tänka igenom det du kan, och då blir det lättare att använda kunskapen på tentan.
+Det påverkar hur du bör studera. Om du bara försöker lära dig det som står i texten blir det svårt att använda kunskapen på nya sätt. Fråga dig därför när du läser: Varför är det så här? Hur hänger det här ihop med det jag läste förra veckan? Var kan jag använda det här? När du försöker svara på sådana frågor måste du tänka igenom det du kan, och då blir det lättare att använda kunskapen på tentan.
 
 ::: mcq
-På en tenta står det: "Jämför de två teorierna och förklara vilken som bäst förklarar resultaten i fallet nedan." Hur pluggar du troligen bäst inför en sådan fråga?
+På en tenta står det: "Jämför de två teorierna och förklara vilken som bäst förklarar resultaten i fallet nedan." Hur studerar du troligen bäst inför en sådan fråga?
 
 - Övar på att förklara hur teorierna skiljer sig åt och vilka resultat de förklarar.
 
@@ -149,7 +149,7 @@ Du förstår inte vad en av uppgifterna på kursen går ut på, och instruktione
 :::
 
 ::: mcq
-Inför tentorna känner du dig så stressad att du har svårt att sova, och du har börjat skjuta upp pluggandet allt mer. Vem kan du vända dig till?
+Inför tentorna känner du dig så stressad att du har svårt att sova, och du har börjat skjuta upp studierna allt mer. Vem kan du vända dig till?
 
 - Studenthälsan, eftersom den ger stöd när det gäller stress och mående under studietiden.
 
@@ -170,7 +170,7 @@ Inför tentorna känner du dig så stressad att du har svårt att sova, och du h
 Varför är det lätt att hamna efter i början av studierna på universitetet, även om du hade bra studievanor på gymnasiet? Skriv ditt svar och jämför sedan med exempelsvaret.
 
 ::: exempelsvar
-På gymnasiet bestämde läraren ofta vad jag skulle göra och när. På universitetet har jag mindre undervisning, och mycket av lärandet är tänkt att ske när jag pluggar på egen hand. Om jag ser luckorna i schemat som ledig tid, eller bara pluggar inför nästa deadline, skjuts läsningen lätt upp utan att någon märker det, inte ens jag själv.
+På gymnasiet bestämde läraren ofta vad jag skulle göra och när. På universitetet har jag mindre undervisning, och mycket av lärandet är tänkt att ske när jag studerar på egen hand. Om jag ser luckorna i schemat som ledig tid, eller bara studerar inför nästa deadline, skjuts läsningen lätt upp utan att någon märker det, inte ens jag själv.
 :::
 ::::
 
@@ -179,7 +179,7 @@ På gymnasiet bestämde läraren ofta vad jag skulle göra och när. På univers
 :::: plan
 Det är lättare att följa en plan om du har bestämt i förväg när och vad du ska göra. Skriv en situation som är lätt att känna igen i rutan NÄR och vad du ska göra i rutan DÅ. Var så konkret att du vet exakt hur du ska börja.
 
-**Planen ska handla om:** hur du ska använda tiden utan undervisning till att plugga.
+**Planen ska handla om:** hur du ska använda tiden utan undervisning till att studera.
 
 ::: exempelplan
 **NÄR** jag har en dag utan undervisning, **DÅ** sätter jag mig i biblioteket klockan nio och läser det kapitel som står näst på tur i läsanvisningarna.
@@ -190,7 +190,7 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 
 #### [Planera dina studier](study_planning.qmd)
 
-En mikrolektion om hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål.
+En mikrolektion om hur du kan planera när, var och hur du ska studera, och hur du kan sätta mål och delmål.
 
 #### [Studenthälsan i Stockholm](https://www.su.se/utbildning/din-halsa/studenthalsan/studenthalsan-i-stockholm)
 

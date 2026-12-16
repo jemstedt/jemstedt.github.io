@@ -11,7 +11,7 @@ image: bilder/habits_kort.svg
 
 ![](bilder/habits_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för vanor: en kalender där fem dagar är avbockade och en dag är kvar."}
 
-Du har kanske bestämt dig för att plugga lite varje dag, låta bli telefonen under pluggpassen eller gå och lägga dig tidigare. De första dagarna går det bra, men sedan faller du tillbaka i gamla vanor. Då är det lätt att tro att du saknar viljestyrka. Men mycket av det du gör varje dag styrs inte av beslut, utan av vanor som sätts igång av situationen du befinner dig i. Om du förstår hur vanor fungerar kan du i stället forma situationen, så att det du vill göra blir lättare och det du vill sluta med blir svårare.
+Du har kanske bestämt dig för att studera lite varje dag, låta bli telefonen under studiepassen eller gå och lägga dig tidigare. De första dagarna går det bra, men sedan faller du tillbaka i gamla vanor. Då är det lätt att tro att du saknar viljestyrka. Men mycket av det du gör varje dag styrs inte av beslut, utan av vanor som sätts igång av situationen du befinner dig i. Om du förstår hur vanor fungerar kan du i stället forma situationen, så att det du vill göra blir lättare och det du vill sluta med blir svårare.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -37,9 +37,9 @@ Det gäller både goda och dåliga vanor. En vana fortsätter ofta även när de
 ```
 
 ::: mcq
-A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för att plugga, trots att hen har bestämt sig för att börja direkt. Vad är den troligaste förklaringen?
+A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för att studera, trots att hen har bestämt sig för att börja direkt. Vad är den troligaste förklaringen?
 
-- Att sätta sig vid datorn för att plugga har blivit en situation som sätter igång vanan.
+- Att sätta sig vid datorn för att studera har blivit en situation som sätter igång vanan.
 
   Det kan kännas som att det handlar om dålig viljestyrka. Men när A har öppnat mejlen i samma situation gång på gång har kopplingen mellan situationen och handlingen stärkts, och nu sätter situationen igång handlingen nästan av sig själv. Därför hjälper det sällan att bara bestämma sig igen. Det fungerar ofta bättre att ändra situationen, till exempel genom att stänga webbläsaren och bara ha kursmaterialet öppet.
 
@@ -47,19 +47,19 @@ A öppnar ofta mejlen och nyhetssajter på datorn så fort hen sätter sig för 
 
   Det är lätt att tänka så. Men en vana sätts igång av situationen, inte av ett beslut, och då räcker det sällan att skärpa sig. Att stå emot gång på gång är krävande, särskilt när du är trött. Det fungerar ofta bättre att ändra situationen så att vanan inte sätts igång alls.
 
-- Hen vill egentligen inte plugga och letar efter något annat att göra i stället.
+- Hen vill egentligen inte studera och letar efter något annat att göra i stället.
 
-  A kan vilja plugga och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
+  A kan vilja studera och ändå öppna mejlen. En vana sätts igång av situationen, och den fortsätter ofta även när den inte stämmer med det du vill. Det säger alltså inte så mycket om hur motiverad A är. Ändra hellre situationen än att ifrågasätta motivationen.
 :::
 
 ## Skapa en ny god vana
 
 Det tar tid och många upprepningar innan något blir en vana. Du kan göra det lättare för dig själv på flera sätt:
 
-1. **Välj något konkret och litet.** ”Plugga mer” är svårt att upprepa, men ”svara på några övningsfrågor efter varje föreläsning” går att göra varje gång.
+1. **Välj något konkret och litet.** ”Studera mer” är svårt att upprepa, men ”svara på några övningsfrågor efter varje föreläsning” går att göra varje gång.
 2. **Koppla det till en situation som återkommer.** Välj en tid, en plats eller något du redan brukar göra, till exempel: **NÄR** jag har ätit lunch, **DÅ** läser jag kurslitteraturen i en kvart. Läs mer i lektionen om [NÄR–DÅ-planer](implementation_intentions.qmd).
 3. **Gör det lätt att börja.** Förbered situationen i förväg, till exempel genom att lägga fram kursboken på skrivbordet kvällen innan. Ju mindre som står i vägen, desto lättare är det att komma igång.
-4. **Gör det trevligt.** En vana byggs lättare upp om den känns bra direkt, inte bara på sikt. Plugga på ett ställe du tycker om eller tillsammans med en kurskamrat, eller spara en podd du gillar till promenaden till biblioteket. Lägg också märke till känslan av att ha gjort det du bestämt.
+4. **Gör det trevligt.** En vana byggs lättare upp om den känns bra direkt, inte bara på sikt. Studera på ett ställe du tycker om eller tillsammans med en kurskamrat, eller spara en podd du gillar till promenaden till biblioteket. Lägg också märke till känslan av att ha gjort det du bestämt.
 
 Räkna med att det kan ta flera veckor innan något känns automatiskt. Om du missar en dag gör det inte så mycket. Det viktiga är att du kommer tillbaka till vanan nästa gång situationen inträffar. Var extra uppmärksam på helger, lov och perioder när ditt schema ändras, eftersom vanor ofta störs när situationen ser annorlunda ut. Det kan också hjälpa att bocka av varje dag du har gjort det, så att du ser att det går framåt.
 
@@ -99,18 +99,18 @@ Du har läst kurslitteraturen efter lunch varje vardag i två veckor, men det k�
 
 Det kan kännas som att det enda sättet att bryta en dålig vana är att stå emot varje gång. Men att stå emot i stunden är krävande, och det fungerar sämre när du är trött eller stressad. Så länge situationen finns kvar fortsätter den dessutom att sätta igång vanan. Det fungerar ofta bättre att ändra situationen, så att vanan inte sätts igång alls eller så att den blir svårare att genomföra:
 
-1. **Ta bort det som sätter igång vanan.** Lägg telefonen i ett annat rum när du pluggar, stäng av notiser och ha bara de flikar öppna som du behöver.
+1. **Ta bort det som sätter igång vanan.** Lägg telefonen i ett annat rum när du studerar, stäng av notiser och ha bara de flikar öppna som du behöver.
 2. **Gör det krångligare.** Logga ut från appar som brukar ta din tid, eller ladda telefonen utanför sovrummet och använd en vanlig väckarklocka. Även ett litet hinder kan räcka för att du ska hinna tänka efter.
 3. **Bestäm vad du ska göra i stället.** **NÄR** jag får lust att ta upp telefonen, **DÅ** läser jag klart stycket först.
 
 Ofta hänger goda och dåliga vanor ihop. För att lägga dig tidigare kan du till exempel behöva bryta vanan att titta på serier i sängen. När din situation ändå förändras, till exempel när du börjar en ny termin, flyttar eller får ett nytt schema, brukar gamla vanor störas. Det är därför ett bra tillfälle att bygga nya.
 
 ::: mcq
-B vill sluta kolla sociala medier under pluggpassen. Vad fungerar troligen bäst?
+B vill sluta kolla sociala medier under studiepassen. Vad fungerar troligen bäst?
 
-- Lägga telefonen i ett annat rum innan pluggpasset börjar.
+- Lägga telefonen i ett annat rum innan studiepasset börjar.
 
-  Det kan kännas som att det borde räcka att bestämma sig. Men så länge telefonen ligger bredvid sätter den igång vanan, och då måste B stå emot gång på gång. När telefonen är borta sätts vanan inte igång, och B behöver inte lägga kraft på att stå emot. Gör det till en del av hur varje pluggpass börjar.
+  Det kan kännas som att det borde räcka att bestämma sig. Men så länge telefonen ligger bredvid sätter den igång vanan, och då måste B stå emot gång på gång. När telefonen är borta sätts vanan inte igång, och B behöver inte lägga kraft på att stå emot. Gör det till en del av hur varje studiepass börjar.
 
 - Ha telefonen på bordet och öva på att stå emot, så att viljestyrkan blir starkare.
 
@@ -118,7 +118,7 @@ B vill sluta kolla sociala medier under pluggpassen. Vad fungerar troligen bäst
 
 - Påminna sig själv om hur viktig tentan är varje gång hen tar upp telefonen.
 
-  Det är bra att veta varför tentan är viktig, men en vana sätts igång av situationen, inte av hur motiverad B är. Påminnelsen kommer dessutom först när telefonen redan är i handen. Ändra hellre situationen innan pluggpasset börjar.
+  Det är bra att veta varför tentan är viktig, men en vana sätts igång av situationen, inte av hur motiverad B är. Påminnelsen kommer dessutom först när telefonen redan är i handen. Ändra hellre situationen innan studiepasset börjar.
 :::
 
 ## Ett exempel från forskningen
@@ -183,7 +183,7 @@ Skriv en vana i den första rutan och vad som brukar sätta igång den i den and
 **Planen ska handla om:** en vana som brukar komma i vägen för dina studier eller din sömn.
 
 ::: exempelplan
-**VANAN:** ”Jag sätter på en serie så fort jag kommer hem, i stället för att plugga.”
+**VANAN:** ”Jag sätter på en serie så fort jag kommer hem, i stället för att studera.”
 
 **SÄTTS IGÅNG AV:** ”Jag sätter mig i soffan och fjärrkontrollen ligger på bordet.”
 
