@@ -57,7 +57,7 @@ De två studenterna A och B övar på samma kursinnehåll i tre timmar var. A ö
 
 - Den som övade kvällen före tentan, eftersom allt då fanns färskt i minnet.
 
-  Att plugga intensivt kvällen före kan räcka för själva tentan, eftersom allt är färskt. Men just därför kommer svaren lätt under övningen, och då krävs inte så mycket tänkande. Det händer inte så mycket med minnet, och mycket av det A övat glöms snabbt efter tentan.
+  Att studera intensivt kvällen före kan räcka för själva tentan, eftersom allt är färskt. Men just därför kommer svaren lätt under övningen, och då krävs inte så mycket tänkande. Det händer inte så mycket med minnet, och mycket av det A övat glöms snabbt efter tentan.
 
 - Båda minns lika mycket, eftersom de övade lika många timmar var.
 
@@ -65,7 +65,7 @@ De två studenterna A och B övar på samma kursinnehåll i tre timmar var. A ö
 :::
 
 ::: mcq
-Kursen pågår i fem veckor och tentan är i slutet. När är det bäst att börja plugga på allvar?
+Kursen pågår i fem veckor och tentan är i slutet. När är det bäst att börja studera på allvar?
 
 - Första veckan, så att du hinner gå tillbaka till innehållet flera gånger.
 
@@ -73,11 +73,11 @@ Kursen pågår i fem veckor och tentan är i slutet. När är det bäst att bör
 
 - Veckan före tentan, så att allt är färskt i minnet när du skriver tentan.
 
-  Det kan kännas effektivt att plugga nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan, och du har inget att bygga på i nästa kurs.
+  Det kan kännas effektivt att studera nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan, och du har inget att bygga på i nästa kurs.
 
-- Det spelar ingen roll när du börjar, bara du pluggar lika många timmar.
+- Det spelar ingen roll när du börjar, bara du studerar lika många timmar.
 
-  Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut över kursen, eftersom du då får glömma lite och behöver ta fram kunskapen igen. För att kunna sprida ut övningen behöver du börja tidigt.
+  Hur många timmar du studerar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut över kursen, eftersom du då får glömma lite och behöver ta fram kunskapen igen. För att kunna sprida ut övningen behöver du börja tidigt.
 :::
 
 ::: mcq
@@ -143,7 +143,7 @@ När jag övar allt vid ett tillfälle är informationen färsk hela tiden. Svar
 :::: plan
 Det är lättare att följa en plan om du har bestämt i förväg när och vad du ska göra. Skriv en situation som är lätt att känna igen i rutan NÄR och vad du ska göra i rutan DÅ. Var så konkret att du vet exakt hur du ska börja.
 
-**Planen ska handla om:** när du varje vecka ska gå tillbaka till det du redan har pluggat, och vad du ska repetera.
+**Planen ska handla om:** när du varje vecka ska gå tillbaka till det du redan har studerat, och vad du ska repetera.
 
 ::: exempelplan
 **NÄR** jag har ätit lunch på fredagar, **DÅ** tar jag 20 minuter och repeterar det vi har haft i kursen den här veckan och veckan innan.

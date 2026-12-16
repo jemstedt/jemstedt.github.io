@@ -56,38 +56,38 @@ Ett sätt att undvika att hamna efter är att planera din tid och sätta mål oc
 
 När du planerar dina studier kan du bestämma flera saker i förväg:
 
-- **När** ska du plugga, och vid vilken tid?
-- **Var** ska du plugga, och i vilken studiemiljö?
+- **När** ska du studera, och vid vilken tid?
+- **Var** ska du studera, och i vilken studiemiljö?
 - **Vad** ska du göra, till exempel läsa ett kapitel, lära dig begrepp eller skriva på en uppsats?
 - **Hur** ska du göra det, till exempel med vilken studiestrategi?
 
-Ofta saknas någon av delarna. Du kan ha bestämt vad du ska göra men inte när, eller veta när du ska plugga men inte vad du ska göra då. Ju fler av delarna du har bestämt, desto mindre behöver du fundera på när det väl är dags att börja.
+Ofta saknas någon av delarna. Du kan ha bestämt vad du ska göra men inte när, eller veta när du ska studera men inte vad du ska göra då. Ju fler av delarna du har bestämt, desto mindre behöver du fundera på när det väl är dags att börja.
 
 Det finns inget sätt att planera som passar alla. Prova dig fram och se vad som fungerar för dig.
 
 ### Välj en miljö där det är lätt att göra rätt
 
-En del av planen är var du ska plugga. En god studiemiljö är en miljö där det är lätt att göra rätt och svårt att göra fel. Telefonen är en av de vanligaste distraktionerna. Om telefonen ligger bredvid dig är det lätt att ta upp den, även när du egentligen inte vill. Lägg den i ett annat rum eller i väskan, så blir det lättare att låta bli.
+En del av planen är var du ska studera. En god studiemiljö är en miljö där det är lätt att göra rätt och svårt att göra fel. Telefonen är en av de vanligaste distraktionerna. Om telefonen ligger bredvid dig är det lätt att ta upp den, även när du egentligen inte vill. Lägg den i ett annat rum eller i väskan, så blir det lättare att låta bli.
 
 ::: mcq
-Du märker att du ofta tar upp telefonen när du pluggar. Vad gör du?
+Du märker att du ofta tar upp telefonen när du studerar. Vad gör du?
 
 - Lägger telefonen i ett annat rum, eftersom det då blir lättare att låta bli den.
 
-  När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den. Då blir det lättare att hålla fokus på det du pluggar.
+  När telefonen inte finns inom räckhåll behöver du inte hela tiden stå emot frestelsen att ta upp den. Då blir det lättare att hålla fokus på det du studerar.
 
 - Bestämmer dig för att inte titta på telefonen, men låter den ligga kvar på bordet.
 
   Det är bra att du har bestämt dig, men det är svårt att stå emot när telefonen ligger precis bredvid. Varje notis kan dra iväg uppmärksamheten. Lägg hellre telefonen utom räckhåll.
 
-- Pluggar kortare pass, eftersom du ändå inte kan låta bli telefonen särskilt länge.
+- Studerar kortare pass, eftersom du ändå inte kan låta bli telefonen särskilt länge.
 
-  Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du pluggar.
+  Kortare pass kan ibland vara en bra idé, men problemet är inte passens längd. Om du ändrar miljön, så att telefonen inte finns inom räckhåll, kan du få ut mer av den tid du studerar.
 :::
 
 ## Sätt ett slutmål
 
-Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att plugga mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
+Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att studera mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
 
 |   | Exempel |
 |-----------------------------------------------|------------------------|
@@ -123,7 +123,7 @@ När du planerar framlänges från i dag är det lätt att fastna i det som ligg
 | När | Delmål |
 |----------------------------------------------------|--------------------|
 | Vecka 1 | ”Gå igenom kursplanen och gamla tentor.” |
-| Vecka 1 | ”Lägg in pluggpass i kalendern för alla veckor fram till tentan.” |
+| Vecka 1 | ”Lägg in studiepass i kalendern för alla veckor fram till tentan.” |
 | Vecka 1 | ”Läs kapitel 1–2.” |
 | Vecka 2 | ”Läs kapitel 3–5.” |
 | Vecka 2 | ”Förklara de viktigaste begreppen i kapitel 1–5 utan att titta i boken.” |
@@ -144,7 +144,7 @@ Ditt slutmål är att klara en tenta om fem veckor. Vilket av de här är ett br
 
   Ett delmål är ett mindre steg som tar dig en bit närmare slutmålet. Det här delmålet säger exakt vad du ska göra, och det går att klara på en vecka. När du har nått det vet du att du kommer framåt, och du ser vad nästa steg är.
 
-- ”Plugga så mycket som möjligt den här veckan, så att du hinner långt.”
+- ”Studera så mycket som möjligt den här veckan, så att du hinner långt.”
 
   Det kan kännas som ett bra mål, eftersom varje timme tar dig närmare tentan. Men det säger inte vad du ska kunna eller när du är klar, och då är det svårt att avgöra om du har nått det. Bestäm hellre vad du ska kunna efter veckan.
 
@@ -199,7 +199,7 @@ Skriv först slutmålet: vad ska du kunna eller ha gjort, och när? Planera seda
 
 **DELMÅL 2:** ”Vecka 2: Läs kapitel 3 och 4 och förklara de viktigaste begreppen med egna ord.”
 
-**DELMÅL 1:** ”Vecka 1: Ta reda på vad tentan tar upp, lägg in pluggtider i kalendern och läs kapitel 1 och 2.”
+**DELMÅL 1:** ”Vecka 1: Ta reda på vad tentan tar upp, lägg in studietider i kalendern och läs kapitel 1 och 2.”
 :::
 ::::
 

@@ -11,7 +11,7 @@ image: bilder/forgetting_kort.svg
 
 ![](bilder/forgetting_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för glömska: ett timglas."}
 
-När du precis har läst ett kapitel eller varit på en föreläsning känner du ofta igen begreppen, kan följa resonemangen och kan kanske svara på frågor om innehållet. Det är lätt att tro att det du kan nu är det du kommer att kunna senare, till exempel på tentan. Men minnet förändras ofta mer än du tror. Det du inte går tillbaka till kan du glömma snabbt, och det du fortsätter att öva på kan du lära dig ännu bättre. Om du utgår från att det du kan i dag är det du kommer att kunna på tentan, är det lätt att sluta plugga för tidigt och att planera in för lite repetition.
+När du precis har läst ett kapitel eller varit på en föreläsning känner du ofta igen begreppen, kan följa resonemangen och kan kanske svara på frågor om innehållet. Det är lätt att tro att det du kan nu är det du kommer att kunna senare, till exempel på tentan. Men minnet förändras ofta mer än du tror. Det du inte går tillbaka till kan du glömma snabbt, och det du fortsätter att öva på kan du lära dig ännu bättre. Om du utgår från att det du kan i dag är det du kommer att kunna på tentan, är det lätt att sluta studera för tidigt och att planera in för lite repetition.
 
 ::: {.callout-note appearance="simple"}
 Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
@@ -61,14 +61,14 @@ Du har läst en svår text en gång och förstår bara en del av den. Tentan är
 
   Att du inte förstår texten nu säger hur det är efter en läsning, inte hur det blir efter mer övning. Om du går tillbaka till texten flera gånger lär du dig ofta mer än du tror. Ge inte upp efter första gången.
 
-- Det spelar inte så stor roll hur mycket mer du pluggar på texten.
+- Det spelar inte så stor roll hur mycket mer du studerar texten.
 
   Det är lätt att underskatta hur mycket mer övning ger, eftersom du bara vet hur mycket du förstår just nu. Varje gång du går tillbaka till texten och försöker förklara innehållet med egna ord stärks kunskapen. Planera in flera tillfällen före tentan.
 :::
 
 ## Hur vet du vad du kan?
 
-Direkt efter att du har pluggat kan du ofta förklara det mesta, eftersom du nyss läste det. Därför är det svårt att skilja på det du kommer att minnas och det du kommer att glömma. Om du väntar en stund, lägger undan boken och anteckningarna och sedan försöker svara på frågor om innehållet, får du ofta en bättre bild av vad du kan. Det viktiga är att du bara ser frågan och själv måste formulera svaret. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv.
+Direkt efter att du har studerat kan du ofta förklara det mesta, eftersom du nyss läste det. Därför är det svårt att skilja på det du kommer att minnas och det du kommer att glömma. Om du väntar en stund, lägger undan boken och anteckningarna och sedan försöker svara på frågor om innehållet, får du ofta en bättre bild av vad du kan. Det viktiga är att du bara ser frågan och själv måste formulera svaret. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv.
 
 Även det du kan i dag kan du ha glömt till tentan. Att du har svarat rätt på en fråga en gång betyder alltså inte att du är klar med den. Gå tillbaka till innehållet efter några dagar, även till det du redan kan. I lektionerna om [minnesåterkallning](retrieval_practice.qmd) och [fördelad övning](distributed_practice.qmd) får du lära dig mer om hur du kan göra.
 
@@ -144,7 +144,7 @@ Studenterna i studien trodde att de skulle minnas lika mycket oavsett när teste
 Varför kan det kännas som att det du kan nu är det du kommer att kunna på tentan? Skriv ditt svar och jämför sedan med exempelsvaret.
 
 ::: exempelsvar
-När jag precis har pluggat kan jag ofta förklara det mesta, eftersom jag nyss läste det. Jag bedömer vad jag kan utifrån hur väl jag förstår och känner igen innehållet just nu. Då tar jag inte med att jag glömmer det jag inte går tillbaka till, eller att jag lär mig mer av det jag övar på.
+När jag precis har studerat kan jag ofta förklara det mesta, eftersom jag nyss läste det. Jag bedömer vad jag kan utifrån hur väl jag förstår och känner igen innehållet just nu. Då tar jag inte med att jag glömmer det jag inte går tillbaka till, eller att jag lär mig mer av det jag övar på.
 :::
 ::::
 
@@ -164,11 +164,11 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 
 #### [Kornell & Bjork (2009). A stability bias in human memory: Overestimating remembering and underestimating learning](https://doi.org/10.1037/a0017350)
 
-En serie experiment som visar att människor ofta tror att minnet kommer att förbli som det är nu. Både glömska och nyttan av att plugga mer underskattas.
+En serie experiment som visar att människor ofta tror att minnet kommer att förbli som det är nu. Både glömska och nyttan av att studera mer underskattas.
 
 #### [Kornell & Bjork (2007). The promise and perils of self-regulated study](https://doi.org/10.3758/BF03194055)
 
-En text om hur studenter väljer vad de ska plugga på, och om varför det kan bli fel att sluta öva på det du har svarat rätt på en gång.
+En text om hur studenter väljer vad de ska studera, och om varför det kan bli fel att sluta öva på det du har svarat rätt på en gång.
 
 #### [Bjork, Dunlosky & Kornell (2013). Self-regulated learning: Beliefs, techniques, and illusions](https://doi.org/10.1146/annurev-psych-113011-143823)
 
