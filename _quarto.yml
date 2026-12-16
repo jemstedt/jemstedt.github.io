@@ -29,6 +29,7 @@ website:
 format:
   html:
     theme: Journal
+    css: knappar.css
     toc: true
     include-in-header: language.html
 

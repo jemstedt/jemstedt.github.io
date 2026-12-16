@@ -391,3 +391,68 @@
   font-weight: 600;
   color: var(--ml-dampad);
 }
+
+/* ---------- Förra/nästa lektion ---------- */
+/* Knapparna läggs in av mikrolektion.html, före "Användbara resurser" */
+
+.lektionsnav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 0 0 2rem;
+}
+
+.lektionsnav a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.85rem 1.1rem;
+  background: #fff;
+  border: 1px solid var(--ml-kant);
+  border-radius: 0.6rem;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.lektionsnav a:hover,
+.lektionsnav a:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--ml-accent);
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+
+.lektionsnav a:focus-visible {
+  outline: 2px solid var(--ml-accent);
+  outline-offset: 2px;
+}
+
+.lektionsnav-nasta {
+  grid-column: 2;
+  text-align: right;
+}
+
+.lektionsnav-etikett {
+  color: var(--ml-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.lektionsnav-titel {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@media (max-width: 575.98px) {
+  .lektionsnav {
+    grid-template-columns: 1fr;
+  }
+
+  .lektionsnav-nasta {
+    grid-column: 1;
+  }
+}

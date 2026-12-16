@@ -24,6 +24,12 @@
      Egna rutor:  ::: {.plan falt="SLUTMÅL;DELMÅL 2;DELMÅL 1"}
      Rutornas namn skrivs i falt, åtskilda med semikolon.
 
+  Skriptet lägger också in knapparna "Förra lektionen" och "Nästa lektion"
+  precis före avsnittet "Användbara resurser". Ordningen hämtas från korten på
+  översiktssidan (resources/mikrolektioner.qmd), så en ny lektion får knappar
+  automatiskt när den har fått ett kort där. Knapparna syns bara när sidan
+  visas via en webbserver (på sajten eller i förhandsvisningen i RStudio).
+
   Ingenting sparas. Allt händer i besökarens webbläsare.
 -->
 <script>
@@ -290,8 +296,74 @@
     block.classList.add("klar");
   }
 
+  // ---------- Förra/nästa lektion ----------
+
+  function filnamn(adress) {
+    var delar = new URL(adress, location.href).pathname.split("/");
+    return decodeURIComponent(delar[delar.length - 1] || "").replace(/\.qmd$/, ".html");
+  }
+
+  function navLank(lektion, klass, etikett) {
+    var a = document.createElement("a");
+    a.className = klass;
+    a.href = lektion.href;
+    var e = document.createElement("span");
+    e.className = "lektionsnav-etikett";
+    e.textContent = etikett;
+    var t = document.createElement("span");
+    t.className = "lektionsnav-titel";
+    t.textContent = lektion.titel;
+    a.appendChild(e);
+    a.appendChild(t);
+    return a;
+  }
+
+  function byggLektionsnav() {
+    var oversikt = new URL("../mikrolektioner.html", location.href);
+    fetch(oversikt)
+      .then(function (svar) { return svar.ok ? svar.text() : Promise.reject(); })
+      .then(function (html) {
+        var sida = new DOMParser().parseFromString(html, "text/html");
+        var lektioner = [];
+        sida.querySelectorAll(".kort a.stretched-link").forEach(function (a) {
+          lektioner.push({
+            href: new URL(a.getAttribute("href"), oversikt).href,
+            titel: a.textContent.trim()
+          });
+        });
+        var denna = filnamn(location.href);
+        var i = lektioner.findIndex(function (l) { return filnamn(l.href) === denna; });
+        if (i < 0) return;
+
+        var nav = document.createElement("nav");
+        nav.className = "lektionsnav";
+        nav.setAttribute("aria-label", "Fler lektioner");
+        if (i > 0) {
+          nav.appendChild(navLank(lektioner[i - 1], "lektionsnav-forra", "← Förra lektionen"));
+        }
+        if (i < lektioner.length - 1) {
+          nav.appendChild(navLank(lektioner[i + 1], "lektionsnav-nasta", "Nästa lektion →"));
+        }
+        if (!nav.children.length) return;
+
+        var resurser = null;
+        document.querySelectorAll("main.content section.level2").forEach(function (s) {
+          var h = s.querySelector(":scope > h2");
+          if (h && /användbara resurser/i.test(h.textContent)) resurser = s;
+        });
+        if (resurser) {
+          resurser.parentNode.insertBefore(nav, resurser);
+        } else {
+          var sista = document.querySelector("main.content > p:last-of-type");
+          if (sista) sista.parentNode.insertBefore(nav, sista);
+        }
+      })
+      .catch(function () { /* Utan webbserver visas inga knappar */ });
+  }
+
   document.querySelectorAll(".mcq").forEach(byggFlerval);
   document.querySelectorAll(".forklara").forEach(byggForklara);
   document.querySelectorAll(".plan").forEach(byggPlan);
+  byggLektionsnav();
 })();
 </script>
