@@ -186,16 +186,6 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 :::
 ::::
 
-## Läs mer om forskningen
-
-#### [Credé & Kuncel (2008). Study habits, skills, and attitudes: The third pillar supporting collegiate academic performance](https://doi.org/10.1111/j.1745-6924.2008.00089.x)
-
-En sammanställning av studier som visar att studenters studievanor och inställning till studierna hänger ihop med hur det går för dem på universitetet.
-
-#### [Briggs, Clark & Hall (2012). Building bridges: Understanding student transition to university](https://doi.org/10.1080/13538322.2011.614468)
-
-En studie om övergången till universitetet och om vad lärosäten kan göra för att underlätta den.
-
 ## Användbara resurser
 
 #### [Planera dina studier](study_planning.qmd)
