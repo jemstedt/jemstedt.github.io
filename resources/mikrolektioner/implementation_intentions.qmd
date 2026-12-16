@@ -110,7 +110,7 @@ Om jag bara har bestämt mig för att plugga mer måste jag hela tiden avgöra n
 ## Gör en plan
 
 :::: plan
-Välj något du behöver göra den här veckan, till exempel att börja på en inlämning eller att repetera inför ett seminarium. Skriv en situation som är lätt att känna igen i rutan NÄR, till exempel en viss dag och tid eller något du ändå brukar göra. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du vad du ska göra. Var så konkret att du vet exakt hur du ska börja.
+Gör en plan för något du behöver göra den här veckan, till exempel att börja på en inlämning eller att repetera inför ett seminarium. I rutan NÄR skriver du en situation som är lätt att känna igen, till exempel en viss dag och tid. I rutan DÅ skriver du vad du ska göra, så konkret att du vet exakt hur du ska börja.
 
 ::: exempelplan
 **NÄR** jag kommer hem från föreläsningen på onsdag, **DÅ** sätter jag mig vid skrivbordet och skriver en disposition till inlämningen.
@@ -118,7 +118,7 @@ Välj något du behöver göra den här veckan, till exempel att börja på en i
 ::::
 
 :::: plan
-Tänk nu på vad som brukar hindra dig när du pluggar. Skriv hindret i rutan NÄR och vad du ska göra när det dyker upp i rutan DÅ.
+Gör nu en plan för ett hinder som brukar dyka upp när du pluggar, till exempel telefonen eller ett stycke du inte förstår. I rutan NÄR skriver du hindret. I rutan DÅ skriver du vad du ska göra när det dyker upp.
 
 ::: exempelplan
 **NÄR** jag kommer till ett stycke som jag inte förstår, **DÅ** markerar jag det, läser vidare och går tillbaka till det när jag har läst klart avsnittet.

@@ -188,7 +188,7 @@ I en klassisk studie fick studenter i psykologi som skrev sitt examensarbete upp
 ## Gör en egen plan
 
 :::: {.plan falt="SLUTMÅL;DELMÅL 3;DELMÅL 2;DELMÅL 1"}
-Välj något du ska göra de närmaste veckorna, till exempel en tenta, en inlämning eller en del av en kurs. Skriv först slutmålet: vad ska du kunna eller ha gjort, och när? Planera sedan baklänges. Vad behöver du ha gjort strax innan slutmålet, och vad behöver du ha gjort innan dess? Delmål 1 blir då det du ska göra först.
+Gör en plan för något du ska klara de närmaste veckorna, till exempel en tenta eller en inlämning. Skriv först slutmålet: vad ska du kunna eller ha gjort, och när? Planera sedan baklänges: vad behöver du ha gjort strax innan, och innan dess? Delmål 1 blir det du ska göra först.
 
 ::: exempelplan
 **SLUTMÅL:** ”Klara tentan i kursens första del om fem veckor.”
@@ -202,7 +202,7 @@ Välj något du ska göra de närmaste veckorna, till exempel en tenta, en inlä
 ::::
 
 :::: plan
-Det är lättare att följa en plan om du i förväg har bestämt när du ska genomföra den och vad du ska göra. Välj en situation som är lätt att känna igen, till exempel en viss dag och tid eller något du ändå brukar göra, och skriv den i rutan NÄR. När situationen sedan inträffar påminner den dig om planen. I rutan DÅ skriver du hur du ska börja på det första delmålet. Var så konkret att du vet exakt hur du ska börja. Mer om sådana planer finns i lektionen [Bestäm i förväg när, var och hur](implementation_intentions.qmd).
+Gör nu en plan för hur du ska börja på delmål 1. I rutan NÄR skriver du en situation som är lätt att känna igen, till exempel en viss dag och tid. I rutan DÅ skriver du vad du ska göra, så konkret att du vet exakt hur du ska börja. Mer om sådana planer finns i lektionen [Bestäm i förväg när, var och hur](implementation_intentions.qmd).
 
 ::: exempelplan
 **NÄR** jag har ätit lunch på måndag, **DÅ** sätter jag mig i biblioteket och tar reda på vad tentan tar upp.
