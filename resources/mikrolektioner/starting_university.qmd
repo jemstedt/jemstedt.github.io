@@ -1,0 +1,195 @@
+---
+title: "Vad är nytt när du börjar på universitetet?"
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+body-classes: mikrolektion
+image: bilder/starting_university_kort.svg
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+![](bilder/starting_university_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att börja på universitetet: en byggnad med gavel, pelare och trappsteg."}
+
+På gymnasiet hade du troligen lektioner varje dag, och läraren sa ofta vad du skulle läsa, när läxorna skulle vara klara och vad som skulle komma på provet. När du börjar på universitetet kan det kännas som att du har gott om tid. Schemat har luckor, och ingen frågar om du har läst det du skulle. Men på universitetet är det tänkt att en stor del av lärandet sker när du pluggar på egen hand. Om du utgår från att det fungerar som på gymnasiet är det lätt att hamna efter redan de första veckorna, utan att märka det.
+
+::: {.callout-note appearance="simple"}
+Inget av det du väljer eller skriver på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågorna är bara till för att du ska öva.
+:::
+
+## Du ansvarar själv för ditt lärande
+
+På universitetet har du oftast mindre undervisning än du är van vid. Föreläsningarna tar upp en del av innehållet, men inte allt som kan komma på tentan. Du behöver själv ta reda på vad du ska kunna, hitta kurslitteraturen och se till att du hinner läsa den. Ingen kontrollerar heller att du gör det, förrän det är dags för tentan eller inlämningen.
+
+Det du behöver veta finns ofta i kursens dokument, till exempel kursplanen, schemat, läsanvisningarna och betygskriterierna. I kursplanen står det vad du ska kunna efter kursen, och i betygskriterierna hur det bedöms. Ta dig tid att gå igenom dokumenten när en ny kurs börjar. Då vet du tidigt vad som förväntas av dig, och du behöver inte gissa.
+
+```{=html}
+<!--
+  Så skriver du en flervalsfråga:
+  Första stycket är frågan. Varje punkt i listan är ett alternativ.
+  I varje punkt är första stycket alternativet och andra stycket feedbacken.
+  Rätt alternativ skrivs alltid först. Ordningen blandas varje gång sidan laddas.
+-->
+```
+
+::: mcq
+En ny kurs börjar på måndag. Du har fått schemat och en länk till kursens sida. Vad gör du först?
+
+- Läser kursplanen och läsanvisningarna för att se vad du ska kunna och läsa.
+
+  Det kan kännas som att föreläsningarna kommer att visa vad som är viktigt. Men på universitetet tar föreläsningarna sällan upp allt, och det är du som ansvarar för att du når kursens mål. När du vet vad du ska kunna från början är det lättare att välja vad du ska läsa och när.
+
+- Väntar till första föreläsningen, där läraren troligen går igenom vad som är viktigt.
+
+  På gymnasiet sa läraren ofta vad du skulle göra. På universitetet går läraren kanske igenom kursen, men det är du som ansvarar för att ta reda på vad du ska kunna. Läs kursplanen och läsanvisningarna innan kursen börjar.
+
+- Börjar läsa kursboken från första sidan, så att du kommer igång direkt.
+
+  Det är bra att komma igång tidigt. Men utan att veta vad du ska kunna är det svårt att veta vad som är viktigt i boken, eller om du ens ska läsa hela. Läs först kursplanen och läsanvisningarna, och börja sedan läsa.
+:::
+
+## Tiden utan undervisning är också studietid
+
+På universitetet är det tänkt att du ska plugga ungefär lika mycket som en heltidsanställd arbetar, det vill säga runt 40 timmar i veckan. Undervisningen är bara en del av den tiden. Resten är tid då du ska läsa, öva och skriva på egen hand. En dag eller en vecka utan undervisning betyder alltså oftast inte att du är ledig. Det kan till exempel vara tid som är tänkt för en hemtenta, ett grupparbete eller för att läsa in kurslitteraturen.
+
+Det kan hjälpa att se studierna som ett jobb. Bestäm när din studiedag börjar och slutar, och plugga på samma tider även de dagar då du inte har undervisning. Då hinner du mer, och du behöver inte heller plugga på kvällar och helger för att komma ikapp. I lektionen [Planera dina studier](study_planning.qmd) får du lära dig mer om hur du kan göra.
+
+::: mcq
+A har undervisning på måndag och torsdag. Resten av veckan står det inget i schemat. Hur bör A troligen se på tisdag, onsdag och fredag?
+
+- Som studiedagar, eftersom det mesta av lärandet är tänkt att ske på egen hand.
+
+  När schemat är tomt är det lätt att tro att det inte finns något att göra. Men på universitetet är det tänkt att det mesta av pluggandet sker mellan undervisningstillfällena. Planera in vad du ska göra under dagarna utan undervisning, på ungefär samma tider som en arbetsdag.
+
+- Som lediga dagar, eftersom undervisningen är det som visar hur mycket som krävs.
+
+  På gymnasiet var det ofta lektionerna som visade hur mycket du behövde jobba. På universitetet är undervisningen bara en del av studietiden, och resten är tänkt för eget pluggande. Planera in vad du ska göra de dagar då du inte har undervisning.
+
+- Som tid att ta igen det du inte hann, eftersom det ofta räcker att plugga inför tentan.
+
+  Det kan kännas som att du hinner ikapp när tentan närmar sig. Men om du väntar blir det ofta mer att göra än du tror, och då är det lätt att hamna efter. Använd dagarna utan undervisning till att plugga regelbundet, från början av kursen.
+:::
+
+## Det är mycket mer att läsa
+
+På universitetet är det ofta mycket mer att läsa än på gymnasiet. En kurs på några veckor kan innehålla flera hundra sidor kurslitteratur, och texterna är ofta svårare. Det är därför lätt att fokusera på att hinna läsa allt en gång. Men om du bara läser texten en gång glömmer du troligen mycket av den innan tentan.
+
+Planera därför in tid både för att läsa och för att gå tillbaka till det du har läst. Lägg undan boken då och då och försök förklara innehållet med egna ord. När du försöker förklara något går du igenom det du kan om ämnet, och det är de tankarna som stärker kunskapen i minnet. I lektionerna om [minnesåterkallning](retrieval_practice.qmd) och [fördelad övning](distributed_practice.qmd) får du lära dig mer om hur du kan göra.
+
+::: mcq
+B har en tenta om fyra veckor och flera hundra sidor att läsa. Hur bör B troligen planera sin läsning?
+
+- Läsa en del varje vecka och planera in tid för att försöka förklara det lästa utan boken.
+
+  Det kan kännas som att det viktigaste är att hinna läsa alla sidor. Men om du bara läser en gång glömmer du troligen mycket innan tentan. När du lägger undan boken och försöker förklara innehållet stärks kunskapen i minnet. Planera in tid för det redan från början.
+
+- Läsa så mycket som möjligt de första veckorna och sedan läsa om allt veckan före tentan.
+
+  Att läsa om allt i slutet kan kännas som en bra repetition, eftersom texten känns bekant. Men att känna igen en text är inte samma sak som att kunna förklara den. Lägg undan boken då och då och försök förklara innehållet med egna ord, med tid emellan.
+
+- Läsa allt noggrant en gång och stryka under det viktigaste, så att det sitter direkt.
+
+  När du läser noggrant och stryker under kan det kännas som att du lär dig mycket. Men det mesta av det du bara läser en gång glömmer du troligen innan tentan. Gå tillbaka till texten flera gånger och försök förklara innehållet med egna ord.
+:::
+
+## Det räcker inte att kunna återge det du har läst
+
+På gymnasiet räckte det ofta att kunna återge det som stod i boken. På universitetet vill lärarna i stället oftast se att du kan tänka vidare. Det kan betyda att du förklarar hur olika begrepp och teorier hänger ihop, att du jämför olika forskares resultat eller att du använder det du har lärt dig i en ny situation. Lärarna vill inte heller veta vad du tycker eller känner om ämnet, utan att du kan motivera det du skriver.
+
+Det påverkar hur du bör plugga. Om du bara försöker lära dig det som står i texten blir det svårt att använda kunskapen på nya sätt. Fråga dig därför när du läser: Varför är det så här? Hur hänger det här ihop med det jag läste förra veckan? Var kan jag använda det här? När du försöker svara på sådana frågor måste du tänka igenom det du kan, och då blir det lättare att använda kunskapen på tentan.
+
+::: mcq
+På en tenta står det: "Jämför de två teorierna och förklara vilken som bäst förklarar resultaten i fallet nedan." Hur pluggar du troligen bäst inför en sådan fråga?
+
+- Övar på att förklara hur teorierna skiljer sig åt och vilka resultat de förklarar.
+
+  Det kan kännas tryggt att kunna det som står i boken nästan ordagrant. Men frågan kräver att du jämför teorierna och använder dem på ett nytt fall. Öva på att förklara skillnaderna och på att använda teorierna på egna exempel, utan boken framför dig.
+
+- Lär dig sammanfattningarna av båda teorierna så noggrant att du kan skriva av dem.
+
+  När du kan återge en sammanfattning kan det kännas som att du kan teorin. Men frågan kräver att du jämför teorierna och använder dem på ett nytt fall, och det står sällan i någon sammanfattning. Öva på att förklara skillnaderna och använda teorierna på egna exempel.
+
+- Bestämmer vilken teori du själv tycker bäst om och lär dig den grundligt.
+
+  Det är lätt att tro att det handlar om att ha en egen åsikt. Men läraren vill troligen se att du kan motivera din slutsats med hjälp av båda teorierna. Lär dig båda och öva på att förklara hur de skiljer sig åt.
+:::
+
+## Ett exempel från forskningen
+
+```{=html}
+<!--
+  Platshållare: här ska en video läggas in.
+  När videon finns, lägg den i mikrolektioner/video/ och lägg in en video-rad
+  likadan som i distributed_practice.qmd, men med den nya filen.
+-->
+```
+
+I en studie fick drygt 300 universitetsstudenter, de flesta under sitt första år, svara på frågor om hur de pluggade. En av frågorna var hur de bestämde vad de skulle plugga på härnäst. De flesta svarade att de pluggade på det som skulle vara klart först, eller på det som redan var försenat. Bara drygt en av tio svarade att de planerade sina studier i förväg.
+
+Studenterna fick också uppge sina betyg. Studenter med lägre betyg styrdes oftare av det som skulle vara klart först, och de pluggade oftare sent på natten. Studenter med högre betyg planerade oftare i förväg. Studien visar inte att det var planeringen som gav de högre betygen, men den tyder på att det är vanligt att låta nästa deadline bestämma vad du pluggar på.
+
+::: {.callout-note appearance="simple"}
+**Studien:** Hartwig, M. K., & Dunlosky, J. (2012). [Study strategies of college students: Are self-testing and scheduling related to achievement?](https://doi.org/10.3758/s13423-011-0181-y) *Psychonomic Bulletin & Review, 19*(1), 126–134.
+:::
+
+::: mcq
+De flesta studenterna i studien pluggade på det som skulle vara klart först. Varför kan det bli ett problem på universitetet?
+
+- Det som inte har en nära deadline, som att läsa in kurslitteraturen, skjuts lätt upp.
+
+  Att plugga på det som ska vara klart först kan kännas som att prioritera rätt. Men på universitetet är det mycket som inte har en egen deadline, till exempel att läsa och gå tillbaka till kurslitteraturen. Planera in det i förväg, så att det inte hamnar sist.
+
+- Det blir svårt att veta vilken uppgift som ska vara klar först.
+
+  Studenterna visste troligen vilken uppgift som skulle vara klar först, eftersom det var just det de utgick från. Problemet är i stället att det som inte har en nära deadline, som att läsa kurslitteraturen, lätt skjuts upp. Planera in det i förväg.
+
+- Det gör att studenterna pluggar för mycket på uppgifter som inte är viktiga.
+
+  Uppgifter med en nära deadline är ofta viktiga, så det är inte där problemet ligger. Problemet är att det som inte har en egen deadline, som att läsa kurslitteraturen, lätt skjuts upp. Planera in det i förväg.
+:::
+
+## Förklara med egna ord
+
+:::: forklara
+Varför är det lätt att hamna efter i början av studierna på universitetet, även om du hade bra studievanor på gymnasiet? Skriv ditt svar och jämför sedan med exempelsvaret.
+
+::: exempelsvar
+På gymnasiet bestämde läraren ofta vad jag skulle göra och när. På universitetet har jag mindre undervisning, och mycket av lärandet är tänkt att ske när jag pluggar på egen hand. Om jag ser luckorna i schemat som ledig tid, eller bara pluggar inför nästa deadline, skjuts läsningen lätt upp utan att någon märker det, inte ens jag själv.
+:::
+::::
+
+## Gör en plan
+
+:::: plan
+Det är lättare att följa en plan om du har bestämt i förväg när och vad du ska göra. Skriv en situation som är lätt att känna igen i rutan NÄR och vad du ska göra i rutan DÅ. Var så konkret att du vet exakt hur du ska börja.
+
+**Planen ska handla om:** hur du ska använda tiden utan undervisning till att plugga.
+
+::: exempelplan
+**NÄR** jag har en dag utan undervisning, **DÅ** sätter jag mig i biblioteket klockan nio och läser det kapitel som står näst på tur i läsanvisningarna.
+:::
+::::
+
+## Läs mer om forskningen
+
+#### [Credé & Kuncel (2008). Study habits, skills, and attitudes: The third pillar supporting collegiate academic performance](https://doi.org/10.1111/j.1745-6924.2008.00089.x)
+
+En sammanställning av studier som visar att studenters studievanor och inställning till studierna hänger ihop med hur det går för dem på universitetet.
+
+#### [Briggs, Clark & Hall (2012). Building bridges: Understanding student transition to university](https://doi.org/10.1080/13538322.2011.614468)
+
+En studie om övergången till universitetet och om vad lärosäten kan göra för att underlätta den.
+
+## Användbara resurser
+
+#### [Planera dina studier](study_planning.qmd)
+
+En mikrolektion om hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål.
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet beskriver vad som förväntas av dig som student och ger råd om planering och läsning.
+
+------------------------------------------------------------------------
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
