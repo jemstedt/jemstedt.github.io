@@ -277,6 +277,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
+<link rel="stylesheet" href="../../knappar.css">
 <link rel="stylesheet" href="mikrolektioner.css">
 </head>
 
@@ -418,20 +419,20 @@ ul.task-list li input[type="checkbox"] {
 <li><p>Den som övade en timme i veckan, eftersom hen hann glömma lite och fick tänka mer för att komma ihåg.</p>
 <p>Mellan gångerna hinner B glömma lite. Vid nästa övningstillfälle kommer svaren inte direkt, och då går B igenom det hen kan om begreppen för att hitta dem. Det är de tankarna som stärker kunskapen i minnet. A övar allt medan det är färskt, och då kommer svaren så lätt att det inte krävs så mycket tänkande.</p></li>
 <li><p>Den som övade kvällen före tentan, eftersom allt då fanns färskt i minnet.</p>
-<p>Att plugga intensivt kvällen före kan räcka för själva tentan, eftersom allt är färskt. Men just därför kommer svaren lätt under övningen, och då krävs inte så mycket tänkande. Det händer inte så mycket med minnet, och mycket av det A övat glöms snabbt efter tentan.</p></li>
+<p>Att studera intensivt kvällen före kan räcka för själva tentan, eftersom allt är färskt. Men just därför kommer svaren lätt under övningen, och då krävs inte så mycket tänkande. Det händer inte så mycket med minnet, och mycket av det A övat glöms snabbt efter tentan.</p></li>
 <li><p>Båda minns lika mycket, eftersom de övade lika många timmar var.</p>
 <p>Det spelar roll hur övningen fördelas, inte bara hur länge du övar. När B kommer tillbaka efter en vecka har en del glömts bort, och svaren måste letas fram. Det kräver mer tänkande, och det är de tankarna som gör att samma tid ger mer när den sprids ut.</p></li>
 </ul>
 </div>
 <div class="mcq">
-<p>Kursen pågår i fem veckor och tentan är i slutet. När är det bäst att börja plugga på allvar?</p>
+<p>Kursen pågår i fem veckor och tentan är i slutet. När är det bäst att börja studera på allvar?</p>
 <ul>
 <li><p>Första veckan, så att du hinner gå tillbaka till innehållet flera gånger.</p>
 <p>Om du börjar tidigt hinner du öva på samma innehåll flera gånger med tid emellan. Mellan gångerna glömmer du lite, och när du kommer tillbaka behöver du tänka efter för att få fram det du lärt dig. Det är de tankarna som stärker kunskapen i minnet. Börjar du sent finns det helt enkelt inte tid att sprida ut övningen.</p></li>
 <li><p>Veckan före tentan, så att allt är färskt i minnet när du skriver tentan.</p>
-<p>Det kan kännas effektivt att plugga nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan, och du har inget att bygga på i nästa kurs.</p></li>
-<li><p>Det spelar ingen roll när du börjar, bara du pluggar lika många timmar.</p>
-<p>Hur många timmar du pluggar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut över kursen, eftersom du då får glömma lite och behöver ta fram kunskapen igen. För att kunna sprida ut övningen behöver du börja tidigt.</p></li>
+<p>Det kan kännas effektivt att studera nära tentan, eftersom allt är färskt. Men då hinner du bara möta innehållet några gånger tätt efter varandra, och svaren kommer så lätt att du inte behöver tänka så mycket. Mycket av det du lärt dig glöms snabbt efter tentan, och du har inget att bygga på i nästa kurs.</p></li>
+<li><p>Det spelar ingen roll när du börjar, bara du studerar lika många timmar.</p>
+<p>Hur många timmar du studerar spelar roll, men också hur de är fördelade. Samma tid ger mer om den sprids ut över kursen, eftersom du då får glömma lite och behöver ta fram kunskapen igen. För att kunna sprida ut övningen behöver du börja tidigt.</p></li>
 </ul>
 </div>
 <div class="mcq">
@@ -481,7 +482,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="gör-en-plan">Gör en plan</h2>
 <div class="plan">
 <p>Det är lättare att följa en plan om du har bestämt i förväg när och vad du ska göra. Skriv en situation som är lätt att känna igen i rutan NÄR och vad du ska göra i rutan DÅ. Var så konkret att du vet exakt hur du ska börja.</p>
-<p><strong>Planen ska handla om:</strong> när du varje vecka ska gå tillbaka till det du redan har pluggat, och vad du ska repetera.</p>
+<p><strong>Planen ska handla om:</strong> när du varje vecka ska gå tillbaka till det du redan har studerat, och vad du ska repetera.</p>
 <div class="exempelplan">
 <p><strong>NÄR</strong> jag har ätit lunch på fredagar, <strong>DÅ</strong> tar jag 20 minuter och repeterar det vi har haft i kursen den här veckan och veckan innan.</p>
 </div>
@@ -556,6 +557,12 @@ ul.task-list li input[type="checkbox"] {
 
      Egna rutor:  ::: {.plan falt="SLUTMÅL;DELMÅL 2;DELMÅL 1"}
      Rutornas namn skrivs i falt, åtskilda med semikolon.
+
+  Skriptet lägger också in knapparna "Förra lektionen" och "Nästa lektion"
+  precis före avsnittet "Användbara resurser". Ordningen hämtas från korten på
+  översiktssidan (resources/mikrolektioner.qmd), så en ny lektion får knappar
+  automatiskt när den har fått ett kort där. Knapparna syns bara när sidan
+  visas via en webbserver (på sajten eller i förhandsvisningen i RStudio).
 
   Ingenting sparas. Allt händer i besökarens webbläsare.
 -->
@@ -823,9 +830,75 @@ ul.task-list li input[type="checkbox"] {
     block.classList.add("klar");
   }
 
+  // ---------- Förra/nästa lektion ----------
+
+  function filnamn(adress) {
+    var delar = new URL(adress, location.href).pathname.split("/");
+    return decodeURIComponent(delar[delar.length - 1] || "").replace(/\.qmd$/, ".html");
+  }
+
+  function navLank(lektion, klass, etikett) {
+    var a = document.createElement("a");
+    a.className = klass;
+    a.href = lektion.href;
+    var e = document.createElement("span");
+    e.className = "lektionsnav-etikett";
+    e.textContent = etikett;
+    var t = document.createElement("span");
+    t.className = "lektionsnav-titel";
+    t.textContent = lektion.titel;
+    a.appendChild(e);
+    a.appendChild(t);
+    return a;
+  }
+
+  function byggLektionsnav() {
+    var oversikt = new URL("../mikrolektioner.html", location.href);
+    fetch(oversikt)
+      .then(function (svar) { return svar.ok ? svar.text() : Promise.reject(); })
+      .then(function (html) {
+        var sida = new DOMParser().parseFromString(html, "text/html");
+        var lektioner = [];
+        sida.querySelectorAll(".kort a.stretched-link").forEach(function (a) {
+          lektioner.push({
+            href: new URL(a.getAttribute("href"), oversikt).href,
+            titel: a.textContent.trim()
+          });
+        });
+        var denna = filnamn(location.href);
+        var i = lektioner.findIndex(function (l) { return filnamn(l.href) === denna; });
+        if (i < 0) return;
+
+        var nav = document.createElement("nav");
+        nav.className = "lektionsnav";
+        nav.setAttribute("aria-label", "Fler lektioner");
+        if (i > 0) {
+          nav.appendChild(navLank(lektioner[i - 1], "lektionsnav-forra", "← Förra lektionen"));
+        }
+        if (i < lektioner.length - 1) {
+          nav.appendChild(navLank(lektioner[i + 1], "lektionsnav-nasta", "Nästa lektion →"));
+        }
+        if (!nav.children.length) return;
+
+        var resurser = null;
+        document.querySelectorAll("main.content section.level2").forEach(function (s) {
+          var h = s.querySelector(":scope > h2");
+          if (h && /användbara resurser/i.test(h.textContent)) resurser = s;
+        });
+        if (resurser) {
+          resurser.parentNode.insertBefore(nav, resurser);
+        } else {
+          var sista = document.querySelector("main.content > p:last-of-type");
+          if (sista) sista.parentNode.insertBefore(nav, sista);
+        }
+      })
+      .catch(function () { /* Utan webbserver visas inga knappar */ });
+  }
+
   document.querySelectorAll(".mcq").forEach(byggFlerval);
   document.querySelectorAll(".forklara").forEach(byggForklara);
   document.querySelectorAll(".plan").forEach(byggPlan);
+  byggLektionsnav();
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

@@ -81,7 +81,7 @@
     "href": "resources/apple_game_simulation.html#uppskattad-sannolikhet-att-vinna-spelet-med-10-20-och-30-äpplen-estimated-probability-of-winning-the-game-for-10-20-30-apples",
     "title": "Simulering av äppelspelet för Stockholm Bayes ClubApple Game Simulation for Stockholm Bayes Club",
     "section": "Uppskattad sannolikhet att vinna spelet med 10, 20 och 30 äpplen Estimated probability of winning the game for 10, 20, 30 apples",
-    "text": "Uppskattad sannolikhet att vinna spelet med 10, 20 och 30 äpplen Estimated probability of winning the game for 10, 20, 30 apples\n\n\nVisa kod\nlibrary(scales)\n\np10 &lt;- percent(mean(results &gt;= 10))\np20 &lt;- percent(mean(results &gt;= 20))\np30 &lt;- percent(mean(results &gt;= 30))\n\ncat(\n  \" ≥10 apples:\", p10,\"\\n\",\n  \"≥20 apples:\", p20,\"\\n\",\n  \"≥30 apples:\", p30\n)\n\n\n ≥10 apples: 88% \n ≥20 apples: 65% \n ≥30 apples: 41%\n\n\n← Tillbaka till resurser← Back to Resources"
+    "text": "Uppskattad sannolikhet att vinna spelet med 10, 20 och 30 äpplen Estimated probability of winning the game for 10, 20, 30 apples\n\n\nVisa kod\nlibrary(scales)\n\np10 &lt;- percent(mean(results &gt;= 10))\np20 &lt;- percent(mean(results &gt;= 20))\np30 &lt;- percent(mean(results &gt;= 30))\n\ncat(\n  \" ≥10 apples:\", p10,\"\\n\",\n  \"≥20 apples:\", p20,\"\\n\",\n  \"≥30 apples:\", p30\n)\n\n\n &lt;U+2265&gt;10 apples: 88% \n &lt;U+2265&gt;20 apples: 65% \n &lt;U+2265&gt;30 apples: 41%\n\n\n← Tillbaka till resurser← Back to Resources"
   },
   {
     "objectID": "resources/study_manual.html",

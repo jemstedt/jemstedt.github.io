@@ -277,6 +277,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
+<link rel="stylesheet" href="../../knappar.css">
 <link rel="stylesheet" href="mikrolektioner.css">
 </head>
 
@@ -462,7 +463,7 @@ ul.task-list li input[type="checkbox"] {
 <p>När du skriver utan att titta behöver du leta i minnet efter det du precis lärt dig, och då går du igenom det du kan om ämnet. Tankarna som uppstår under sökandet och skrivandet bidrar till att förankra kunskapen i minnet. När du sedan tittar i dina anteckningar eller i kurslitteraturen ser du vad du missade eller förklarade fel.</p></li>
 <li><p>Läs igenom anteckningarna direkt, medan allt fortfarande är färskt.</p>
 <p>Anteckningarna känns bekanta eftersom du nyss hörde allt. Men när du läser dem behöver du inte ta fram något själv, och då händer inte så mycket med minnet. Försök först minnas och förklara, och använd sedan anteckningarna för att kontrollera.</p></li>
-<li><p>Vänta med att gå igenom innehållet tills du pluggar inför tentan.</p>
+<li><p>Vänta med att gå igenom innehållet tills du studerar inför tentan.</p>
 <p>Om du väntar så länge har du hunnit glömma mycket, och då kan det bli svårt att få fram något alls. Försök minnas och förklara redan samma dag eller dagen efter. Gå sedan tillbaka till innehållet igen några dagar senare.</p></li>
 </ul>
 </div>
@@ -480,7 +481,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="gör-en-plan">Gör en plan</h2>
 <div class="plan">
 <p>Det är lättare att följa en plan om du har bestämt i förväg när och vad du ska göra. Skriv en situation som är lätt att känna igen i rutan NÄR och vad du ska göra i rutan DÅ. Var så konkret att du vet exakt hur du ska börja.</p>
-<p><strong>Planen ska handla om:</strong> när och hur du ska testa dig själv på det du pluggar, till exempel när du har läst klart ett avsnitt.</p>
+<p><strong>Planen ska handla om:</strong> när och hur du ska testa dig själv på det du studerar, till exempel när du har läst klart ett avsnitt.</p>
 <div class="exempelplan">
 <p><strong>NÄR</strong> jag har läst klart ett avsnitt i kursboken, <strong>DÅ</strong> stänger jag boken och skriver ned de viktigaste begreppen ur minnet innan jag kontrollerar i boken.</p>
 </div>
@@ -547,6 +548,12 @@ ul.task-list li input[type="checkbox"] {
 
      Egna rutor:  ::: {.plan falt="SLUTMÅL;DELMÅL 2;DELMÅL 1"}
      Rutornas namn skrivs i falt, åtskilda med semikolon.
+
+  Skriptet lägger också in knapparna "Förra lektionen" och "Nästa lektion"
+  precis före avsnittet "Användbara resurser". Ordningen hämtas från korten på
+  översiktssidan (resources/mikrolektioner.qmd), så en ny lektion får knappar
+  automatiskt när den har fått ett kort där. Knapparna syns bara när sidan
+  visas via en webbserver (på sajten eller i förhandsvisningen i RStudio).
 
   Ingenting sparas. Allt händer i besökarens webbläsare.
 -->
@@ -814,9 +821,75 @@ ul.task-list li input[type="checkbox"] {
     block.classList.add("klar");
   }
 
+  // ---------- Förra/nästa lektion ----------
+
+  function filnamn(adress) {
+    var delar = new URL(adress, location.href).pathname.split("/");
+    return decodeURIComponent(delar[delar.length - 1] || "").replace(/\.qmd$/, ".html");
+  }
+
+  function navLank(lektion, klass, etikett) {
+    var a = document.createElement("a");
+    a.className = klass;
+    a.href = lektion.href;
+    var e = document.createElement("span");
+    e.className = "lektionsnav-etikett";
+    e.textContent = etikett;
+    var t = document.createElement("span");
+    t.className = "lektionsnav-titel";
+    t.textContent = lektion.titel;
+    a.appendChild(e);
+    a.appendChild(t);
+    return a;
+  }
+
+  function byggLektionsnav() {
+    var oversikt = new URL("../mikrolektioner.html", location.href);
+    fetch(oversikt)
+      .then(function (svar) { return svar.ok ? svar.text() : Promise.reject(); })
+      .then(function (html) {
+        var sida = new DOMParser().parseFromString(html, "text/html");
+        var lektioner = [];
+        sida.querySelectorAll(".kort a.stretched-link").forEach(function (a) {
+          lektioner.push({
+            href: new URL(a.getAttribute("href"), oversikt).href,
+            titel: a.textContent.trim()
+          });
+        });
+        var denna = filnamn(location.href);
+        var i = lektioner.findIndex(function (l) { return filnamn(l.href) === denna; });
+        if (i < 0) return;
+
+        var nav = document.createElement("nav");
+        nav.className = "lektionsnav";
+        nav.setAttribute("aria-label", "Fler lektioner");
+        if (i > 0) {
+          nav.appendChild(navLank(lektioner[i - 1], "lektionsnav-forra", "← Förra lektionen"));
+        }
+        if (i < lektioner.length - 1) {
+          nav.appendChild(navLank(lektioner[i + 1], "lektionsnav-nasta", "Nästa lektion →"));
+        }
+        if (!nav.children.length) return;
+
+        var resurser = null;
+        document.querySelectorAll("main.content section.level2").forEach(function (s) {
+          var h = s.querySelector(":scope > h2");
+          if (h && /användbara resurser/i.test(h.textContent)) resurser = s;
+        });
+        if (resurser) {
+          resurser.parentNode.insertBefore(nav, resurser);
+        } else {
+          var sista = document.querySelector("main.content > p:last-of-type");
+          if (sista) sista.parentNode.insertBefore(nav, sista);
+        }
+      })
+      .catch(function () { /* Utan webbserver visas inga knappar */ });
+  }
+
   document.querySelectorAll(".mcq").forEach(byggFlerval);
   document.querySelectorAll(".forklara").forEach(byggForklara);
   document.querySelectorAll(".plan").forEach(byggPlan);
+  byggLektionsnav();
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
