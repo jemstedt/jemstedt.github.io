@@ -114,38 +114,54 @@ På en tenta står det: "Jämför de två teorierna och förklara vilken som bä
   Det är lätt att tro att det handlar om att ha en egen åsikt. Men läraren vill troligen se att du kan motivera din slutsats med hjälp av båda teorierna. Lär dig båda och öva på att förklara hur de skiljer sig åt.
 :::
 
-## Ett exempel från forskningen
+## Vem kan du vända dig till?
 
-```{=html}
-<!--
-  Platshållare: här ska en video läggas in.
-  När videon finns, lägg den i mikrolektioner/video/ och lägg in en video-rad
-  likadan som i distributed_practice.qmd, men med den nya filen.
--->
-```
+På universitetet finns det flera ställen att vända sig till, och det är inte alltid självklart vem som ansvarar för vad. Det kan därför kännas lättare att inte fråga alls. Men om du vet vart olika frågor ska riktas får du oftare snabbt hjälp, och du behöver inte gissa.
 
-I en studie fick drygt 300 universitetsstudenter, de flesta under sitt första år, svara på frågor om hur de pluggade. En av frågorna var hur de bestämde vad de skulle plugga på härnäst. De flesta svarade att de pluggade på det som skulle vara klart först, eller på det som redan var försenat. Bara drygt en av tio svarade att de planerade sina studier i förväg.
+Utbildningen vid Stockholms universitet ges av institutioner. En institution är den del av universitetet som ansvarar för ett eller flera ämnen, både för undervisningen och för forskningen. Varje kurs ges av en institution, och om du läser ett program kan kurserna ges av flera olika institutioner. Mycket av det du behöver hjälp med under en kurs finns därför på den institution som ger kursen:
 
-Studenterna fick också uppge sina betyg. Studenter med lägre betyg styrdes oftare av det som skulle vara klart först, och de pluggade oftare sent på natten. Studenter med högre betyg planerade oftare i förväg. Studien visar inte att det var planeringen som gav de högre betygen, men den tyder på att det är vanligt att låta nästa deadline bestämma vad du pluggar på.
+- **Kursansvarig lärare** ansvarar för kursen. Vänd dig dit med frågor om kursens innehåll, kurslitteraturen, uppgifterna och examinationen.
+- **Studentexpeditionen** (som på en del institutioner kallas utbildningsadministrationen eller kursadministrationen) sköter det administrativa. Vänd dig dit med frågor om registrering, schema, intyg och tentor som ska hämtas ut.
+- **Studievägledaren** hjälper dig med frågor om kursval, hur du ska göra för att bli klar med en kurs, studieuppehåll och vad du kan göra om du har svårt att följa undervisningen.
 
-::: {.callout-note appearance="simple"}
-**Studien:** Hartwig, M. K., & Dunlosky, J. (2012). [Study strategies of college students: Are self-testing and scheduling related to achievement?](https://doi.org/10.3758/s13423-011-0181-y) *Psychonomic Bulletin & Review, 19*(1), 126–134.
+Det finns också stöd som är gemensamt för hela universitetet:
+
+- **Studie- och språkverkstaden** hjälper dig att utveckla din studieteknik och ditt skrivande, till exempel genom handledning och workshoppar.
+- **Studenthälsan** ger stöd när det gäller ditt mående under studietiden, till exempel om du känner dig stressad, orolig eller nedstämd, om du ofta skjuter upp det du ska göra eller om du har svårt att hitta balans mellan studier och fritid.
+- **Infocenter** i Studenthuset svarar på allmänna frågor och kan hänvisa dig vidare om du inte vet vem du ska fråga.
+
+Alla besök hos Studenthälsan och Studie- och språkverkstaden är gratis.
+
+::: mcq
+Du förstår inte vad en av uppgifterna på kursen går ut på, och instruktionerna hjälper dig inte. Vem vänder du dig till?
+
+- Kursansvarig lärare, eftersom läraren ansvarar för kursens uppgifter och examination.
+
+  Det kan kännas obekvämt att kontakta läraren, särskilt om du tror att frågan är enkel. Men det är kursansvarig lärare som ansvarar för uppgifterna och vet vad som förväntas. Skriv gärna en kort fråga där du förklarar vad du inte förstår.
+
+- Studentexpeditionen, eftersom den svarar på frågor om allt som rör kursen.
+
+  Studentexpeditionen sköter det administrativa, till exempel registrering, schema och intyg. Frågor om vad en uppgift går ut på hör i stället till kursansvarig lärare, som ansvarar för kursens innehåll och examination.
+
+- Studie- och språkverkstaden, eftersom den hjälper dig med uppgifter och skrivande.
+
+  Studie- och språkverkstaden kan hjälpa dig att utveckla din studieteknik och ditt skrivande. Men vad en viss uppgift går ut på vet bara de som ansvarar för kursen. Vänd dig till kursansvarig lärare.
 :::
 
 ::: mcq
-De flesta studenterna i studien pluggade på det som skulle vara klart först. Varför kan det bli ett problem på universitetet?
+Inför tentorna känner du dig så stressad att du har svårt att sova, och du har börjat skjuta upp pluggandet allt mer. Vem kan du vända dig till?
 
-- Det som inte har en nära deadline, som att läsa in kurslitteraturen, skjuts lätt upp.
+- Studenthälsan, eftersom den ger stöd när det gäller stress och mående under studietiden.
 
-  Att plugga på det som ska vara klart först kan kännas som att prioritera rätt. Men på universitetet är det mycket som inte har en egen deadline, till exempel att läsa och gå tillbaka till kurslitteraturen. Planera in det i förväg, så att det inte hamnar sist.
+  Det är lätt att tro att stress inför tentor är något du måste klara av på egen hand. Men Studenthälsan finns just för att ge stöd när studierna påverkar hur du mår. Du kan till exempel boka ett samtal, och det kostar ingenting.
 
-- Det blir svårt att veta vilken uppgift som ska vara klar först.
+- Kursansvarig lärare, eftersom läraren kan ge dig mer tid inför tentan.
 
-  Studenterna visste troligen vilken uppgift som skulle vara klar först, eftersom det var just det de utgick från. Problemet är i stället att det som inte har en nära deadline, som att läsa kurslitteraturen, lätt skjuts upp. Planera in det i förväg.
+  Det kan vara bra att berätta för läraren om du har svårt att klara kursen. Men läraren är inte den som ger stöd när det gäller stress och mående. Vänd dig till Studenthälsan, som finns till för det.
 
-- Det gör att studenterna pluggar för mycket på uppgifter som inte är viktiga.
+- Infocenter, eftersom det svarar på alla frågor som studenter har.
 
-  Uppgifter med en nära deadline är ofta viktiga, så det är inte där problemet ligger. Problemet är att det som inte har en egen deadline, som att läsa kurslitteraturen, lätt skjuts upp. Planera in det i förväg.
+  Infocenter svarar på allmänna frågor och kan hänvisa dig vidare. Men när det gäller stress och mående kan du vända dig direkt till Studenthälsan, som ger stöd under studietiden.
 :::
 
 ## Förklara med egna ord
@@ -185,6 +201,18 @@ En studie om övergången till universitetet och om vad lärosäten kan göra f�
 #### [Planera dina studier](study_planning.qmd)
 
 En mikrolektion om hur du kan planera när, var och hur du ska plugga, och hur du kan sätta mål och delmål.
+
+#### [Studenthälsan i Stockholm](https://www.su.se/utbildning/din-halsa/studenthalsan/studenthalsan-i-stockholm)
+
+Studenthälsan erbjuder samtal, grupper och workshoppar om att ta hand om ditt mående medan du studerar.
+
+#### [Studie- och språkverkstaden](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden)
+
+Här kan du boka handledning och gå på workshoppar om studieteknik och skrivande.
+
+#### [Stöd och resurser för studenter](https://www.su.se/utbildning/livet-som-student/studenthuset-och-infocenter/stod-och-resurser)
+
+En samlad översikt över det stöd som finns för studenter vid Stockholms universitet.
 
 #### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
 
