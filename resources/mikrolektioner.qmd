@@ -102,4 +102,14 @@ Det du gör ofta i samma situation blir med tiden en vana, både det du vill gö
 Direkt efter att du har pluggat kan det verka som att du kommer att kunna lika mycket på tentan. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
 :::
 ::::
+
+:::: kort
+![](mikrolektioner/bilder/starting_university_kort.svg){fig-alt="Symbolen för att börja på universitetet"}
+
+::: kortinnehall
+[**Börja plugga på universitetet**](mikrolektioner/starting_university.qmd){.stretched-link}
+
+På universitetet har du mindre undervisning och mer att läsa än på gymnasiet, och mycket av lärandet är tänkt att ske på egen hand. Här får du lära dig vad som är nytt, hur du kan använda tiden mellan undervisningstillfällena och vem du kan vända dig till.
+:::
+::::
 :::::
