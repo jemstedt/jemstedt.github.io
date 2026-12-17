@@ -1,0 +1,26 @@
+---
+title: "Använd AI så att det hjälper ditt lärande"
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+body-classes: mikrolektion
+image: bilder/ai_use_kort.svg
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+![](bilder/ai_use_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för AI-användning: en pratbubbla med en gnista."}
+
+::: {.callout-warning appearance="simple"}
+**Under uppbyggnad.** Den här lektionen är inte klar än.
+:::
+
+```{=html}
+<!--
+  Platshållare. Lektionen ska handla om:
+  - AI-användning som bör gynna lärandet (t.ex. försöka själv först och
+    sedan använda AI för återkoppling; jfr Hakola m.fl. 2026 och
+    Bastani m.fl. 2025, PNAS).
+  - Vad som är tillåten och otillåten AI-användning vid Stockholms universitet.
+-->
+```
