@@ -99,7 +99,7 @@ Det du gör ofta i samma situation blir med tiden en vana, både det du vill gö
 ::: kortinnehall
 [**Räkna med att du glömmer**](mikrolektioner/forgetting.qmd){.stretched-link}
 
-Direkt efter att du har studerat kan det verka som att du kommer att kunna lika mycket på tentan. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
+Precis efter att du har studerat kan det kännas som att du kommer att klara lika mycket på tentan som du kan just nu. Här får du lära dig varför du troligen glömmer mer än du tror, och hur du kan ta reda på vad du faktiskt kan.
 :::
 ::::
 
