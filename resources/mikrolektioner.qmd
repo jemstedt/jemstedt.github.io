@@ -119,7 +119,7 @@ På universitetet har du mindre undervisning och mer att läsa än på gymnasiet
 ::: kortinnehall
 [**Använd AI så att det hjälper ditt lärande**](mikrolektioner/ai_use.qmd){.stretched-link}
 
-Under uppbyggnad. Här får du lära dig hur AI kan användas på sätt som stöttar lärandet, och vad som är tillåten och otillåten AI-användning vid Stockholms universitet.
+Här får du lära dig hur AI kan användas på sätt som stöttar lärandet, och vad som är tillåten och otillåten AI-användning vid Stockholms universitet.
 :::
 ::::
 :::::
