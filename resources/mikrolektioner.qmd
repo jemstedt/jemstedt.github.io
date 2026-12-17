@@ -112,4 +112,14 @@ Precis efter att du har studerat kan det kännas som att du kommer att klara lik
 På universitetet har du mindre undervisning och mer att läsa än på gymnasiet, och mycket av lärandet är tänkt att ske på egen hand. Här får du lära dig vad som är nytt, hur du kan använda tiden mellan undervisningstillfällena och vem du kan vända dig till.
 :::
 ::::
+
+:::: kort
+![](mikrolektioner/bilder/ai_use_kort.svg){fig-alt="Symbolen för AI-användning"}
+
+::: kortinnehall
+[**Använd AI så att det hjälper ditt lärande**](mikrolektioner/ai_use.qmd){.stretched-link}
+
+Här får du lära dig hur AI kan användas på sätt som stöttar lärandet, och vad som är tillåten och otillåten AI-användning vid Stockholms universitet.
+:::
+::::
 :::::
