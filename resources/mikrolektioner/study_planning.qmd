@@ -87,7 +87,7 @@ Du märker att du ofta tar upp telefonen när du studerar. Vad gör du?
 
 ## Sätt ett slutmål
 
-Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att studera mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Studenter som skriver ner sina mål och hur de ska nå dem klarar ofta sina studier bättre. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
+Det kan kännas som att du vet vad du ska göra, även om du bara har bestämt dig för att studera mer. Men ett sådant mål säger inte vad du ska göra eller när du är klar. Slutmålet är det du vill ha uppnått till sist, till exempel att klara en tenta eller att ha lämnat in en uppsats. Att skriva ner dina mål och hur du ska nå dem kan hjälpa dig att klara studierna bättre. Målet ska gå att uppnå, men det får gärna vara ambitiöst. Gör det också specifikt, så att du vet exakt vad du ska göra och kan avgöra om du har nått det.
 
 |   | Exempel |
 |-----------------------------------------------|------------------------|
@@ -134,6 +134,8 @@ När du planerar framlänges från i dag är det lätt att fastna i det som ligg
 | **Slutmål (vecka 5)** | **”Klara tentan, som tar upp kapitel 1–8 och föreläsningarna.”** |
 
 Delmålen gör det också lättare att se om tiden räcker. När du uppskattar tiden för varje del för sig ser du tydligare allt som behöver göras, och då räknar du oftare med en mer realistisk tid än om du uppskattar hela uppgiften på en gång. Eftersom det ofta tar längre tid än du tror kan det ändå löna sig att lägga in lite marginal, till exempel en vecka på slutet för repetition, som vecka 4 i exemplet.
+
+Om du missar ett delmål betyder det inte att planen har misslyckats. Fundera på vad som kom emellan. Flytta sedan delmålet, eller gör det mindre, och fortsätt därifrån. Gå gärna igenom planen en gång i veckan, så märker du tidigt om något behöver ändras.
 
 Glöm ändå inte bort slutmålet. Delmålen kan ge mest motivation i början, medan slutmålet kan ge mer motivation när du närmar dig det. Ha därför båda i tankarna.
 
@@ -226,6 +228,10 @@ En enkätstudie med 732 svenska universitetsstudenter om hur vanligt det är att
 #### [Morisano m.fl. (2010). Setting, elaborating, and reflecting on personal goals improves academic performance](https://doi.org/10.1037/a0018478)
 
 En studie där universitetsstudenter med svaga studieresultat gjorde en skrivövning om sina mål. Efter övningen fick de bättre betyg än studenter som gjorde en liknande övning utan mål.
+
+#### [Huang, Jin & Zhang (2017). Step by step: Sub-goals as a source of motivation](https://doi.org/10.1016/j.obhdp.2017.05.001)
+
+Fyra experiment om delmål, bland annat med motion och skrivuppgifter. Delmål gav mest motivation i början, medan slutmålet gav mer motivation när deltagarna närmade sig målet.
 
 #### [Locke & Latham (2002). Building a practically useful theory of goal setting and task motivation](https://doi.org/10.1037/0003-066X.57.9.705)
 
