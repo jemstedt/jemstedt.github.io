@@ -9,7 +9,7 @@ image: bilder/reading_writing_kort.svg
 
 [← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
 
-![](bilder/reading_writing_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att läsa och skriva: en penna ovanför ett tangentbord."}
+![](bilder/reading_writing_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att läsa och skriva: en uppslagen bok ovanför ett tangentbord."}
 
 ::: {.callout-warning appearance="simple"}
 **Under uppbyggnad.** Den här lektionen är inte klar än.
