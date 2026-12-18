@@ -153,6 +153,12 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 :::
 ::::
 
+## Användbara resurser
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
 ## Läs mer om forskningen
 
 #### [Agarwal, Nunes & Blunt (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms](https://doi.org/10.1007/s10648-021-09595-9)
@@ -174,12 +180,6 @@ En lättläst text om önskvärda svårigheter, skriven för studenter.
 #### [Carpenter, Pan & Butler (2022). The science of effective learning with spacing and retrieval practice](https://doi.org/10.1038/s44159-022-00089-1)
 
 En översikt om minnesåterkallning och fördelad övning, och om varför de två strategierna inte används så ofta som de skulle kunna.
-
-## Användbara resurser
-
-#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
-
-Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
 
 ------------------------------------------------------------------------
 
