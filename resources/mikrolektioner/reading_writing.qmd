@@ -1,0 +1,24 @@
+---
+title: "Att läsa och skriva inom högre utbildning"
+search: false
+css: mikrolektioner.css
+include-after-body: mikrolektion.html
+body-classes: mikrolektion
+image: bilder/reading_writing_kort.svg
+---
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
+
+![](bilder/reading_writing_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att läsa och skriva: en penna ovanför ett tangentbord."}
+
+::: {.callout-warning appearance="simple"}
+**Under uppbyggnad.** Den här lektionen är inte klar än.
+:::
+
+```{=html}
+<!--
+  Platshållare. Lektionen ska handla om akademisk litteracitet: att läsa och
+  skriva akademiska texter inom högre utbildning (inte primärt om
+  studiestrategier för lärande). Innehållet skrivs senare.
+-->
+```

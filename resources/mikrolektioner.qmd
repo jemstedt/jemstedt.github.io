@@ -122,4 +122,14 @@ På universitetet har du mindre undervisning och mer att läsa än på gymnasiet
 Här får du lära dig hur AI kan användas på sätt som stöttar lärandet, och vad som är tillåten och otillåten AI-användning vid Stockholms universitet.
 :::
 ::::
+
+:::: kort
+![](mikrolektioner/bilder/reading_writing_kort.svg){fig-alt="Symbolen för att läsa och skriva"}
+
+::: kortinnehall
+[**Att läsa och skriva inom högre utbildning**](mikrolektioner/reading_writing.qmd){.stretched-link}
+
+På universitetet förväntas du läsa och skriva akademiska texter, som har sina egna konventioner. Här får du lära dig vad som kännetecknar akademisk läsning och skrivning, och hur du kan utveckla din förmåga att läsa och skriva sådana texter.
+:::
+::::
 :::::
