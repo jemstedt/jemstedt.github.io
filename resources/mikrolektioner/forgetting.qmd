@@ -160,6 +160,20 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 :::
 ::::
 
+## Användbara resurser
+
+#### [Svara och förklara med det du har i minnet](retrieval_practice.qmd)
+
+En mikrolektion om hur du kan öva genom att försöka minnas, och samtidigt se vad du faktiskt kan.
+
+#### [Öva flera gånger, med tid emellan](distributed_practice.qmd)
+
+En mikrolektion om hur du kan sprida ut övningen så att lite glömska hjälper dig att lära dig mer.
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
 ## Läs mer om forskningen
 
 #### [Kornell & Bjork (2009). A stability bias in human memory: Overestimating remembering and underestimating learning](https://doi.org/10.1037/a0017350)
@@ -181,20 +195,6 @@ En sammanställning av studier som visar att det blir lättare att bedöma vad d
 #### [Soderstrom & Bjork (2015). Learning versus performance: An integrative review](https://doi.org/10.1177/1745691615569000)
 
 En översikt om skillnaden mellan hur det går under övningen och vad du faktiskt lär dig på sikt.
-
-## Användbara resurser
-
-#### [Svara och förklara med det du har i minnet](retrieval_practice.qmd)
-
-En mikrolektion om hur du kan öva genom att försöka minnas, och samtidigt se vad du faktiskt kan.
-
-#### [Öva flera gånger, med tid emellan](distributed_practice.qmd)
-
-En mikrolektion om hur du kan sprida ut övningen så att lite glömska hjälper dig att lära dig mer.
-
-#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
-
-Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
 
 ------------------------------------------------------------------------
 

@@ -191,16 +191,6 @@ Skriv en vana i den första rutan och vad som brukar sätta igång den i den and
 :::
 ::::
 
-## Läs mer om forskningen
-
-#### [Fiorella (2020). The science of habit and its implications for student learning and well-being](https://doi.org/10.1007/s10648-020-09525-1)
-
-En översikt av hur vanor fungerar och hur forskningen om vanor kan användas för studier, teknikvanor och sömn.
-
-#### [Fiorella (2026). Applying the psychology of habit: Using daily tracking to support beneficial habits](https://doi.org/10.1177/00986283261425248)
-
-En annan studie från samma kurs, med en beskrivning av hur studenterna arbetade med sina vanor.
-
 ## Användbara resurser
 
 #### [Bestäm i förväg när, var och hur](implementation_intentions.qmd)
@@ -214,6 +204,16 @@ En mikrolektion om hur du kan planera din tid med slutmål och delmål, och hur 
 #### [Sluta skjuta upp](https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp)
 
 Studenthälsan vid Stockholms universitet har information och stöd om att sluta skjuta upp saker.
+
+## Läs mer om forskningen
+
+#### [Fiorella (2020). The science of habit and its implications for student learning and well-being](https://doi.org/10.1007/s10648-020-09525-1)
+
+En översikt av hur vanor fungerar och hur forskningen om vanor kan användas för studier, teknikvanor och sömn.
+
+#### [Fiorella (2026). Applying the psychology of habit: Using daily tracking to support beneficial habits](https://doi.org/10.1177/00986283261425248)
+
+En annan studie från samma kurs, med en beskrivning av hur studenterna arbetade med sina vanor.
 
 ------------------------------------------------------------------------
 

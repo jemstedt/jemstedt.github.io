@@ -127,12 +127,6 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 :::
 ::::
 
-## Läs mer om forskningen
-
-#### [Gollwitzer & Sheeran (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes](https://doi.org/10.1016/S0065-2601(06)38002-1)
-
-En sammanställning av 94 studier som visar att NÄR–DÅ-planer ökar chansen att nå sina mål.
-
 ## Användbara resurser
 
 #### [Planera dina studier](study_planning.qmd)
@@ -142,6 +136,12 @@ En mikrolektion om hur du kan planera din tid med slutmål och delmål, och hur 
 #### [Sluta skjuta upp](https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp)
 
 Studenthälsan vid Stockholms universitet har information och stöd om att sluta skjuta upp saker.
+
+## Läs mer om forskningen
+
+#### [Gollwitzer & Sheeran (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes](https://doi.org/10.1016/S0065-2601(06)38002-1)
+
+En sammanställning av 94 studier som visar att NÄR–DÅ-planer ökar chansen att nå sina mål.
 
 ------------------------------------------------------------------------
 

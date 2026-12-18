@@ -150,6 +150,12 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 :::
 ::::
 
+## Användbara resurser
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
 ## Läs mer om forskningen
 
 #### [Mawson & Kang (2025). The distributed practice effect on classroom learning: A meta-analytic review of applied research](https://doi.org/10.3390/bs15060771)
@@ -179,12 +185,6 @@ En stor sammanställning av studier om fördelad övning, och om hur långt uppe
 #### [Dunlosky m.fl. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology](https://doi.org/10.1177/1529100612453266)
 
 En genomgång av tio vanliga studietekniker. Att testa sig själv och fördelad övning bedöms som mest användbara.
-
-## Användbara resurser
-
-#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
-
-Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
 
 ------------------------------------------------------------------------
 

@@ -215,6 +215,16 @@ Det är lättare att följa en plan om du har bestämt i förväg när och vad d
 :::
 ::::
 
+## Användbara resurser
+
+#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
+
+Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
+
+#### [Sluta skjuta upp](https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp)
+
+Är du student vid Stockholms universitet och behöver stöd för att hantera att du skjuter upp saker? Då kan du vända dig till Studenthälsan, som har information och stöd för dig som vill sluta prokrastinera.
+
 ## Läs mer om forskningen
 
 #### [Aeon, Faber & Panaccio (2021). Does time management work? A meta-analysis](https://doi.org/10.1371/journal.pone.0245066)
@@ -236,16 +246,6 @@ Fyra experiment om delmål, bland annat med motion och skrivuppgifter. Delmål g
 #### [Locke & Latham (2002). Building a practically useful theory of goal setting and task motivation](https://doi.org/10.1037/0003-066X.57.9.705)
 
 En översikt av forskningen om mål, och om när tydliga mål hjälper.
-
-## Användbara resurser
-
-#### [Guide till studiestrategier på universitetet](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden/guide-till-studiestrategier-pa-universitetet)
-
-Studie- och språkverkstaden vid Stockholms universitet har en serie filmer som kan ge dig fler råd om goda studievanor.
-
-#### [Sluta skjuta upp](https://www.su.se/utbildning/din-halsa/studenthalsan/sluta-skjuta-upp)
-
-Är du student vid Stockholms universitet och behöver stöd för att hantera att du skjuter upp saker? Då kan du vända dig till Studenthälsan, som har information och stöd för dig som vill sluta prokrastinera.
 
 ------------------------------------------------------------------------
 
