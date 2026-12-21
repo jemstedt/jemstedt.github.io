@@ -11,14 +11,48 @@ image: bilder/reading_writing_kort.svg
 
 ![](bilder/reading_writing_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att läsa och skriva: en uppslagen bok ovanför ett tangentbord."}
 
-::: {.callout-warning appearance="simple"}
-**Under uppbyggnad.** Den här lektionen är inte klar än.
+Du har troligen skrivit många texter innan du började på universitetet, och det du lärde dig på gymnasiet är en bra grund. Men på universitetet behöver du utveckla ditt skrivande vidare, och det gör du i varje ämne du läser. Vad som räknas som en bra text kan nämligen se olika ut i olika ämnen, till exempel hur du väljer ut det som är relevant ur källorna eller hur du redovisar dina egna slutsatser.
+
+::: {.callout-note appearance="simple"}
+Inget av det du väljer på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågan är bara till för att du ska öva.
 :::
 
-```{=html}
-<!--
-  Platshållare. Lektionen ska handla om akademisk litteracitet: att läsa och
-  skriva akademiska texter inom högre utbildning (inte primärt om
-  studiestrategier för lärande). Innehållet skrivs senare.
--->
-```
+## Lär dig hur det skrivs i ditt ämne
+
+Det är vanligt att det känns oklart vad som förväntas när du ska skriva. Det beror sällan på dig. I en del ämnen finns tydliga skrivguider, men ofta finns det inget skrivet om hur en bra text ska se ut, utan det är något som lärarna har lärt sig med tiden. Det tar därför tid för alla att lära sig skriva inom ett nytt ämne.
+
+Det här kan hjälpa dig på vägen:
+
+- Läs texter inom ämnet, till exempel artiklar i kurslitteraturen, och lägg märke till hur de är uppbyggda och hur källorna används.
+- Ta reda på om din utbildning har en skrivguide, till exempel på kursens sida eller institutionens webbplats.
+- Fråga läraren hur en bra text ser ut på kursen, gärna med ett exempel. Det är en rimlig fråga att ställa.
+
+::: mcq
+Ser ett bra akademiskt skrivande likadant ut i alla ämnen?
+
+- Nej, en del är gemensamt, men mycket av det som förväntas skiljer sig mellan ämnen.
+
+  Det kan kännas som att det finns ett rätt sätt att skriva akademiskt. Men vad som räknas som en bra text hänger ihop med hur kunskap byggs upp i varje ämne. Läs texter inom ditt ämne och fråga läraren vad som förväntas.
+
+- Ja, det finns allmänna regler för akademiska texter som gäller i alla ämnen.
+
+  Det finns en del som är gemensamt, till exempel att du hänvisar till källor och motiverar det du skriver. Men mycket skiljer sig mellan ämnen, till exempel hur du redovisar dina slutsatser. Läs texter inom ditt ämne och fråga läraren vad som förväntas.
+
+- Ja, om du skriver som du lärde dig på gymnasiet fungerar det i alla ämnen.
+
+  Det du lärde dig på gymnasiet är en bra grund. Men på universitetet behöver du utveckla ditt skrivande vidare, och det som förväntas skiljer sig mellan ämnen. Läs texter inom ditt ämne och fråga läraren vad som förväntas.
+:::
+
+## Användbara resurser
+
+#### [Skrivguiden](https://skrivguiden.se/)
+
+En webbplats om akademiskt skrivande som har tagits fram i samarbete mellan flera lärosäten. Här finns råd om allt från att planera en text till att referera och bearbeta språket.
+
+#### [Studie- och språkverkstaden](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden)
+
+Här kan du boka handledning och gå på workshoppar om studieteknik och skrivande.
+
+------------------------------------------------------------------------
+
+[← Tillbaka till mikrolektionerna](../mikrolektioner.qmd){.button}
