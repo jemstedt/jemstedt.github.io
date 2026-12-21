@@ -11,43 +11,23 @@ image: bilder/reading_writing_kort.svg
 
 ![](bilder/reading_writing_symbol.svg){width="140" fig-align="center" fig-alt="Symbolen för att läsa och skriva: en uppslagen bok ovanför ett tangentbord."}
 
-Du har troligen skrivit många texter innan du började på universitetet, och det kan kännas som att du redan vet hur en bra text ser ut. Men på universitetet förväntas du skriva så som det är brukligt inom just ditt ämne. Det som räknas som en bra text i ett ämne kan se annorlunda ut i ett annat. Det är därför lätt att skriva en text som du själv tycker är bra, men som inte motsvarar det läraren förväntar sig.
+Du har troligen skrivit många texter innan du började på universitetet, och det du lärde dig på gymnasiet är en bra grund. Men på universitetet behöver du utveckla ditt skrivande vidare, och det gör du i varje ämne du läser. Vad som räknas som en bra text kan nämligen se olika ut i olika ämnen, till exempel hur du väljer ut det som är relevant ur källorna eller hur du redovisar dina egna slutsatser.
 
-::: {.callout-note appearance="simple"}
-Inget av det du väljer på den här sidan sparas, och allt försvinner när du lämnar sidan. Frågan är bara till för att du ska öva.
-:::
+## Lär dig hur det skrivs i ditt ämne
 
-## Varje ämne har sitt eget sätt att skriva
+Det är vanligt att det känns oklart vad som förväntas när du ska skriva. Det beror sällan på dig. I en del ämnen finns tydliga skrivguider, men ofta finns det inget skrivet om hur en bra text ska se ut, utan det är något som lärarna har lärt sig med tiden. Det tar därför tid för alla att lära sig skriva inom ett nytt ämne.
 
-Det finns en del som är gemensamt för akademiska texter, till exempel att du ska hänvisa till dina källor och motivera det du skriver. Men mycket av det som är svårt när du skriver är olika i olika ämnen. Det kan till exempel gälla hur du väljer ut det som är relevant ur källorna, hur du redovisar dina egna slutsatser eller hur texten ska vara uppbyggd. Sådant går sällan att lära sig som en allmän regel. Det lär du dig bäst genom att läsa och skriva texter inom ditt eget ämne.
+Det här kan hjälpa dig på vägen:
 
-## Så lär du dig skriva inom ditt ämne
-
-Leta upp exempel på texter inom ditt ämne, till exempel artiklar i kurslitteraturen eller uppsatser från tidigare studenter, om utbildningen delar sådana. Lägg märke till hur texterna är uppbyggda, hur författaren använder källorna och hur slutsatserna presenteras. Försök sedan skriva på samma sätt i dina egna texter.
-
-Ta också reda på om din utbildning har en egen skrivguide eller stilguide, till exempel om hur du ska referera eller hur en uppsats ska vara uppbyggd. Sådana dokument finns ofta på kursens sida eller på institutionens webbplats. Om du är osäker på vad som förväntas kan du fråga kursansvarig lärare.
-
-::: mcq
-Du ska skriva din första hemtenta på en ny kurs och är osäker på hur texten ska se ut. Vad gör du?
-
-- Letar upp texter inom ämnet och en eventuell skrivguide för att se hur det brukar se ut.
-
-  Det kan kännas som att du redan vet hur en bra text ser ut. Men det som förväntas kan skilja sig mellan olika ämnen. Titta på hur texter inom ämnet är skrivna, och ta reda på om utbildningen har en skrivguide.
-
-- Skriver så som du gjorde på gymnasiet, eftersom det fungerade bra för dig då.
-
-  Det är lätt att tro att det som fungerade på gymnasiet fungerar även nu. Men på universitetet förväntas du ofta skriva så som det är brukligt inom ämnet. Titta på hur texter inom ämnet är skrivna, och ta reda på om utbildningen har en skrivguide.
-
-- Följer allmänna råd om akademiskt skrivande, eftersom de gäller i alla ämnen.
-
-  Allmänna råd kan hjälpa dig en bit på vägen. Men mycket av det som förväntas, till exempel hur du presenterar dina slutsatser, skiljer sig mellan ämnen. Titta på hur texter inom ämnet är skrivna, och ta reda på om utbildningen har en skrivguide.
-:::
+- Läs texter inom ämnet, till exempel artiklar i kurslitteraturen, och lägg märke till hur de är uppbyggda och hur källorna används.
+- Ta reda på om din utbildning har en skrivguide, till exempel på kursens sida eller institutionens webbplats.
+- Fråga läraren hur en bra text ser ut på kursen, gärna med ett exempel. Det är en rimlig fråga att ställa.
 
 ## Användbara resurser
 
 #### [Skrivguiden](https://skrivguiden.se/)
 
-En webbplats om akademiskt skrivande som har tagits fram i samarbete mellan flera lärosäten.
+En webbplats om akademiskt skrivande som har tagits fram i samarbete mellan flera lärosäten. Här finns råd om allt från att planera en text till att referera och bearbeta språket.
 
 #### [Studie- och språkverkstaden](https://www.su.se/utbildning/studera-vid-universitetet/studie--och-sprakverkstaden)
 
