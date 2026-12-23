@@ -29,6 +29,14 @@ Det kan ändå löna sig att medvetet lägga till fler sådana tillfällen själ
 
 {{< video video/fordelad_ovning.mp4 title="Fördelad övning: ett exempel från forskningen" >}}
 
+```{=html}
+<!-- Quartos video-kod kan inte lägga till undertexter, så det görs här. Tittaren slår på dem med CC-knappen. -->
+<script>
+  document.querySelector(".quarto-video video").insertAdjacentHTML("beforeend",
+    '<track kind="subtitles" src="video/fordelad_ovning.sv.vtt" srclang="sv" label="Svenska">');
+</script>
+```
+
 ::: {.callout-note appearance="simple"}
 **Studien:** Rohrer, D., & Taylor, K. (2006). [The effects of overlearning and distributed practise on the retention of mathematics knowledge](https://doi.org/10.1002/acp.1266). *Applied Cognitive Psychology, 20*(9), 1209–1224.
 :::
