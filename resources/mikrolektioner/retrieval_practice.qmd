@@ -27,7 +27,15 @@ Så här kan du göra när du har läst, lyssnat på eller tittat på något som
 
 ## Ett exempel från forskningen
 
-{{< video video/minnesaterkallning.mp4 title="Minnesåterkallning: ett exempel från forskningen" >}}
+{{< video video/minnesaterkallning_klippt.mp4 title="Minnesåterkallning: ett exempel från forskningen" >}}
+
+```{=html}
+<!-- Quartos video-kod kan inte lägga till undertexter, så det görs här. Tittaren slår på dem med CC-knappen. -->
+<script>
+  document.querySelector(".quarto-video video").insertAdjacentHTML("beforeend",
+    '<track kind="subtitles" src="video/minnesaterkallning_klippt.sv.vtt" srclang="sv" label="Svenska">');
+</script>
+```
 
 ::: {.callout-note appearance="simple"}
 **Studien:** Roediger, H. L., & Karpicke, J. D. (2006). [Test-enhanced learning: Taking memory tests improves long-term retention](https://doi.org/10.1111/j.1467-9280.2006.01693.x). *Psychological Science, 17*(3), 249–255.

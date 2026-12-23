@@ -1,0 +1,495 @@
+1
+00:00:00,000 --> 00:00:04,145
+Nu ska vi titta på en exempelstudie
+om minnesåterkallning
+
+2
+00:00:04,145 --> 00:00:08,000
+eller det som på engelska
+kallas retrieval practice.
+
+3
+00:00:09,000 --> 00:00:13,950
+Den här studien är från
+2006 och i studiens första
+
+4
+00:00:13,950 --> 00:00:19,000
+experiment rekryterades
+120 universitetsstudenter.
+
+5
+00:00:20,000 --> 00:00:24,000
+Och de här studenterna fick
+läsa två stycken texter.
+
+6
+00:00:24,000 --> 00:00:30,000
+Den ena texten handlade om solen
+och den andra handlade om havsuttrar.
+
+7
+00:00:31,400 --> 00:00:36,400
+Sen när de hade läst båda två så
+fick de läsa om den ena texten.
+
+8
+00:00:37,500 --> 00:00:40,560
+Medan då för den andra
+texten så skulle de istället
+
+9
+00:00:40,560 --> 00:00:43,500
+skriva ner allt de kunde
+komma ihåg från texten.
+
+10
+00:00:44,500 --> 00:00:46,500
+Så att de övade alltså
+via minnesåterkallning.
+
+11
+00:00:46,500 --> 00:00:49,500
+De skulle komma ihåg det de
+kunde komma ihåg från texten
+
+12
+00:00:49,500 --> 00:00:51,500
+och sen skriva ner det.
+
+13
+00:00:52,500 --> 00:00:55,500
+I vilken ordning det här skedde
+och vilken text som var var,
+
+14
+00:00:56,500 --> 00:00:58,500
+det slumpades mellan individer.
+
+15
+00:00:59,500 --> 00:01:01,500
+Sen när de hade gjort det här,
+
+16
+00:01:01,500 --> 00:01:03,500
+läst den ena texten två gånger
+
+17
+00:01:03,500 --> 00:01:05,500
+och den andra texten hade de läst en gång
+
+18
+00:01:05,500 --> 00:01:08,500
+och sen skrivit ner allt de
+kunde komma ihåg från den,
+
+19
+00:01:09,500 --> 00:01:12,500
+så slumpades de till tre stycken grupper.
+
+20
+00:01:14,500 --> 00:01:16,500
+Så de kunde hamna i en utav tre grupper.
+
+21
+00:01:16,500 --> 00:01:18,500
+Den ena gruppen,
+
+22
+00:01:18,500 --> 00:01:20,500
+de gjorde ett slutprov efter fem minuter.
+
+23
+00:01:20,500 --> 00:01:24,500
+Slutprovet var bara att skriva ner så
+mycket de kunde komma ihåg från texterna.
+
+24
+00:01:26,500 --> 00:01:28,500
+Och den andra gruppen,
+
+25
+00:01:28,500 --> 00:01:32,500
+de fick gå hem och sen komma tillbaka
+efter två dagar och göra slutprovet.
+
+26
+00:01:32,500 --> 00:01:35,500
+Medan den tredje gruppen,
+
+27
+00:01:35,500 --> 00:01:38,500
+de gick hem och gjorde
+slutprovet efter en vecka.
+
+28
+00:01:38,500 --> 00:01:41,500
+Det här visade resultatet från studien.
+
+29
+00:01:41,500 --> 00:01:44,500
+Så här på y-axeln har vi
+
+30
+00:01:44,500 --> 00:01:48,500
+andelen ihågkommet av texten,
+
+31
+00:01:48,500 --> 00:01:52,500
+alltså hur mycket från de två texterna
+som studenterna kunde komma ihåg
+
+32
+00:01:52,500 --> 00:01:54,500
+på proven.
+
+33
+00:01:54,500 --> 00:01:57,960
+Så det här är då staplarna
+för hur det gick
+
+34
+00:01:57,960 --> 00:02:01,500
+för de som gjorde provet
+efter fem minuter.
+
+35
+00:02:01,500 --> 00:02:07,500
+Och här kan vi se att för den
+texten som de läste två gånger
+
+36
+00:02:07,500 --> 00:02:11,500
+så kommer de ihåg strax
+över 80 % av innehållet.
+
+37
+00:02:11,500 --> 00:02:14,500
+Medan för den texten som de
+
+38
+00:02:14,500 --> 00:02:18,500
+läste en gång och sen så skrev
+de ner allt de kunde komma ihåg,
+
+39
+00:02:18,500 --> 00:02:21,500
+så kommer de ihåg aningen mindre.
+
+40
+00:02:21,500 --> 00:02:24,500
+Så att på kort sikt,
+
+41
+00:02:24,500 --> 00:02:28,627
+om man bara vill maximera prestationen
+så antyder den här studien
+
+42
+00:02:28,627 --> 00:02:32,500
+alltså att du ska bara försöka
+nöta in texterna helt enkelt.
+
+43
+00:02:32,500 --> 00:02:35,500
+Läsa så många gånger du kan
+och nöta in innehållet.
+
+44
+00:02:35,500 --> 00:02:41,500
+Men för de som kom tillbaka efter två
+dagar så såg det lite annorlunda ut.
+
+45
+00:02:41,500 --> 00:02:44,500
+Då hade
+
+46
+00:02:44,500 --> 00:02:47,500
+texten som de hade läst två gånger,
+
+47
+00:02:47,500 --> 00:02:50,500
+den hade de glömt ganska
+mycket av innehållet.
+
+48
+00:02:50,500 --> 00:02:55,500
+Medan texten som de läst en gång och sen
+skrivit ner allt de kunde komma ihåg,
+
+49
+00:02:55,500 --> 00:02:58,500
+kom de ihåg betydligt mer av.
+
+50
+00:02:58,500 --> 00:03:01,500
+Och samma mönster fanns efter en vecka.
+
+51
+00:03:01,500 --> 00:03:09,500
+Så det här antyder på sätt och vis
+att öva med minnesåterkallning,
+
+52
+00:03:09,500 --> 00:03:14,500
+snarare än att direkt stärka
+inlärning av ny information,
+
+53
+00:03:14,500 --> 00:03:22,500
+så är det en strategi som fungerar genom
+att motverka att vi glömmer det vi lär oss.
+
+54
+00:03:22,500 --> 00:03:28,500
+För på kort sikt här, då var det
+till och med bättre för prestationen
+
+55
+00:03:28,500 --> 00:03:31,500
+att bara nöta in texterna,
+läsa dem två gånger.
+
+56
+00:03:31,500 --> 00:03:39,500
+Medan på lång sikt så var det istället
+så att det var bättre att läsa
+
+57
+00:03:39,500 --> 00:03:44,500
+och sen försöka själv komma ihåg
+innehållet i texterna och skriva ner det.
+
+58
+00:03:44,500 --> 00:03:48,500
+Alltså att öva via minnesåterkallning.
+
+59
+00:03:48,500 --> 00:03:54,500
+Och båda texterna glöms ju över tid.
+
+60
+00:03:54,500 --> 00:03:57,500
+Men man glömmer mycket långsammare här
+
+61
+00:03:57,500 --> 00:04:01,500
+när man övat med minnesåterkallning.
+
+62
+00:04:01,500 --> 00:04:07,740
+Något man kan tänka på här
+också är att om du sitter
+
+63
+00:04:07,740 --> 00:04:13,500
+och läser en text själv
+och övar på olika sätt.
+
+64
+00:04:14,500 --> 00:04:18,500
+Det är ju egentligen det
+här du kan observera själv,
+
+65
+00:04:18,500 --> 00:04:20,500
+hur det går på kort sikt.
+
+66
+00:04:20,500 --> 00:04:24,058
+Och då är det väldigt lätt att
+tänka sig att det känns ju som
+
+67
+00:04:24,058 --> 00:04:27,500
+att jag lär mig mer om jag bara
+läser texten flera gånger.
+
+68
+00:04:27,500 --> 00:04:32,500
+För vad som händer på lång sikt är ju
+mycket svårare att observera hos sig själv.
+
+69
+00:04:32,500 --> 00:04:34,978
+Man kanske märker det sen på
+provet att "Oj, jag kom inte
+
+70
+00:04:34,978 --> 00:04:37,500
+ihåg så mycket som jag trodde
+att jag skulle komma ihåg".
+
+71
+00:04:37,500 --> 00:04:44,500
+Men förutom det så är det ju
+sällan vi riktigt kan observera
+
+72
+00:04:44,500 --> 00:04:48,500
+hur olika sätt att öva på påverkar
+vårt långsiktiga lärande.
+
+73
+00:04:48,500 --> 00:04:52,500
+Utan ofta så är det det kortsiktiga
+lärande som vi själva märker av.
+
+74
+00:04:52,500 --> 00:04:54,500
+Och det kan göra att det är lite lurigt
+
+75
+00:04:54,500 --> 00:04:58,500
+när det kommer till att välja vilken
+studiestrategi man ska välja.
+
+76
+00:04:58,500 --> 00:05:05,500
+Men vad den här studien och väldigt många
+andra liknande studier visar är att
+
+77
+00:05:05,500 --> 00:05:14,500
+för långsiktigt lärande
+så är det bättre att öva
+
+78
+00:05:14,500 --> 00:05:15,932
+på något sätt som bidrar till att man övar
+
+79
+00:05:15,932 --> 00:05:17,500
+genom att plocka fram
+information från minnet
+
+80
+00:05:17,500 --> 00:05:23,500
+snarare än att bara återexponeras
+för samma information igen
+
+81
+00:05:23,500 --> 00:05:28,500
+genom att typ läsa om en text
+eller titta om på en video,
+
+82
+00:05:28,500 --> 00:05:30,500
+eller lyssna om på en podcast
+eller vad det nu kan vara.
+
+83
+00:05:30,500 --> 00:05:34,500
+Så försök istället plocka fram
+information som man har i minnet
+
+84
+00:05:34,500 --> 00:05:37,500
+för att befästa den ännu mer.
+
+85
+00:05:37,500 --> 00:05:41,500
+Och varför händer det här?
+
+86
+00:05:41,500 --> 00:05:44,500
+En förklaring som finns till
+
+87
+00:05:44,500 --> 00:05:49,500
+varför det är effektivt att
+studera med minnesåterkallning
+
+88
+00:05:49,500 --> 00:05:53,500
+är att det är lite mer
+kognitivt ansträngande
+
+89
+00:05:53,500 --> 00:05:56,500
+än att återexponeras för någonting.
+
+90
+00:05:56,500 --> 00:05:59,500
+Om du läser en text två gånger,
+
+91
+00:05:59,500 --> 00:06:01,500
+första gången så är det
+ganska ansträngande.
+
+92
+00:06:01,500 --> 00:06:04,500
+Du behöver tänka och fundera
+medan du läser texten
+
+93
+00:06:04,500 --> 00:06:07,500
+och göra en massa nya kopplingar.
+
+94
+00:06:07,500 --> 00:06:10,500
+Men andra gången du gör det,
+
+95
+00:06:10,500 --> 00:06:12,500
+då är det inte så himla
+ansträngande längre.
+
+96
+00:06:12,500 --> 00:06:14,500
+Du känner mest igen innehållet.
+
+97
+00:06:14,500 --> 00:06:17,500
+Du kanske funderar lite
+men inte så jättemycket.
+
+98
+00:06:17,500 --> 00:06:19,500
+Och då bidrar inte det heller till att
+
+99
+00:06:19,500 --> 00:06:22,500
+befästa den här kunskapen
+i minnet på samma sätt.
+
+100
+00:06:22,500 --> 00:06:25,500
+Medan om du läser den en gång och sen så
+
+101
+00:06:27,500 --> 00:06:30,500
+plockar du fram kunskapen
+från minnet istället
+
+102
+00:06:30,500 --> 00:06:33,500
+för att sen skriva ner den,
+
+103
+00:06:33,500 --> 00:06:36,500
+då måste du fundera och tänka efter
+
+104
+00:06:36,500 --> 00:06:39,500
+och anstränga dig mer kognitivt.
+
+105
+00:06:39,500 --> 00:06:44,500
+Och den här ansträngningen bidrar till att
+
+106
+00:06:44,500 --> 00:06:46,500
+befästa kunskapen mer i minnet
+
+107
+00:06:46,500 --> 00:06:49,500
+och också förmodligen
+göra den mer flexibel
+
+108
+00:06:49,500 --> 00:06:51,500
+så att du kan använda
+den i nya situationer.
