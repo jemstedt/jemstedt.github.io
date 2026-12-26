@@ -23,7 +23,7 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 
 Prestation är hur det går just nu, medan du övar eller precis efteråt. Lärande är det du fortfarande kan efter en längre tid, och som du kan använda i nya situationer. Om du kan förklara ett begrepp direkt efter föreläsningen är det en prestation. Om du fortfarande kan förklara det en månad senare har du lärt dig det.
 
-Det är lätt att blanda ihop de två, eftersom prestationen är det enda du märker medan du studerar. Men en bra prestation betyder inte alltid att du har lärt dig något på lång sikt. Direkt efter att du har läst en text är den färsk i minnet, och då går det lätt att svara på frågor om den. Hur väl förankrad kunskapen är i minnet märker du först senare.
+Det är lätt att blanda ihop de två, eftersom prestationen är det enda du märker medan du studerar. Men en bra prestation betyder inte alltid att du har lärt dig något på lång sikt. Direkt efter att du har läst en text är den färsk i minnet, och då går det lätt att svara på frågor om den.
 
 I bilden har två studenter övat på samma tio begrepp, men på olika sätt. Direkt efter övningen går det lika bra för båda. En månad senare kan Student A förklara tre av begreppen och Student B sju. Kunskapen var alltså olika väl förankrad, men det gick inte att se direkt efter övningen.
 
@@ -65,19 +65,19 @@ Du vet troligen redan att du glömmer, och att du lär dig mer när du övar. Me
 Fråga dig själv: Hur mycket av det här kommer jag att kunna förklara om en vecka, om jag inte går tillbaka till det?
 
 ::: mcq
-Du har precis läst klart ett kapitel, och du känner igen alla begrepp och förstår exemplen. Tentan är om tre veckor. Hur mycket kommer du troligen att minnas av kapitlet då?
+Du har läst en svår text en gång och förstår bara en del av den. Tentan är om tre veckor. Vad gäller troligen?
 
-- Troligen mindre än nu, om du inte går tillbaka till kapitlet innan dess.
+- Du kan troligen lära dig mer om du går tillbaka till texten flera gånger.
 
-  Det är lätt att tro att det du förstår nu kommer att vara lika självklart om tre veckor. Men utan repetition glömmer du ofta en hel del, särskilt de första dagarna. Planera in tillfällen då du går tillbaka till kapitlet innan tentan.
+  När du inte förstår en text nu är det lätt att tro att du inte kommer att förstå den senare heller. Men varje gång du går tillbaka till texten och försöker förklara den med egna ord lär du dig mer, ofta mer än du tror. Planera in flera tillfällen med tid emellan.
 
-- Ungefär lika mycket som nu, eftersom du förstår allt i kapitlet.
+- Det du inte förstod nu kommer du troligen inte att förstå senare heller.
 
-  Att du förstår kapitlet nu säger mest hur det är just nu. Det tar inte med att du glömmer de kommande dagarna. Fråga dig själv hur mycket av kapitlet du kommer att kunna förklara om en vecka, och planera in tid för att gå tillbaka till det.
+  Att du inte förstår texten nu säger hur det är efter en läsning, inte hur det blir efter mer övning.
 
-- Mer än nu, eftersom kunskapen hinner sätta sig.
+- Det spelar inte så stor roll hur mycket mer du studerar texten.
 
-  Det kan kännas som att kunskapen sätter sig av sig själv efter en tid. Men utan repetition glömmer du ofta en hel del av det du förstod, särskilt de första dagarna. Gå tillbaka till kapitlet några gånger före tentan och försök förklara innehållet med egna ord.
+  Det är lätt att underskatta hur mycket mer övning ger, eftersom du bara vet hur mycket du förstår just nu.
 :::
 
 ## Vad behöver du kunna innan du övar?
@@ -85,8 +85,6 @@ Du har precis läst klart ett kapitel, och du känner igen alla begrepp och för
 I flera av de andra lektionerna får du lära dig strategier där du använder det du kan, till exempel genom att förklara något med egna ord eller svara på frågor utan att titta i boken. De strategierna fungerar ofta bäst när du lyckas, även om du behöver tänka efter en stund. För att kunna lyckas behöver du först ha förstått grunderna. Om du försöker förklara något som du inte har förstått har du inte så mycket att utgå från.
 
 Underskatta därför inte att läsa en text eller titta på en film en gång till, om du inte förstod den första gången. Men om du har förstått innehållet är det ofta mer gynnsamt att öva på att använda det, till exempel genom att svara på frågor om det. Om du i stället bara läser samma text igen känns den bekant, och du behöver inte tänka så mycket. Börja gärna med enkla frågor och gå sedan vidare till svårare. Kontrollera alltid efteråt vad du missade. Om du nästan inte lyckas svara på något kan du gå tillbaka till materialet, ta hjälp av ett exempel där varje steg visas eller fråga en kurskamrat eller läraren, och sedan försöka igen.
-
-Vilken strategi som passar beror alltså på hur mycket du har förstått just nu.
 
 ::: mcq
 Du har sett en inspelad föreläsning och försöker svara på övningsfrågorna. Du lyckas inte svara på någon av dem, eftersom du inte förstod innehållet. Vad gör du?
@@ -104,27 +102,11 @@ Du har sett en inspelad föreläsning och försöker svara på övningsfrågorna
   Ibland klarnar något när du har lärt dig mer. Men nästa föreläsning bygger ofta på den förra, och då kan den också bli svår att förstå. Titta en gång till på det du inte förstod, eller fråga en kurskamrat eller läraren.
 :::
 
-::: mcq
-Du har läst en svår text en gång och förstår bara en del av den. Tentan är om tre veckor. Vad gäller troligen?
-
-- Du kan troligen lära dig mer om du går tillbaka till texten flera gånger.
-
-  När du inte förstår en text nu är det lätt att tro att du inte kommer att förstå den senare heller. Men varje gång du går tillbaka till texten och försöker förklara den med egna ord lär du dig mer, ofta mer än du tror. Planera in flera tillfällen med tid emellan.
-
-- Det du inte förstod nu kommer du troligen inte att förstå senare heller.
-
-  Att du inte förstår texten nu säger hur det är efter en läsning, inte hur det blir efter mer övning. Om du går tillbaka till texten flera gånger lär du dig ofta mer än du tror. Ge inte upp efter första gången.
-
-- Det spelar inte så stor roll hur mycket mer du studerar texten.
-
-  Det är lätt att underskatta hur mycket mer övning ger, eftersom du bara vet hur mycket du förstår just nu. Varje gång du går tillbaka till texten och försöker förklara innehållet med egna ord stärks kunskapen. Planera in flera tillfällen före tentan.
-:::
-
 ## Hur vet du vad du har lärt dig?
 
 Vänta en stund, lägg undan boken och anteckningarna och försök sedan svara på frågor om innehållet. Då får du ofta en bättre bild av vad du kan än om du bedömer det direkt efter att du har läst. Det viktiga är att du bara ser frågan och själv måste formulera svaret. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv.
 
-Att du har glömt en del när du kommer tillbaka är inte ett misslyckande. Kunskapen är sällan helt borta, och det du har förstått en gång går ofta snabbare att förstå igen. Lite glömska gör dessutom att du behöver tänka efter för att lyckas svara. Det är de tankarna som stärker kunskapen i minnet, så länge du till slut lyckas.
+Att du har glömt en del när du kommer tillbaka är inte ett misslyckande. Kunskapen är sällan helt borta, och det du har förstått en gång går ofta snabbare att förstå igen. Lite glömska gör dessutom att du behöver tänka efter för att lyckas svara. Det är de tankarna som stärker kunskapen i minnet.
 
 Det är därför flera av strategierna i de andra lektionerna kan kännas svårare medan du övar, men göra att du minns mer senare. Det är inte svårigheten i sig som hjälper, utan att du får tänka efter och till slut lyckas. Börja gärna med lektionerna om [fördelad övning](distributed_practice.qmd) och [minnesåterkallning](retrieval_practice.qmd).
 
@@ -177,7 +159,7 @@ Studenterna i den första studien trodde att de skulle minnas lika mycket oavset
 
 - De visste inte om att människor glömmer det de har lärt sig efter en tid.
 
-  Studenterna visste troligen att människor glömmer. Men den kunskapen följer inte alltid med av sig själv när du bedömer vad du kan. Därför kan det hjälpa att medvetet fråga dig själv hur mycket du kommer att minnas om en vecka.
+  Studenterna visste troligen att människor glömmer. Men den kunskapen följer inte alltid med av sig själv när du bedömer vad du kan.
 
 - De hade lärt sig ordparen så bra att de inte skulle glömma dem.
 
