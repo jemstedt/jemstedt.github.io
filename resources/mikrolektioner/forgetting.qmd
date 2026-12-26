@@ -23,11 +23,13 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 
 Prestation är hur det går just nu, medan du övar eller precis efteråt. Lärande är det du fortfarande kan efter en längre tid, och som du kan använda i nya situationer. Om du kan förklara ett begrepp direkt efter föreläsningen är det en prestation. Om du fortfarande kan förklara det en månad senare har du lärt dig det.
 
-Det är lätt att blanda ihop de två, eftersom prestationen är det enda du märker medan du studerar. Men en bra prestation betyder inte alltid att du har lärt dig något på lång sikt. Direkt efter att du har läst en text är den färsk i minnet, och då går det lätt att svara på frågor om den. Det kan också vara tvärtom. Ibland går det trögt när du övar, fast du lär dig mycket.
+Det är lätt att blanda ihop de två, eftersom prestationen är det enda du märker medan du studerar. Men en bra prestation betyder inte alltid att du har lärt dig något på lång sikt. Direkt efter att du har läst en text är den färsk i minnet, och då går det lätt att svara på frågor om den. Hur väl förankrad kunskapen är i minnet märker du först senare.
 
-I bilden har två studenter övat på samma tio begrepp, men på olika sätt. Direkt efter övningen går det bäst för Student A. En månad senare är det Student B som kan förklara flest begrepp. Student B har alltså lärt sig mer, men det märktes inte direkt efter övningen. Siffrorna är påhittade och visar bara hur det kan se ut.
+I bilden har två studenter övat på samma tio begrepp, men på olika sätt. Direkt efter övningen går det lika bra för båda. En månad senare kan Student A förklara tre av begreppen och Student B sju. Kunskapen var alltså olika väl förankrad, men det gick inte att se direkt efter övningen. Siffrorna är påhittade och visar bara hur det kan se ut.
 
-![](bilder/prestation_larande.svg){fig-alt="Två studenter har övat på samma tio begrepp. Prestation, direkt efter övningen: Student A kan förklara nio begrepp och Student B sex. Lärande, en månad senare: Student A kan förklara tre begrepp och Student B fem."}
+![](bilder/prestation_larande.svg){fig-alt="Två studenter har övat på samma tio begrepp. Prestation, direkt efter övningen: båda kan förklara åtta begrepp. Lärande, en månad senare: Student A, vars kunskap är svagt förankrad, kan förklara tre begrepp. Student B, vars kunskap är väl förankrad, kan förklara sju."}
+
+Det är bra när det går bra medan du övar. Men för att veta om kunskapen är väl förankrad behöver du se vad du kan även efter en tid.
 
 ```{=html}
 <!--
@@ -126,7 +128,7 @@ Vänta en stund, lägg undan boken och anteckningarna och försök sedan svara p
 
 Att du har glömt en del när du kommer tillbaka är inte ett misslyckande. Kunskapen är sällan helt borta, och det du har förstått en gång går ofta snabbare att förstå igen. Lite glömska gör dessutom att du behöver tänka efter för att lyckas svara. Det är de tankarna som stärker kunskapen i minnet, så länge du till slut lyckas.
 
-Det är därför flera av strategierna i de andra lektionerna kan kännas svårare medan du övar, men göra att du minns mer senare. Börja gärna med lektionerna om [fördelad övning](distributed_practice.qmd) och [minnesåterkallning](retrieval_practice.qmd).
+Det är därför flera av strategierna i de andra lektionerna kan kännas svårare medan du övar, men göra att du minns mer senare. Det är inte svårigheten i sig som hjälper, utan att du får tänka efter och till slut lyckas. Börja gärna med lektionerna om [fördelad övning](distributed_practice.qmd) och [minnesåterkallning](retrieval_practice.qmd).
 
 ::: mcq
 Du har läst ett avsnitt och vill veta vilka begrepp du behöver öva mer på. Hur gör du?
@@ -190,7 +192,7 @@ Studenterna i den första studien trodde att de skulle minnas lika mycket oavset
 Vad är skillnaden mellan prestation och lärande, och varför är det lätt att blanda ihop dem? Skriv ditt svar och jämför sedan med exempelsvaret.
 
 ::: exempelsvar
-Prestation är hur det går just nu, och lärande är det jag fortfarande kan efter en längre tid. När jag precis har studerat går det ofta bra, eftersom innehållet är färskt i minnet. Då är det lätt att tro att jag kommer att kunna lika mycket på tentan. Men jag glömmer det jag inte går tillbaka till, och jag lär mig mer av det jag övar på.
+Prestation är hur det går just nu, och lärande är det jag fortfarande kan efter en längre tid, när kunskapen är väl förankrad. När jag precis har studerat går det ofta bra, eftersom innehållet är färskt i minnet. Då är det lätt att tro att jag kommer att kunna lika mycket på tentan. Men jag glömmer det jag inte går tillbaka till, och jag lär mig mer av det jag övar på.
 :::
 ::::
 
