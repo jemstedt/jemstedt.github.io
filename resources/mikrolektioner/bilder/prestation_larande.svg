@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 456" width="1000" height="456" role="img" aria-labelledby="titel beskrivning">
+  <title id="titel">Skillnaden mellan prestation och lärande</title>
+  <desc id="beskrivning">Två studenter har övat på samma tio begrepp. Prestation, direkt efter övningen: Student A kan förklara nio begrepp och Student B sex. Lärande, en månad senare: Student A kan förklara tre begrepp och Student B fem.</desc>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <g text-anchor="middle">
+      <text x="355" y="32" font-size="30" font-weight="bold" fill="#40474e">Prestation</text>
+      <text x="355" y="66" font-size="24" fill="#4b5259">Direkt efter övningen</text>
+      <text x="803" y="32" font-size="30" font-weight="bold" fill="#40474e">Lärande</text>
+      <text x="803" y="66" font-size="24" fill="#4b5259">En månad senare</text>
+    </g>
+
+    <!-- Student A: 9 av 10 direkt efter övningen, 3 av 10 en månad senare -->
+    <rect x="0" y="90" width="1000" height="130" rx="12" fill="#f5efeb"/>
+    <text x="28" y="165" font-size="28" font-weight="bold" fill="#bf3f3b">Student A</text>
+    <g fill="#bf3f3b">
+      <rect x="210" y="116" width="36" height="36" rx="6"/>
+      <rect x="252" y="116" width="36" height="36" rx="6"/>
+      <rect x="294" y="116" width="36" height="36" rx="6"/>
+      <rect x="336" y="116" width="36" height="36" rx="6"/>
+      <rect x="378" y="116" width="36" height="36" rx="6"/>
+      <rect x="210" y="158" width="36" height="36" rx="6"/>
+      <rect x="252" y="158" width="36" height="36" rx="6"/>
+      <rect x="294" y="158" width="36" height="36" rx="6"/>
+      <rect x="336" y="158" width="36" height="36" rx="6"/>
+      <rect x="379.5" y="159.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+    </g>
+    <text x="432" y="164" font-size="25" fill="#40474e">9 av 10</text>
+    <path d="M546 155 H598" stroke="#40474e" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="616,155 596,144 596,166" fill="#40474e"/>
+    <g fill="#bf3f3b">
+      <rect x="658" y="116" width="36" height="36" rx="6"/>
+      <rect x="700" y="116" width="36" height="36" rx="6"/>
+      <rect x="742" y="116" width="36" height="36" rx="6"/>
+      <rect x="785.5" y="117.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="827.5" y="117.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="659.5" y="159.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="701.5" y="159.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="743.5" y="159.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="785.5" y="159.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="827.5" y="159.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+    </g>
+    <text x="880" y="164" font-size="25" fill="#40474e">3 av 10</text>
+
+    <!-- Student B: 6 av 10 direkt efter övningen, 5 av 10 en månad senare -->
+    <rect x="0" y="240" width="1000" height="130" rx="12" fill="#f5efeb"/>
+    <text x="28" y="315" font-size="28" font-weight="bold" fill="#6c1827">Student B</text>
+    <g fill="#6c1827">
+      <rect x="210" y="266" width="36" height="36" rx="6"/>
+      <rect x="252" y="266" width="36" height="36" rx="6"/>
+      <rect x="294" y="266" width="36" height="36" rx="6"/>
+      <rect x="336" y="266" width="36" height="36" rx="6"/>
+      <rect x="378" y="266" width="36" height="36" rx="6"/>
+      <rect x="210" y="308" width="36" height="36" rx="6"/>
+      <rect x="253.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="295.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="337.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="379.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+    </g>
+    <text x="432" y="314" font-size="25" fill="#40474e">6 av 10</text>
+    <path d="M546 305 H598" stroke="#40474e" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="616,305 596,294 596,316" fill="#40474e"/>
+    <g fill="#6c1827">
+      <rect x="658" y="266" width="36" height="36" rx="6"/>
+      <rect x="700" y="266" width="36" height="36" rx="6"/>
+      <rect x="742" y="266" width="36" height="36" rx="6"/>
+      <rect x="784" y="266" width="36" height="36" rx="6"/>
+      <rect x="826" y="266" width="36" height="36" rx="6"/>
+      <rect x="659.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="701.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="743.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="785.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+      <rect x="827.5" y="309.5" width="33" height="33" rx="5" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+    </g>
+    <text x="880" y="314" font-size="25" fill="#40474e">5 av 10</text>
+
+    <!-- Förklaring av rutorna -->
+    <rect x="28" y="404" width="17" height="30" rx="4" fill="#bf3f3b"/>
+    <rect x="47" y="404" width="17" height="30" rx="4" fill="#6c1827"/>
+    <text x="78" y="428" font-size="24" fill="#4b5259">Kan förklara begreppet</text>
+    <rect x="419.5" y="405.5" width="27" height="27" rx="4" fill="#ffffff" stroke="#b9aea8" stroke-width="3"/>
+    <text x="460" y="428" font-size="24" fill="#4b5259">Kan inte förklara begreppet</text>
+  </g>
+</svg>

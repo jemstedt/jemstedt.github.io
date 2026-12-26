@@ -25,6 +25,10 @@ Prestation är hur det går just nu, medan du övar eller precis efteråt. Lära
 
 Det är lätt att blanda ihop de två, eftersom prestationen är det enda du märker medan du studerar. Men en bra prestation betyder inte alltid att du har lärt dig något på lång sikt. Direkt efter att du har läst en text är den färsk i minnet, och då går det lätt att svara på frågor om den. Det kan också vara tvärtom. Ibland går det trögt när du övar, fast du lär dig mycket.
 
+I bilden har två studenter övat på samma tio begrepp, men på olika sätt. Direkt efter övningen går det bäst för Student A. En månad senare är det Student B som kan förklara flest begrepp. Student B har alltså lärt sig mer, men det märktes inte direkt efter övningen. Siffrorna är påhittade och visar bara hur det kan se ut.
+
+![](bilder/prestation_larande.svg){fig-alt="Två studenter har övat på samma tio begrepp. Prestation, direkt efter övningen: Student A kan förklara nio begrepp och Student B sex. Lärande, en månad senare: Student A kan förklara tre begrepp och Student B fem."}
+
 ```{=html}
 <!--
   Så skriver du en flervalsfråga:
