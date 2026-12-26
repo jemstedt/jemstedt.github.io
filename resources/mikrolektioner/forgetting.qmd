@@ -21,11 +21,11 @@ Inget av det du väljer eller skriver på den här sidan sparas, och allt försv
 
 ## Vad är skillnaden mellan prestation och lärande?
 
-Prestation är hur det går just nu, medan du övar eller precis efteråt. Lärande är det du fortfarande kan efter en längre tid, och som du kan använda i nya situationer. Om du kan förklara ett begrepp direkt efter föreläsningen är det en prestation. Om du fortfarande kan förklara det en månad senare har du lärt dig det.
+Prestation är hur det går just nu, medan du övar eller precis efteråt. Här betyder det alltså inte betyg. Lärande är det du fortfarande kan efter en längre tid, och som du kan använda i nya situationer. Om du kan förklara ett begrepp direkt efter föreläsningen är det en prestation. Om du fortfarande kan förklara det en månad senare är det ett tecken på att du har lärt dig det.
 
 Det är lätt att blanda ihop de två, eftersom prestationen är det enda du märker medan du studerar. Men en bra prestation betyder inte alltid att du har lärt dig något på lång sikt. Direkt efter att du har läst en text är den färsk i minnet, och då går det lätt att svara på frågor om den.
 
-I bilden har två studenter övat på samma tio begrepp, men på olika sätt. Direkt efter övningen går det lika bra för båda. En månad senare kan Student A förklara tre av begreppen och Student B sju. Kunskapen var alltså olika väl förankrad, men det gick inte att se direkt efter övningen.
+I bilden har två studenter övat på samma tio begrepp. Student A övade allt på en kväll, och Student B spred ut övningen över flera dagar. Direkt efter övningen går det lika bra för båda. En månad senare kan Student A förklara tre av begreppen och Student B sju. Kunskapen var alltså olika väl förankrad i minnet, det vill säga olika lätt att glömma, men det gick inte att se direkt efter övningen.
 
 ![](bilder/prestation_larande.svg){fig-alt="Två studenter har övat på samma tio begrepp. Prestation, direkt efter övningen: båda kan förklara åtta begrepp. Lärande, en månad senare: Student A, vars kunskap är svagt förankrad, kan förklara tre begrepp. Student B, vars kunskap är väl förankrad, kan förklara sju."}
 
@@ -47,7 +47,7 @@ Direkt efter en föreläsning kan du svara på alla frågor som läraren ställe
 
   Det är ett gott tecken att du kan svara, eftersom det ofta visar att du har förstått. Men innehållet är färskt i minnet, och därför går det lätt just nu. Försök svara på samma frågor igen efter några dagar, så ser du vad du har lärt dig.
 
-- Att du har lärt dig innehållet och kan lägga det bakom dig.
+- Att du har lärt dig innehållet och inte behöver repetera det.
 
   När det går bra är det lätt att tro att du är klar. Men att du kan svara nu är en prestation, och utan repetition glömmer du ofta en hel del de närmaste dagarna. Gå tillbaka till innehållet senare i veckan och försök svara igen.
 
@@ -69,7 +69,7 @@ Du har läst en svår text en gång och förstår bara en del av den. Tentan är
 
 - Du kan troligen lära dig mer om du går tillbaka till texten flera gånger.
 
-  När du inte förstår en text nu är det lätt att tro att du inte kommer att förstå den senare heller. Men varje gång du går tillbaka till texten och försöker förklara den med egna ord lär du dig mer, ofta mer än du tror. Planera in flera tillfällen med tid emellan.
+  När du inte förstår en text nu är det lätt att tro att du inte kommer att förstå den senare heller. Men när du läser texten igen förstår du ofta mer. När du har förstått den kan du öva på att förklara den med egna ord. Planera in flera tillfällen med tid emellan.
 
 - Det du inte förstod nu kommer du troligen inte att förstå senare heller.
 
@@ -80,7 +80,7 @@ Du har läst en svår text en gång och förstår bara en del av den. Tentan är
   Det är lätt att underskatta hur mycket mer övning ger, eftersom du bara vet hur mycket du förstår just nu.
 :::
 
-## Vad behöver du kunna innan du övar?
+## Vad behöver du förstå innan du testar dig själv?
 
 I flera av de andra lektionerna får du lära dig strategier där du använder det du kan, till exempel genom att förklara något med egna ord eller svara på frågor utan att titta i boken. De strategierna fungerar ofta bäst när du lyckas, även om du behöver tänka efter en stund. För att kunna lyckas behöver du först ha förstått grunderna. Om du försöker förklara något som du inte har förstått har du inte så mycket att utgå från.
 
@@ -95,7 +95,7 @@ Du har sett en inspelad föreläsning och försöker svara på övningsfrågorna
 
 - Fortsätter att försöka svara, eftersom det ska vara svårt när du övar.
 
-  Det är sant att övning gärna får vara lite svår. Men det hjälper bara om du kan lyckas till slut. När du inte har förstått innehållet har du inte så mycket att utgå från när du tänker efter. Gå tillbaka till föreläsningen först och försök sedan igen.
+  Det är sant att övning gärna får vara lite svår. Men det hjälper ofta mest när du till slut lyckas, eller när du kontrollerar svaret efteråt. När du inte har förstått innehållet har du inte så mycket att utgå från när du tänker efter. Gå tillbaka till föreläsningen först och försök sedan igen.
 
 - Går vidare till nästa föreläsning och hoppas att det klarnar senare.
 
@@ -104,7 +104,7 @@ Du har sett en inspelad föreläsning och försöker svara på övningsfrågorna
 
 ## Hur vet du vad du har lärt dig?
 
-Vänta en stund, lägg undan boken och anteckningarna och försök sedan svara på frågor om innehållet. Då får du ofta en bättre bild av vad du kan än om du bedömer det direkt efter att du har läst. Det viktiga är att du bara ser frågan och själv måste formulera svaret. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv.
+Vänta en stund, lägg undan boken och anteckningarna och försök sedan svara på frågor om innehållet. Då får du ofta en bättre bild av vad du kan än om du bedömer det direkt efter att du har läst. Det viktiga är att du bara ser frågan och själv måste formulera svaret. Om svaret står framför dig känner du igen det, och då är det svårt att veta om du hade kunnat svara själv. Försök igen efter några dagar, så ser du vad du fortfarande kan.
 
 Att du har glömt en del när du kommer tillbaka är inte ett misslyckande. Kunskapen är sällan helt borta, och det du har förstått en gång går ofta snabbare att förstå igen. Lite glömska gör dessutom att du behöver tänka efter för att lyckas svara. Det är de tankarna som stärker kunskapen i minnet.
 
@@ -136,34 +136,28 @@ Du har läst ett avsnitt och vill veta vilka begrepp du behöver öva mer på. H
 -->
 ```
 
-I en studie fick universitetsstudenter lära sig 60 ordpar. En grupp testades direkt, en grupp nästa dag och en grupp efter en vecka. Medan studenterna övade fick de uppskatta hur troligt det var att de skulle minnas varje ordpar vid testet. Alla tre grupperna trodde att de skulle minnas ungefär hälften. Gruppen som testades direkt mindes också ungefär hälften. Men gruppen som testades nästa dag mindes ungefär tre av tio, och gruppen som testades efter en vecka ungefär två av tio.
+I en studie läste universitetsstudenter en lång populärvetenskaplig text om hur koldioxid kan lagras. En grupp läste texten två gånger i rad. En annan grupp läste den också två gånger, men med en vecka emellan. Sedan svarade studenterna på frågor som visade hur väl de hade förstått texten. En del svarade direkt efter den sista läsningen, andra två dagar senare.
+
+Direkt efter läsningen gick det ungefär lika bra för båda grupperna, som hade rätt på ungefär hälften av frågorna. Två dagar senare hade gruppen som läste två gånger i rad rätt på ungefär fyra av tio frågor. Gruppen som hade väntat en vecka mellan läsningarna hade fortfarande rätt på ungefär hälften. Kunskapen var alltså bättre förankrad i den gruppen, men det syntes inte direkt efter läsningen.
 
 ::: {.callout-note appearance="simple"}
-**Studien:** Koriat, A., Bjork, R. A., Sheffer, L., & Bar, S. K. (2004). [Predicting one's own forgetting: The role of experience-based and theory-based processes](https://doi.org/10.1037/0096-3445.133.4.643). *Journal of Experimental Psychology: General, 133*(4), 643–656.
+**Studien:** Rawson, K. A., & Kintsch, W. (2005). [Rereading effects depend on time of test](https://doi.org/10.1037/0022-0663.97.1.70). *Journal of Educational Psychology, 97*(1), 70–80.
 :::
-
-I en annan studie fick studenter öva på svåra ordpar. En grupp skulle uppskatta hur mycket de skulle minnas på ett test efter att ha övat en gång, och en annan grupp hur mycket de skulle minnas på sitt fjärde test, efter att ha övat fyra gånger. Första gången de såg ordparen trodde båda grupperna att de skulle minnas ungefär en tredjedel. Men efter en gång mindes studenterna nästan inget, och efter fyra gånger mindes de ungefär sju av tio.
-
-::: {.callout-note appearance="simple"}
-**Studien:** Kornell, N., & Bjork, R. A. (2009). [A stability bias in human memory: Overestimating remembering and underestimating learning](https://doi.org/10.1037/a0017350). *Journal of Experimental Psychology: General, 138*(4), 449–468.
-:::
-
-Studenterna räknade alltså varken med hur mycket de skulle glömma eller med hur mycket de skulle lära sig av att öva mer.
 
 ::: mcq
-Studenterna i den första studien trodde att de skulle minnas lika mycket oavsett när testet kom. Vad är den troligaste förklaringen?
+Vad hade forskarna missat om de bara hade testat studenterna direkt efter läsningen?
 
-- De utgick från hur det kändes just då, inte från när testet skulle komma.
+- Att grupperna glömde olika mycket, trots att det gick ungefär lika bra direkt.
 
-  När du övar märker du om något känns lätt eller svårt, men du märker inte hur mycket du kommer att glömma. Därför är det lätt att inte räkna med tiden. När du bedömer vad du kan, fråga dig själv hur mycket du kommer att minnas när du faktiskt behöver kunskapen.
+  Direkt efter läsningen var texten färsk i minnet för båda grupperna. Först två dagar senare gick det att se att den ena gruppen hade glömt mer. Det gäller även när du studerar själv. Försök svara på frågor om innehållet igen efter några dagar, så ser du vad du fortfarande kan.
 
-- De visste inte om att människor glömmer det de har lärt sig efter en tid.
+- Inget viktigt, eftersom ett test direkt efteråt visar vad studenterna har lärt sig.
 
-  Studenterna visste troligen att människor glömmer. Men den kunskapen följer inte alltid med av sig själv när du bedömer vad du kan.
+  Ett test direkt efteråt visar hur det går just då, alltså prestationen. Men det visar inte hur mycket som finns kvar senare. I studien såg grupperna ut att ha lärt sig ungefär lika mycket, men två dagar senare var det skillnad mellan dem.
 
-- De hade lärt sig ordparen så bra att de inte skulle glömma dem.
+- Att det är onödigt att läsa en text två gånger, eftersom studenterna ändå glömmer.
 
-  Grupperna som testades senare mindes betydligt mindre än gruppen som testades direkt. Studenterna glömde alltså mycket. Det var bara deras uppskattningar som inte tog med glömskan.
+  Studien visar inte att det är onödigt att läsa en gång till. Båda grupperna läste texten två gånger, och det som skilde dem åt var när de gjorde det. Att läsa igen är klokt om du inte förstod första gången, och det kan ge mer om du väntar en tid.
 :::
 
 ## Förklara med egna ord
@@ -211,6 +205,14 @@ En översikt om skillnaden mellan hur det går under övningen och vad du faktis
 #### [Yan, Sana & Carvalho (2024). No simple solutions to complex problems: Cognitive science principles can guide but not prescribe educational decisions](https://doi.org/10.1177/23727322231218906)
 
 En översikt om varför studiestrategier inte alltid fungerar lika bra, och om varför grundläggande förståelse behövs innan du övar genom att minnas.
+
+#### [Kornell & Bjork (2009). A stability bias in human memory: Overestimating remembering and underestimating learning](https://doi.org/10.1037/a0017350)
+
+En serie experiment som visar att människor ofta tror att minnet kommer att förbli som det är nu, och därför underskattar hur mycket de kan lära sig av att studera mer.
+
+#### [Koriat m.fl. (2004). Predicting one's own forgetting: The role of experience-based and theory-based processes](https://doi.org/10.1037/0096-3445.133.4.643)
+
+En serie experiment om varför människor ofta inte räknar med hur mycket de kommer att glömma.
 
 #### [Kornell & Bjork (2007). The promise and perils of self-regulated study](https://doi.org/10.3758/BF03194055)
 
