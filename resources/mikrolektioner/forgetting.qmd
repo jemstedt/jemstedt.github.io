@@ -126,40 +126,6 @@ Du har läst ett avsnitt och vill veta vilka begrepp du behöver öva mer på. H
   När förklaringen står framför dig är den ofta lätt att förstå. Det säger inte så mycket om du kan förklara begreppet själv. Titta bara på begreppen och försök förklara dem med egna ord.
 :::
 
-## Ett exempel från forskningen
-
-```{=html}
-<!--
-  Platshållare: här ska en video läggas in.
-  När videon finns, lägg den i mikrolektioner/video/ och lägg in en video-rad
-  likadan som i distributed_practice.qmd, men med den nya filen.
--->
-```
-
-I en studie läste universitetsstudenter en lång populärvetenskaplig text om hur koldioxid kan lagras. En grupp läste texten två gånger i rad. En annan grupp läste den också två gånger, men med en vecka emellan. Sedan svarade studenterna på frågor som visade hur väl de hade förstått texten. En del svarade direkt efter den sista läsningen, andra två dagar senare.
-
-Direkt efter läsningen gick det ungefär lika bra för båda grupperna, som hade rätt på ungefär hälften av frågorna. Två dagar senare hade gruppen som läste två gånger i rad rätt på ungefär fyra av tio frågor. Gruppen som hade väntat en vecka mellan läsningarna hade fortfarande rätt på ungefär hälften. Kunskapen var alltså bättre förankrad i den gruppen, men det syntes inte direkt efter läsningen.
-
-::: {.callout-note appearance="simple"}
-**Studien:** Rawson, K. A., & Kintsch, W. (2005). [Rereading effects depend on time of test](https://doi.org/10.1037/0022-0663.97.1.70). *Journal of Educational Psychology, 97*(1), 70–80.
-:::
-
-::: mcq
-Vad hade forskarna missat om de bara hade testat studenterna direkt efter läsningen?
-
-- Att grupperna glömde olika mycket, trots att det gick ungefär lika bra direkt.
-
-  Direkt efter läsningen var texten färsk i minnet för båda grupperna. Först två dagar senare gick det att se att den ena gruppen hade glömt mer. Det gäller även när du studerar själv. Försök svara på frågor om innehållet igen efter några dagar, så ser du vad du fortfarande kan.
-
-- Inget viktigt, eftersom ett test direkt efteråt visar vad studenterna har lärt sig.
-
-  Ett test direkt efteråt visar hur det går just då, alltså prestationen. Men det visar inte hur mycket som finns kvar senare. I studien såg grupperna ut att ha lärt sig ungefär lika mycket, men två dagar senare var det skillnad mellan dem.
-
-- Att det är onödigt att läsa en text två gånger, eftersom studenterna ändå glömmer.
-
-  Studien visar inte att det är onödigt att läsa en gång till. Båda grupperna läste texten två gånger, och det som skilde dem åt var när de gjorde det. Att läsa igen är klokt om du inte förstod första gången, och det kan ge mer om du väntar en tid.
-:::
-
 ## Förklara med egna ord
 
 :::: forklara
